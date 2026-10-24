@@ -10,6 +10,37 @@ let
       name = "filter.lua";
     };
 
+    # Pandoc custom writer that renders the Markdown event list as iCalendar.
+    icsWriter = builtins.path {
+      path = ./assets/ics.lua;
+      name = "ics.lua";
+    };
+
+    # Pandoc custom writer listing the events of a Markdown event list as JSON
+    # ([{ index, file }]) for Nix to declare one single-event build each.
+    eventsWriter = builtins.path {
+      path = ./assets/events.lua;
+      name = "events.lua";
+    };
+
+    # The events of a Markdown event list, read at evaluation time
+    # (import from derivation) via eventsWriter.
+    calendarEvents =
+      source:
+      builtins.fromJSON (
+        builtins.readFile (
+          pkgs.runCommand "calendar-events.json" { nativeBuildInputs = [ pkgs.pandoc ]; } ''
+            pandoc --from=markdown --to=${eventsWriter} --output=$out ${source}
+          ''
+        )
+      );
+
+    # Pandoc Lua filter that renders cal/calendar.md as the calendar.html page.
+    calendarHtmlFilter = builtins.path {
+      path = ./assets/calendar.lua;
+      name = "calendar.lua";
+    };
+
     # -- Path utilities --
     filterExtensions =
       extensions: paths:
@@ -122,7 +153,7 @@ let
         uplink = withPrefix.uplink or computedUplink;
         homelink = withPrefix.homelink or computedHomelink;
         include = mkNavInclude { inherit uplink homelink; };
-        filter = pandocFilter;
+        filter = page.filter or pandocFilter;
       in
       withPrefix
       // {
@@ -444,6 +475,24 @@ let
       in
       "build ${outputRef}: copyfile ${sourceRef}";
 
+    # Ninja rule rendering a Markdown event list to iCalendar via icsWriter.
+    # $flags selects a single event (--metadata=ics-event=N).
+    mkNinjaCalendarRule =
+      "rule buildcal\n"
+      + "  command = ${pkgs.pandoc}/bin/pandoc --from=markdown --to=${icsWriter} $flags --output=$out $in\n"
+      + "  description = Building calendar $out\n";
+
+    # Generate a ninja build statement for one calendar
+    # ({ srcRelPath, outputName, event ? null }); event is the index of the
+    # only event to include.
+    calendarToNinjaBuild =
+      cal:
+      let
+        dollar = "$";
+      in
+      "build ${dollar}{out}/${ninjaEscapePath cal.outputName}: buildcal ${dollar}{src}/${ninjaEscapePath cal.srcRelPath}"
+      + lib.optionalString (cal.event or null != null) "\n  flags = --metadata=ics-event=${toString cal.event}";
+
     # Generate a shell snippet that prepends ninja variable assignments and writes the result.
     # output: destination path for the assembled file, defaults to "build.ninja".
     # env: the build link farm, where `build.ninja` can be found.
@@ -476,20 +525,25 @@ let
         shell,
         pages,
         assets ? [ ],
+        calendars ? [ ],
       }:
       let
         envVarNames = collectEnvVarNames pages;
         pageRule = mkNinjaRule { inherit envVarNames buildScript shell; };
         pageBuilds = map pageToNinjaBuild pages;
         assetBuilds = map assetToNinjaBuild assets;
+        calendarRules = lib.optional (calendars != [ ]) mkNinjaCalendarRule;
+        calendarBuilds = map calendarToNinjaBuild calendars;
       in
       lib.concatStringsSep "\n\n" (
         [
           pageRule
           mkNinjaCopyRule
         ]
+        ++ calendarRules
         ++ pageBuilds
         ++ assetBuilds
+        ++ calendarBuilds
         ++ [ "" ]
       );
   };

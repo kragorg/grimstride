@@ -31,18 +31,33 @@ let
   ];
 
   pages = uiop.flattenAreas (toString ./.) siteareas;
-  # Subscribable calendar: cal/calendar.ics → /calendar, with Content-Type set
-  # by the Cloudflare Pages `_headers` file. Skipped until calendar.ics exists.
-  calendarAssets = lib.optionals (builtins.pathExists ./cal/calendar.ics) [
-    {
-      srcRelPath = "cal/calendar.ics";
-      outputName = "calendar";
-    }
-    {
-      srcRelPath = "cal/_headers";
-      outputName = "_headers";
-    }
-  ];
+  # Subscribable calendar: cal/calendar.md → /calendar (iCalendar, rendered by
+  # assets/ics.lua), the same as dungeons-and-gardens.ics for download, and one
+  # dungeons-and-gardens-<YYYYMMDD>.ics per event (listed by assets/events.lua), with
+  # Content-Type set by the Cloudflare Pages `_headers` file. Skipped until
+  # calendar.md exists.
+  hasCalendar = builtins.pathExists ./cal/calendar.md;
+  calendars = lib.optionals hasCalendar (
+    [
+      {
+        srcRelPath = "cal/calendar.md";
+        outputName = "calendar";
+      }
+      {
+        srcRelPath = "cal/calendar.md";
+        outputName = "dungeons-and-gardens.ics";
+      }
+    ]
+    ++ map (e: {
+      srcRelPath = "cal/calendar.md";
+      outputName = e.file;
+      event = e.index;
+    }) (uiop.calendarEvents ./cal/calendar.md)
+  );
+  calendarAssets = lib.optional hasCalendar {
+    srcRelPath = "cal/_headers";
+    outputName = "_headers";
+  };
   assets =
     uiop.collectAssets assetExtensions (toString ./.) ([ ./assets ] ++ siteareas) ++ calendarAssets;
 
@@ -50,7 +65,7 @@ let
     uiop.mkNinjaBuildFile {
       buildScript = ./buildPage.zsh;
       shell = "${zsh}/bin/zsh";
-      inherit pages assets;
+      inherit pages assets calendars;
     }
     + (
       let

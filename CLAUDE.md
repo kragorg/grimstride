@@ -48,9 +48,12 @@ Project naming defaults to `grimstride` in `Makefile` (`CLOUDFLARE_PAGES_PROJECT
 2. **`uiop.nix`** — pure Nix utility library. Handles path utilities, Ninja rule generation, title extraction from Markdown (YAML front-matter and ATX headings), page slug derivation, and nav link computation.
 3. **`build.ninja`** — generated output; defines one `pandoc` rule per page and `copyfile` rules for assets. Do not edit by hand.
 4. **`buildPage.zsh`** — invoked per page by Ninja. Receives `title`, `css`, `filter`, `include` (nav HTML), `name`, `prefix` as env vars and runs `pandoc --lua-filter --section-divs --standalone`.
-5. **`assets/filter.lua`** — Pandoc Lua filter that transforms fenced divs with class `details` or `summary` into `<details>` HTML elements.
-6. **`epub.nix`** — separate Nix derivation that packages the site as a single EPUB. Reads all Markdown sources in site order via `uiop.flattenAreas`, skipping auto-generated index pages. Run via `nix run .#epub`.
-7. **`flake.nix`** — exposes `packages.default` (site), `packages.epub`, `apps.epub` (the `nix run .#epub` helper), and the dev shell.
+5. **`assets/filter.lua`** — Pandoc Lua filter that transforms fenced divs with class `details` or `summary` into `<details>` HTML elements. Applied to every page unless the page sets its own `filter` in `default.nix`.
+6. **`assets/ics.lua`** — Pandoc custom writer that renders `cal/calendar.md` as iCalendar. Ninja runs it directly (`pandoc --to=ics.lua`), not through `buildPage.zsh`. With `--metadata=ics-event=N` it renders only the N-th event (a series keeps its replaced occurrences; a replacement occurrence stands alone under its own `UID`).
+7. **`assets/events.lua`** — Pandoc custom writer that lists the events of `cal/calendar.md` as JSON (`[{ index, file }]`). `uiop.calendarEvents` runs it at evaluation time (import from derivation) so `package.nix` can declare one `dungeons-and-gardens-<YYYYMMDD>.ics` build per event.
+8. **`assets/calendar.lua`** — Pandoc Lua filter (`uiop.calendarHtmlFilter`) that renders `cal/calendar.md` as the `calendar.html` page, with an "Add all events to my calendar" link to `dungeons-and-gardens.ics`, Apple (`webcal://`) and Google subscribe links, and an "Add this session to my calendar" link to each event's `dungeons-and-gardens-<YYYYMMDD>.ics` (the second event on a date is `dungeons-and-gardens-<YYYYMMDD>-2.ics`, etc.; it must name files as `events.lua` does). It shows unparseable values as written; validation lives in `ics.lua`, which fails the same build.
+9. **`epub.nix`** — separate Nix derivation that packages the site as a single EPUB. Reads all Markdown sources in site order via `uiop.flattenAreas`, skipping auto-generated index pages. Run via `nix run .#epub`.
+10. **`flake.nix`** — exposes `packages.default` (site), `packages.epub`, `apps.epub` (the `nix run .#epub` helper), and the dev shell.
 
 ### Content areas
 
@@ -66,7 +69,9 @@ Each area contains:
 
 **`wildshape/`** — single-page reference area (`index.md`) listing Wild Shape forms in a Markdown table.
 
-**`cal/`** — not a page area. `cal/calendar.ics` (if it exists and is git-tracked) is copied to `/calendar`. `cal/_headers` is copied to the site root as the Cloudflare Pages `_headers` file, which serves it as `text/calendar; charset=utf-8` so calendar apps can subscribe to it.
+**`cal/`** — not a page area. `cal/calendar.md` (if it exists and is git-tracked) is rendered by `assets/ics.lua` to `/calendar` (subscriptions), `/dungeons-and-gardens.ics` (same content, for download) and one `/dungeons-and-gardens-<YYYYMMDD>.ics` per event, and, as a `home/default.nix` page using `assets/calendar.lua` and `calendar.css`, to `calendar.html`. `cal/_headers` is copied to the site root as the Cloudflare Pages `_headers` file, which serves `/calendar` and every `*.ics` as `text/calendar; charset=utf-8` so calendar apps can subscribe to or import them.
+
+Calendar format: one event per level-1 heading `# YYYY-MM-DD: Title` (→ date, `SUMMARY`), optionally followed by a line block of `[HHMM-HHMM]{.time}` (Pacific time; without it the event is all-day) and `[…]{.location}`. An optional module code goes in backticks at the start of the title. A paragraph holding only `[Prefix]{.prefix}` sets a `SUMMARY` prefix (`Prefix: Title`) for all following events; `[]{.prefix}` clears it. Everything after the heading/line block becomes the plain-text `DESCRIPTION`. Site-relative links in it (`dng2--summaries.html`) are resolved against `https://grimstride.org/` (`SITE_URL` in `ics.lua`); `URL` is then the only distinct https link, or with several, the one wrapped as `[<https://…>]{.url}`. `UID` is derived from date (+ start time for timed events). Heading attributes `{every="2 weeks"}` (optionally `until="YYYY-MM-DD"` or `count="N"`) emit an `RRULE`; a one-off event dated on an occurrence replaces it. `/calendar` and `dungeons-and-gardens.ics` carry `NAME`/`X-WR-CALNAME` ("DnG", `CALNAME` in `ics.lua`); per-event files omit them. Malformed events fail the build.
 
 ### Adding a new page
 
@@ -76,4 +81,4 @@ Each area contains:
 
 ### Styling
 
-Global CSS lives in `assets/` (`reset.css`, `variables.css`, `nav.css`, `fonts.css`, `figures.css`, `main.css`, `global.css`, `dropcap.css`, `timeline.css`, `index.css`). Per-area CSS is referenced in each area's `default.nix`. Font files (`.woff2`) are copied verbatim to output.
+Global CSS lives in `assets/` (`reset.css`, `variables.css`, `nav.css`, `fonts.css`, `figures.css`, `main.css`, `global.css`, `dropcap.css`, `timeline.css`, `index.css`, `calendar.css`). Per-area CSS is referenced in each area's `default.nix`. Font files (`.woff2`) are copied verbatim to output.
