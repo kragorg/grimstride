@@ -45,7 +45,8 @@ The adventure began in 835 Post-Divergence (PD). This timeline refers to the day
 
 ### Brussendar 835 PD
 
-- **9 Brussendar,** _Day 67_. Vornesh reveals she will leave the party at its destination. The party ambushes and kills eight pursuing derro.
+- **10 Brussendar,** _Day 68_. The Underdark falls silent. Kragor’s eldritch blast comes out as searing light. Five babau ambush the party; one calls Kragor “vassal”. The party kills all five.
+- **9 Brussendar,** _Day 67_. Vornesh reveals she will leave the party at its destination. The party ambushes and kills eight pursuing derro. That night Kragor dreams of a winged figure who says it has bought his contract.
 - **8 Brussendar,** _Day 66_. Doctor Pepe slips while scouting a derro war camp and is left dangling by one arm above it. The party barely escapes. Kragor has his first Entombed Dream in months.
 - **7 Brussendar,** _Day 65_. Serath volunteers the party to help the myconid Sovereign against the derro, then departs with Aedric, leaving Vornesh as guide. The party is ambushed by five oozes.
 - **6 Brussendar,** _Day 64_. The party descends into the Underdark and defeats three ropers. They find a lost sporeling, Sprout, and return it to its myconid colony.

@@ -45,6 +45,24 @@ to hire the party for less-than-legitimate acquisitions.
 When asked about custom enchantments, she offered a rare Canaith Mandolin
 but ultimately advised the party to seek out the renowned Pumat Sol in Rexxentrum.
 
+Babau
+: Gaunt demons, seven feet tall,
+with leathery hide, barbed tails,
+and a single horn curving back from the skull.
+Five of them ambushed the company
+in a cavern of stalactites and stalagmites deep in the Underdark;
+Therin knew the breed on sight.
+They called to one another in Abyssal as they fought,
+and Kragor understood every word,
+as he had in his dream, though no one had ever taught him the language.
+One of them called him _“vassal.”_
+Their stare drains the strength from a fighter’s arms,
+their hides turn ordinary steel,
+and acid burns in every wound their claws leave.
+The company named them Broken-horn, Ashen, Crookback, One-eye, and the Brute,
+and killed all five;
+each melted into black, stinking ichor as it died.
+
 The Bat-Winged Creature
 : Eleven feet tall, with a bat’s wings folded at its back,
 standing at the center of the derro war camp beneath Ivory Lake
@@ -321,6 +339,17 @@ A stoic attalwen (an elf with a thin beard).
 Killed during the devastating caravan ambush
 in the Crystalsands Tundra.
 
+A New Patron
+: A tall black figure with wings and two red eyes
+that came to Kragor in a dream the night after the derro hunting party,
+after a vision of five bound prisoners—two dwarves, a drow, a bugbear, and an orc—
+force-fed bone-white meat by a dancing derro until they stopped struggling.
+It spoke in Abyssal, which Kragor had never learned and yet understood:
+_“Your former patron was unhappy with your work, so I bought your contract.”_
+The party has noticed a smell of sulfur whenever Kragor casts his spells,
+Kragor’s eldritch blast has begun to come out as searing light,
+and the babau who ambushed the company the next day called him _“vassal.”_
+
 Oltgar Dradegon
 : Proprietor of Oltgar's Chest on the Liber Disk.
 A bald, broad-shouldered dwarf who was whittling a duck
@@ -544,6 +573,11 @@ Her orders are to finish the mission as quickly as possible
 and then return to learn more about the camp’s creatures;
 once the party reaches its destination
 she will leave them, unless they choose to come with her.
+After the derro hunting party,
+troubled that such dim creatures had tracked the company at all,
+she resolved to tell the Dynasty about whatever is organizing them.
+A Kryn squad will meet her at the exit
+to go back with her to the war camp.
 
 Waffles
 : Kragor’s bat familiar.
