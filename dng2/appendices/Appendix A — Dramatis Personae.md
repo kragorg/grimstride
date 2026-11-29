@@ -171,7 +171,7 @@ Dolgrim Ashward
 and mentor to the young recruit Brennik Coalvein.
 A grizzled dwarven veteran.
 Killed during the caravan ambush
-in the Crystalsands Tundra.
+in the foothills where the Crystalsands Tundra gives way to the Flotket Alps.
 
 Elro Aldataur
 : The elf ranger appointed as leader of Palebank Village.
@@ -279,7 +279,8 @@ deep into Uthodurn's bedrock.
 
 Hildra Bronzebuckle
 : A teamster with the Palebank caravan.
-Killed during the ambush in the Crystalsands Tundra.
+Killed during the caravan ambush
+in the foothills where the Crystalsands Tundra gives way to the Flotket Alps.
 
 The Homunculus (Flea)
 : A bat-like creature roughly the size of a large cat,
@@ -376,7 +377,7 @@ Mireth Copperleaf
 : Captain of the Palebank caravan escort.
 A stoic attalwen (an elf with a thin beard).
 Killed during the devastating caravan ambush
-in the Crystalsands Tundra.
+in the foothills where the Crystalsands Tundra gives way to the Flotket Alps.
 
 A New Patron
 : A tall black figure with wings and two red eyes

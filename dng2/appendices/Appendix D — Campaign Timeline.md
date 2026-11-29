@@ -63,7 +63,7 @@ The adventure began in 835 Post-Divergence (PD). This timeline refers to the day
 - **28 Unndilar,** _Day 58_. The party explores Uthodurn, shops, become Friends of the Court, and re-unite briefly with Halite and Whisper before encountering a demon and a lich. Halite and Whisper then part ways with the party again. Kragor commissions an enchanted warhammer, mace, and chain shirt from Umagorn Smeltborne.
 - **27 Unndilar,** _Day 57_. The party arrives at Uthodurn late at night. Commander Tormund Ironfell sends them to the Broken Stool while he consults the palace.
 - **26 Unndilar,** _Day 56_. The party discovers a divine altar to Kord. Kragor receives a blessing.
-- **25 Unndilar,** _Day 55_. The caravan is ambushed in the foothills of the Flotket Alps and the artifact is taken.
+- **25 Unndilar,** _Day 55_. The caravan is ambushed in the foothills where the Crystalsands Tundra gives way to the Flotket Alps, and the artifact is taken.
 - **20 Unndilar,** _Day 50._ Gelidon, the Nightmare in Ivory, is sighted on the horizon.
 - **19 Unndilar,** _Day 49_. The party departs with a caravan to Uthodurn, protecting the transport of a powerful Aeorian artifact.
 - **17 Unndilar,** _Day 47_. Rimeflake departs for the mountains to hunt on their own.
