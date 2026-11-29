@@ -45,7 +45,9 @@ The adventure began in 835 Post-Divergence (PD). This timeline refers to the day
 
 ### Brussendar 835 PD
 
-- **10 Brussendar,** _Day 68_. The Underdark falls silent. Kragor’s eldritch blast comes out as searing light. Five babau ambush the party; one calls Kragor “vassal”. The party kills all five.
+- **12 Brussendar,** _Day 70_. Vornesh departs before dawn to aid the myconids. Essek detects someone scrying on Kragor. At the site where the Kryn worm team fell, the party finds signs of shadowghasts, moorbounders, and the Crimson Rider. Essek teleports the party back to Uthodurn, where Umagorn delivers their commissions.
+- **11 Brussendar,** _Day 69_. Vornesh kills a quasit tracking the party. The party runs for the Underdark exit and emerges at a Kryn camp, where Essek Thelyss, the Shadowhand, gives them three Fragments of Possibility.
+- **10 Brussendar,** _Day 68_. Kragor’s spells smell of sulfur, and his eldritch blast comes out as searing light. Five babau ambush the party; one calls Kragor “vassal”. The party kills all five.
 - **9 Brussendar,** _Day 67_. Vornesh reveals she will leave the party at its destination. The party ambushes and kills eight pursuing derro. That night Kragor dreams of a winged figure who says it has bought his contract.
 - **8 Brussendar,** _Day 66_. Doctor Pepe slips while scouting a derro war camp and is left dangling by one arm above it. The party barely escapes. Kragor has his first Entombed Dream in months.
 - **7 Brussendar,** _Day 65_. Serath volunteers the party to help the myconid Sovereign against the derro, then departs with Aedric, leaving Vornesh as guide. The party is ambushed by five oozes.
@@ -58,7 +60,7 @@ The adventure began in 835 Post-Divergence (PD). This timeline refers to the day
 
 ### Unndilar 835 PD
 
-- **28 Unndilar,** _Day 58_. The party explores Uthodurn, shops, become Friends of the Court, and re-unite briefly with Halite and Whisper before encountering a demon and a lich. Kragor commissions an enchanted warhammer, mace, and chain shirt from Umagorn Smeltborne.
+- **28 Unndilar,** _Day 58_. The party explores Uthodurn, shops, become Friends of the Court, and re-unite briefly with Halite and Whisper before encountering a demon and a lich. Halite and Whisper then part ways with the party again. Kragor commissions an enchanted warhammer, mace, and chain shirt from Umagorn Smeltborne.
 - **27 Unndilar,** _Day 57_. The party arrives at Uthodurn late at night. Commander Tormund Ironfell sends them to the Broken Stool while he consults the palace.
 - **26 Unndilar,** _Day 56_. The party discovers a divine altar to Kord. Kragor receives a blessing.
 - **25 Unndilar,** _Day 55_. The caravan is ambushed in the foothills of the Flotket Alps and the artifact is taken.

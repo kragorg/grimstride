@@ -191,6 +191,30 @@ The rest you know,
 as we all met on board the _Frostwind_
 on our way to Palebank Village.
 
+## Of Late
+
+Beneath Ivory Lake,
+Kragor’s Entombed Dreams returned after months of silence:
+“You flee. No matter. I may transact.”
+The next night he dreamed of five bound prisoners—
+two dwarves, a drow, a bugbear, and an orc—
+force-fed bone-white meat by a dancing derro
+until they stopped struggling.
+Then a tall, winged figure with red eyes
+spoke to him in Abyssal he had never learned:
+“Your former patron was unhappy with your work,
+so I bought your contract.”
+Since then his spells smell of sulfur,
+his eldritch blast burns as searing light,
+and a babau called him “vassal.”
+He introduced the company to the Shadowhand Essek Thelyss
+as “the Gardeners,”
+and Essek in turn detected powerful scrying on him.
+Lying awake at the Broken Stool,
+Kragor finally understood that Quajath had been his patron all along,
+though he never knowingly signed a contract.
+He suspects his new patron is the one watching.
+
 ## Appearance
 
 _From the journal of a traveler, name unknown, recovered from a windswept road north of Saltwallow Bog:_
@@ -218,6 +242,8 @@ He stands there, a charlatan of the mundane, his simple story a threadbare cloak
 - **Vargun the Steadfast**: Father. Righteous Brand veteran. Circumstances of death unknown.
 - **Ursa Rune-sight**: Mother. Righteous Brand veteran. Circumstances of death unknown.
 - **Dagmuk Rift-hand**: Mentor and tattooist. Righteous Brand veteran who served on the border near Xhorhas. Mysteriously disappeared after Kragor was summoned north by his patron.
+- **Quajath**: The Worm beneath Eiselcross. Former patron, whose dreams summoned Kragor north. Unhappy with his work, it sold his contract.
+- **A New Patron**: A tall black figure with wings and two red eyes, speaking Abyssal. Came to Kragor in a dream and claimed to have bought his contract.
 
 Ever since his mentor Dagmuk disappeared, Kragor has no one.
 He bitterly holds on to what little memory of his parents he has.

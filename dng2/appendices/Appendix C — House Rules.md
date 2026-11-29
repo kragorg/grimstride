@@ -19,7 +19,7 @@ The _Player’s Handbook_ description reads:
 
 **House rule:** Alternatively, you can choose to spend one of your luck points after you roll the die, but before the outcome is determined; or when an attack roll is made against you. Roll a d20, and then choose whether to use the original roll or the re-roll. (Adopted from _2014 PHB_.)
 
-### Tattooist’s Tools
+## Tattooist’s Tools
 
 _Homebrew_
 
@@ -182,3 +182,39 @@ Table: Eldritch Tattoo Costs
 | 4           | 10 days | 1,000 GP  |
 | 5           | 25 days | 1,500 GP  |
 
+
+## Fragment of Possibility {#fragment-of-possibility .item}
+<span class="item-type">_Wondrous item (gem)_</span>
+
+_Source: Homebrew, adapted from Explorer’s Guide to Wildemount_
+
+The _Explorer’s Guide to Wildemount_ describes the Fragment of Possibility granted by a _Luxon Beacon_:
+
+> **Fragment of Possibility.** A creature that touches the beacon and
+> concentrates for 1 minute receives a Fragment of Possibility, which
+> looks like a Tiny, grayish bead of energy that follows the creature
+> around, staying within 1 foot of it at all times. The fragment lasts
+> for 8 hours or until used. Once the beacon grants a Fragment of
+> Possibility, it can’t grant another until the next dawn. A creature
+> with a Fragment of Possibility from a _Luxon Beacon_ can’t gain another
+> Fragment of Possibility from any source.
+>
+> When a creature with a Fragment of Possibility makes an attack roll,
+> an ability check, or a saving throw, it can expend its fragment to
+> roll an additional d20 and choose which of the d20s to use.
+> Alternatively, when an attack roll is made against the creature, it
+> can expend its fragment to roll a d20 and choose which of the d20s to
+> use, the one it rolled or the one the attacker rolled.
+>
+> If the original d20 roll has advantage or disadvantage, the creature
+> rolls its d20 after advantage or disadvantage has been applied to the
+> original roll.
+
+**House rule:** A Fragment of Possibility can also be held in a gem:
+a faceted crystal cut as a dodecahedron, with a faint shimmer inside.
+A fragment held in a gem works as described above, except:
+
+- It lasts until it is used, rather than for 8 hours.
+- The gem can be given to another creature. Only the creature holding it can expend the fragment.
+- Expending the fragment spends the gem.
+- A creature can carry more than one gem, but can expend only one Fragment of Possibility on any single roll.

@@ -4,11 +4,9 @@ Adventurers
 : The primary group consisting of
 [Doctor Pepe](dng2--doctor-pepe.html),
 [Elara Starglimmer](dng2--elara-starglimmer.html),
-Halite the Goliath,
 [Kragor Grimstride](dng2--kragor-grimstride.html),
 [Scarlet Tanager](dng2--scaralet-tanager.html),
-[Therin Sunscale](dng2--therin-sunscale.html),
-and Whisper of Misty Valley.
+and [Therin Sunscale](dng2--therin-sunscale.html).
 Doctor Pepe, Elara, Kragor, and Scarlet
 have been hailed as heroes in Palebank Village
 for saving a local family from
@@ -21,9 +19,13 @@ to protect the transfer
 of a powerful Aeorian artifact
 to Uthodurn—a mission that ended
 in a devastating ambush.
-Halite and Whisper recently rejoined the group in Uthodurn
+Former members Halite the Goliath and Whisper of Misty Valley
+rejoined the group briefly in Uthodurn
 following a guiding contract cut short
-by their client’s death in Eiselcross.
+by their client’s death in Eiselcross,
+and parted ways with it again after Kaspien’s laboratory.
+Kragor introduced the company to the Shadowhand
+as _“the Gardeners.”_
 
 Aedric Olios
 : A drow Echo Knight
@@ -34,6 +36,8 @@ signifying the most faithful and adept of the Aurora Watch.
 Following the audience at the myconid colony,
 Aedric returned to Xhorhas alongside Serath,
 while Vornesh Tasithar remained with the party.
+He rejoined the party at the Underdark exit
+and returned with them to Uthodurn.
 
 Ava Endlewood
 : Proprietress of the Plexus Post, an antique and curiosity shop
@@ -72,6 +76,9 @@ and derro in their dozens and dozens.
 When Doctor Pepe’s footing gave and left him hanging over the cavern
 by a wrenched shoulder, it was this creature that said _“Kill him!”_
 and the place filled with the noise of wings and running feet.
+It has spiked wings and wields a glowing whip on the derro.
+The Shadowhand could not name it,
+but judged the company lucky to have escaped it.
 
 Borant
 : The dwarven desk attendant at the Vellum Steeple.
@@ -92,6 +99,8 @@ whose death in the ambush hit the young recruit hard.
 He lives on the Volition Disk near the copper mines.
 He has been officially assigned by the Glassblades, alongside Commander Hilda,
 to accompany the party on their expedition south to track the stolen purple worm.
+Satisfied with the findings at the Kryn worm site,
+he returned to Uthodurn with the party.
 
 Caelynn Whisperwind
 : A hardy teamster and the sole surviving crew member
@@ -113,6 +122,9 @@ whose face resembled dry, stretched parchment.
 Riding a fearsome Moorbounder and wielding a cursed glaive,
 they led the ambush against the caravan
 and successfully stole the Aeorian artifact.
+A scrap of the rider’s red-and-gold cloth
+found at the Kryn worm site
+ties them to the worm’s theft.
 
 Donal
 : An older dwarven patron at the Broken Stool tavern
@@ -189,6 +201,17 @@ noted the inconsistency of undead among Kryn forces,
 and named the adventurers Glassblade Friends of the Court.
 She asked them not to pursue the stolen artifact further.
 
+Essek Thelyss, the Shadowhand
+: A floating, youthful-looking drow of high rank in the Kryn Dynasty,
+to whom even Serath and Vornesh defer.
+He met the company at the Kryn camp beyond the Underdark exit
+and gave them three Fragments of Possibility.
+He could not name the bat-winged creature of the derro war camp,
+but judged the company lucky to have escaped it.
+He detected powerful scrying on Kragor,
+and wants someday to discuss Kragor’s magic.
+He teleported the company back to Uthodurn.
+
 Faelan Duskwood
 : A veteran Glassblade killed during the caravan ambush.
 He identified the distant winged silhouette
@@ -230,7 +253,9 @@ The client was killed by a remorhaz
 before the expedition had properly begun;
 they brought the body home and earned their fee.
 Halite and Whisper rejoined the party
-on the Auger Trail in Uthodurn.
+on the Auger Trail in Uthodurn,
+fought beside them in Kaspien’s laboratory,
+and parted ways with them again soon after.
 
 Hilda
 : Proprietress of the Softer Stone Forge,
@@ -307,6 +332,14 @@ Kragor recently experienced a profound vision of her
 and received a lingering, warming blessing
 at an ancient mountain shrine dedicated to the god.
 
+The Kryn Worm Team
+: The squad of Kryn scouts who rode a purple worm
+north of the Dunrock Mountains and were slaughtered.
+At the site, beyond the Underdark exit,
+the party found traces of shadowghasts, moorbounders,
+and the Crimson Rider.
+The Shadowhand says it took powerful arcane magic to steal the worm.
+
 Luda
 : Proprietress of the Broken Stool,
 a tavern on the Volition Disk of Uthodurn.
@@ -314,6 +347,12 @@ An older female dwarf with gray-brown hair,
 mutton-chop sideburns, and old scars on her chin and clavicle.
 She provided the party lodging and meals on their arrival
 and proved a useful source of local gossip and shopping recommendations.
+
+The Luxon
+: Revered by the Kryn Dynasty
+and central to dunamancy.
+The Shadowhand called the Fragments of Possibility
+a blessing of the Luxon.
 
 Margrethe
 : A scholar based in Zemniaz
@@ -346,9 +385,12 @@ after a vision of five bound prisoners—two dwarves, a drow, a bugbear, and an 
 force-fed bone-white meat by a dancing derro until they stopped struggling.
 It spoke in Abyssal, which Kragor had never learned and yet understood:
 _“Your former patron was unhappy with your work, so I bought your contract.”_
+That former patron was Quajath.
 The party has noticed a smell of sulfur whenever Kragor casts his spells,
 Kragor’s eldritch blast has begun to come out as searing light,
 and the babau who ambushed the company the next day called him _“vassal.”_
+The Shadowhand has detected powerful scrying on Kragor;
+Kragor suspects his new patron.
 
 Oltgar Dradegon
 : Proprietor of Oltgar's Chest on the Liber Disk.
@@ -399,6 +441,13 @@ Words in no language he knew formed in his head,
 and he understood them, or thought he did:
 _“You flee. No matter. I may transact.”_
 He woke feeling dirt in his throat.
+Quajath was Kragor’s patron,
+though Kragor never knowingly signed a contract.
+
+The Quasit
+: A fiend that tracked the party through the Underdark
+until Vornesh killed it.
+She warned that whoever sent it would soon miss it.
 
 Reani
 : An aasimar who lives near the Anvil of Smeltborne
@@ -443,6 +492,12 @@ Built to guard the laboratory,
 it is bound to an amulet taken from Kaspien’s throat.
 After Scarlet commandeered the amulet,
 the golem now answers to her commands.
+
+Shadowghasts
+: Necromantic ghasts that fought beside the Crimson Rider
+in the caravan ambush—proof the Kryn were not behind it,
+since they abhor undead.
+A shadowghast’s claw was found at the Kryn worm site.
 
 The Sovereign
 : The towering, telepathic leader of the myconid circle,
@@ -494,6 +549,9 @@ back to Xhorhas by the Bright Queen. Before departing with Aedric,
 he pledged the adventurers to the myconid Sovereign as the Dynasty’s aid,
 left Vornesh Tasithar to guide them, and entrusted Kragor
 with a sealed letter of passage bearing the dodecahedron seal.
+He met the party at the Underdark exit,
+introduced them to the Shadowhand,
+and returned with them to Uthodurn for a debriefing at the palace.
 
 Thilda
 : A perpetually exhausted dwarven pelt-sharer
@@ -549,6 +607,8 @@ His forge is surrounded by flowers,
 courtesy of a local aasimar named Reani.
 He accepted commissions from the party
 for enchanted weapons and elven chain.
+He delivered Kragor’s warhammer and elven chain and Therin’s mace
+when the party returned from the Underdark.
 
 Umber Hulks
 : Tall, bipedal burrowers with a hard carapace like an insect’s,
@@ -557,6 +617,10 @@ Vornesh suspects them of boring the fresh tunnels
 the party ran past while fleeing the derro war camp.
 Brennik has seen them before,
 but has never run into one.
+
+Vonbrag
+: Barkeep of the Tumbled Tankards in Uthodurn.
+He pointed Doctor Pepe to the Plexus Post for _“importing.”_
 
 Vornesh Tasithar
 : A drow Echo Knight
@@ -576,8 +640,9 @@ she will leave them, unless they choose to come with her.
 After the derro hunting party,
 troubled that such dim creatures had tracked the company at all,
 she resolved to tell the Dynasty about whatever is organizing them.
-A Kryn squad will meet her at the exit
-to go back with her to the war camp.
+She killed a quasit tracking the party,
+led them to the exit,
+and then left to aid the myconids.
 
 Waffles
 : Kragor’s bat familiar.
@@ -593,7 +658,9 @@ Whisper moves through crowded spaces
 with the unhurried ease of someone
 accustomed to being the most dangerous person
 in any crowd they care to enter.
-They rejoined the party on the Auger Trail in Uthodurn.
+She rejoined the party on the Auger Trail in Uthodurn,
+fought beside them in Kaspien’s laboratory,
+and parted ways with them again soon after.
 
 The Winged Speakers
 : Fliers that share the derro war camp beneath Ivory Lake,
@@ -603,3 +670,5 @@ That one passed Doctor Pepe in a wide stretch of the dark,
 close enough to move the air, and muttered _“Smell wormkin, no worm”_ as it went.
 Scarlet, watching from the ridge, counted at least two,
 each about two feet tall, with greenish skin.
+One likely passed the party’s camp
+the night after the babau.

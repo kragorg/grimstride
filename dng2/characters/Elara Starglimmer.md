@@ -20,3 +20,5 @@ Her heart beats in time with the world's natural rhythm, perpetual melodies seek
 Elara's journey is one of self-discovery and stewardship. She travels the lands in search of forgotten legends and hidden dangers, all while composing an opus of nature's splendor to mesmerize and educate. Her ballads, while delightful to audiences, bear an underlying message: a reminder of the delicate equilibrium that exists in nature and the constant need to nurture and protect it.
 
 Each performance is a chance to inspire change; each ally, a potential partner in her quest to preserve her beloved wilderness. And while she values the joy of song and celebration, the threads of destiny that tie her to the cosmos beckon her to uncover the full extent of her capabilities—her truest calling as both bard and guardian of the natural realm.
+
+In Uthodurn, Elara’s harp won over taverns and diplomats alike. In the Underdark she sang fallen companions back to their feet. She refused to be led blindly through its tunnels, so she mapped them on the run and gave the map to the Shadowhand Essek Thelyss.

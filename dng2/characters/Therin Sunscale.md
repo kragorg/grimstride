@@ -11,18 +11,12 @@ who did not hesitate to charge
 a deadly, panther-riding assassin
 in a desperate attempt
 to protect their cargo.
-Though the adventurers do not know him very well yet,
-they quickly learned
-to respect his resilience
-after he survived
-being struck down
-and drained of his life force
-by a cursed glaive.
 Possessing striking golden eyes and a stalwart demeanor,
-Therin has taken solemn responsibility for safeguarding
-the meager remnants of their looted transport—
-a magical dagger and a strange Aeorian orb.
-He now travels onward with his new companions
-into the grand, mithril-inlaid gates of Uthodurn,
-ready to face the daunting task
-of answering for their disastrous expedition.
+he soon earned the adventurers’ respect for his resilience,
+surviving a cursed glaive that drained his life force,
+an avalanche, and a freezing underground river.
+Yet the red-and-gold colors of the rider
+who nearly killed him on the tundra
+can still send him backing away, ready to bolt.
+He now carries an enchanted mace forged by Umagorn Smeltborne
+and still owes Kragor the deposit on it.
