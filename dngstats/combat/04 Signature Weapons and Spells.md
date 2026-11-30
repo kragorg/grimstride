@@ -17,7 +17,7 @@ The weapon or spell each hero turned to most often against the foes in *The Vanq
 
 *Foes* is the number of vanquished foes the signature weapon or spell was used on, whether or not it struck the final blow.
 
-## The heroes’ favourite spells
+## The heroes’ favorite spells
 
 | Spell | Foes |
 |:---|---:|
@@ -30,7 +30,7 @@ The weapon or spell each hero turned to most often against the foes in *The Vanq
 | Screaming Maelstrom | 5 |
 | Ice Knife | 5 |
 
-## The heroes’ favourite weapons
+## The heroes’ favorite weapons
 
 | Weapon or attack | Foes |
 |:---|---:|

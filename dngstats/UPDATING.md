@@ -177,7 +177,7 @@ the right place.
 | Kill Leaderboard | Credited kills per person and campaign; heroes and allies in one table, sorted by total. Footnote what was not counted. |
 | Assist Leaderboard | One assist per entry to each contributor other than the killer. Leave out one-off helpers (Remorhaz crew, Bret). *Assists per kill* = assists ÷ credited kills (`—` with none). |
 | Kill-Steal Index | One count per entry with credited kills. *Alone*: no other contributors. *Worked for it*: `killer_prior_hits`. *Swooped in*: everything else. Index = swooped ÷ kills. List people with ≥ 3 kills. *Greatest swoops*: top 6 by number of other contributors. |
-| Signature Weapons and Spells | Each person’s method counts once per foe, whether it was the killing blow or an earlier hit. Signature = most-used; *Deadliest* = most-used killing method among credited kills, ties listed as `(N each)`; *Also* = the next three. Rows: the 7 heroes, then Gerhard, Vornesh and Brennik. The favourite-spell and favourite-weapon tables (top 8, heroes only) split methods by case. |
+| Signature Weapons and Spells | Each person’s method counts once per foe, whether it was the killing blow or an earlier hit. Signature = most-used; *Deadliest* = most-used killing method among credited kills, ties listed as `(N each)`; *Also* = the next three. Rows: the 7 heroes, then Gerhard, Vornesh and Brennik. The favorite-spell and favorite-weapon tables (top 8, heroes only) split methods by case. |
 | Bestiary | Every entry and every ending, summed by `count`: by type, kinds vanquished ≥ 3 times, and the one-of-a-kind list. |
 | Deadliest Places | All foes by `count`. Group `Salsvault, <room>` under Salsvault and `The Underdark…` under The Underdark; then list Salsvault room by room. |
 | Unusual Endings | Every entry whose ending is not `killed`, with a one-sentence hand-written account. |
@@ -235,7 +235,7 @@ What each list means:
 
 | Page | Rule |
 |---|---|
-| Scarlet’s Wild Shapes | Transformations by form, with the first session; purposes in four hand-assigned groups: *Fighting*, *Scouting and sneaking*, *Hard labour and travel*, *Escaping a grapple*; and every form break. |
+| Scarlet’s Wild Shapes | Transformations by form, with the first session; purposes in four hand-assigned groups: *Fighting*, *Scouting and sneaking*, *Hard labor and travel*, *Escaping a grapple*; and every form break. |
 | Knocked Out, Healed and Rescued | Per hero: knock-outs, heals received (incl. self), rescues received, heals given to others, rescues of others (every named rescuer, including inside “the party (…)”, gets one). *Healer and patient*: top 5 pairs, heroes only, no self-heals. *Every rescue*: all rescues, allies marked. |
 | What Knocked the Heroes Down | Heroes’ knock-outs only, by foe type and then by foe. Allies go in one sentence. |
 | Kragor’s Entombed Dreams | Entombed dreams in order with day, date, session and a one-sentence description; other dreams in a second table. Update the gap figures in the intro. |

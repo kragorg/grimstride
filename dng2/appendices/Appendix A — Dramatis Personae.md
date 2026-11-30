@@ -41,7 +41,7 @@ and returned with them to Uthodurn.
 
 Ava Endlewood
 : Proprietress of the Plexus Post, an antique and curiosity shop
-on the Liber Disk of Uthodurn.
+on the Liber Disc of Uthodurn.
 A woman of wide shoulders and fine, long gray-green hair,
 she stocks rare magical items
 and has hinted at a willingness
@@ -86,7 +86,7 @@ He provided Kragor with research regarding the flesh-eating Mawcotters,
 unwittingly serving as a distraction while Doctor Pepe infiltrated the restricted archives.
 
 Borric
-: A fastidious dwarven assistant at Padillia’s shop on the Liber Disk.
+: A fastidious dwarven assistant at Padillia’s shop on the Liber Disc.
 He handles fittings and measurements
 with an air of grave professionalism.
 
@@ -96,7 +96,7 @@ and the sole surviving guard of the Palebank caravan,
 pulled from the wreckage of the lead wagon.
 His mentor was Sergeant Dolgrim Ashward,
 whose death in the ambush hit the young recruit hard.
-He lives on the Volition Disk near the copper mines.
+He lives on the Volition Disc near the copper mines.
 He has been officially assigned by the Glassblades, alongside Commander Hilda,
 to accompany the party on their expedition south to track the stolen purple worm.
 Satisfied with the findings at the Kryn worm site,
@@ -109,7 +109,7 @@ She managed the Flot goats
 and escaped the ambush by slipping into the blinding rain.
 
 Cara
-: A worker at the Luddenbrock mines on the Volition Disk of Uthodurn.
+: A worker at the Luddenbrock mines on the Volition Disc of Uthodurn.
 She peered through a fissure the mining crew had broken into
 and reported seeing something made of teeth
 before collapsing unconscious.
@@ -198,7 +198,7 @@ she authorized the Palebank caravan
 and debriefed the party on its catastrophic outcome.
 She revealed the Kryn Dynasty’s likely involvement in the ambush,
 noted the inconsistency of undead among Kryn forces,
-and named the adventurers Glassblade Friends of the Court.
+and named the adventurers Friends of the Court.
 She asked them not to pursue the stolen artifact further.
 
 Essek Thelyss, the Shadowhand
@@ -259,7 +259,7 @@ and parted ways with them again soon after.
 
 Hilda
 : Proprietress of the Softer Stone Forge,
-a bakery on the Liber Disk two blocks from Padillia’s Boutiques.
+a bakery on the Liber Disc two blocks from Padillia’s Boutiques.
 A stout female dwarf with gray hair pulled into a tight bun
 and wide, capable hands.
 Her black moss cupcake—
@@ -343,7 +343,7 @@ The Shadowhand says it took powerful arcane magic to steal the worm.
 
 Luda
 : Proprietress of the Broken Stool,
-a tavern on the Volition Disk of Uthodurn.
+a tavern on the Volition Disc of Uthodurn.
 An older female dwarf with gray-brown hair,
 mutton-chop sideburns, and old scars on her chin and clavicle.
 She provided the party lodging and meals on their arrival
@@ -369,7 +369,7 @@ but the warning arrived unread.
 Marva Coalvein
 : Brennik’s mother.
 An older dwarven woman
-who received the party at the Coalvein home on the Volition Disk
+who received the party at the Coalvein home on the Volition Disc
 with the wariness of someone
 who has had too many difficult conversations recently.
 
@@ -394,7 +394,7 @@ The Shadowhand has detected powerful scrying on Kragor;
 Kragor suspects his new patron.
 
 Oltgar Dradegon
-: Proprietor of Oltgar's Chest on the Liber Disk.
+: Proprietor of Oltgar's Chest on the Liber Disc.
 A bald, broad-shouldered dwarf who was whittling a duck
 when the party visited.
 His shop's interior is decorated
@@ -408,7 +408,7 @@ Oryn Hammerglass
 
 Padillia
 : Proprietress of Padillia’s Boutique of Ample Armaments
-and Boutique of Bountiful Provisions on the Liber Disk.
+and Boutique of Bountiful Provisions on the Liber Disc.
 A tall, broad-shouldered Attalwen with copper-colored hair.
 Her assistant Borric handles fittings and measurements.
 
@@ -452,7 +452,7 @@ She warned that whoever sent it would soon miss it.
 
 Reani
 : An aasimar who lives near the Anvil of Smeltborne
-on the Liber Disk of Uthodurn.
+on the Liber Disc of Uthodurn.
 She is responsible for the profusion of flowers
 decorating Umagorn’s forge.
 Described by Umagorn as having a heart of gold
@@ -601,7 +601,7 @@ until Kragor subtly used a *Suggestion* enchantment
 to convince him the expedition was the best path for his son's recovery.
 
 Umagorn Smeltborne
-: Master smith at the Anvil of Smeltborne on the Liber Disk.
+: Master smith at the Anvil of Smeltborne on the Liber Disc.
 A young dwarf with long blonde braided hair
 and a magnificent braided mustache.
 His forge is surrounded by flowers,

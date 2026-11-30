@@ -1,10 +1,10 @@
 # Places Visited and Heard Of
 
-*Appendix I — The Gazetteer* of *Dungeons & Gardens II* lists 98 places. The company has set foot in 75 of them; the other 23 it knows only from talk, letters, and dreams. Uthodurn alone holds 25 of the places visited.
+*Appendix I — The Gazetteer* of *Dungeons & Gardens II* lists 104 places. The company has set foot in 80 of them; the other 24 it knows only from talk, letters, and dreams. Uthodurn alone holds 25 of the places visited.
 
 | Gazetteer section | Visited | Only heard of |
 |:---|---:|---:|
-| The North | 11 | 2 |
+| The North | 16 | 3 |
 | Ships | 2 | 1 |
 | The Road to Uthodurn | 4 | · |
 | Uthodurn | 25 | · |
@@ -14,11 +14,12 @@
 | The Bleak Plain | 3 | · |
 | Beyond the Map | · | 12 |
 | Dreams | · | 2 |
-| **All** | **75** | **23** |
+| **All** | **80** | **24** |
 
 ## Only heard of
 
 - Aeor: the fallen flying city; the company has explored only its ruins
+- Balenpost: the Cerberus Assembly’s outpost, where Scarlet sent the undead wanderer
 - Icehaven: where Kragor took ship before the story began
 - The *Frostfang*: the party saw only its wreckage
 - The Rime Plains
@@ -48,14 +49,14 @@ The session in which the company first set foot in each place visited. The most 
 
 | Session | New places visited |  |
 |:---|---:|:---|
-| [Prologue](dng1--prologue.html) | · |  |
-| [Ch1](dng1--chapters-1-welcome-to-palebank-village.html) | 2 | ████ |
+| [Prologue](dng1--prologue.html) | 2 | ████ |
+| [Ch1](dng1--chapters-1-welcome-to-palebank-village.html) | 5 | █████████ |
 | [Ch2](dng1--chapters-2-pelc-s-curiosities.html) | · |  |
 | [Ch3](dng1--chapters-3-secrets-of-croaker-cave.html) | 1 | ██ |
-| [Ch4](dng1--chapters-4-frigid-woe.html) | 1 | ██ |
+| [Ch4](dng1--chapters-4-frigid-woe.html) | 2 | ████ |
 | [Ch5](dng1--chapters-5-journey-to-eiselcross.html) | 2 | ████ |
 | [Ch6](dng1--chapters-6-intermission.html) | 1 | ██ |
-| [Ch7](dng1--chapters-7-the-frozen-path.html) | 1 | ██ |
+| [Ch7](dng1--chapters-7-the-frozen-path.html) | 2 | ████ |
 | [Ch8](dng1--chapters-8-enter-salsvault.html) | 1 | ██ |
 | [Ch9](dng1--chapters-9-the-sunken-hall.html) | 1 | ██ |
 | [Ch10](dng1--chapters-10-echoes-of-aeor.html) | · |  |

@@ -194,7 +194,7 @@ She sweeps an arm around the disparate groups of adventurers milling about near 
 
 Halite asks, “Can you point us towards provisions? Snowshoes, perhaps?”
 
-Morgo nods. “Aye, plenty o’ folk lookin’ to sell you gear. Some make more coin tradin’ than diggin’. Follow me.” She leads them through the camp to another large, fur-lined yurt. “You can bunk here. Belonged to some rich elf lordling. Came lookin’ for adventure, poor sod. Got himself eaten by a sabre-tooth tiger his first day out.”
+Morgo nods. “Aye, plenty o’ folk lookin’ to sell you gear. Some make more coin tradin’ than diggin’. Follow me.” She leads them through the camp to another large, fur-lined yurt. “You can bunk here. Belonged to some rich elf lordling. Came lookin’ for adventure, poor sod. Got himself eaten by a saber-tooth tiger his first day out.”
 
 Scarlet’s eyes widen. “In the yurt?!”
 

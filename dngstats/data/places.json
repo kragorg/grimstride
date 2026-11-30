@@ -4,42 +4,49 @@
     "name": "Eiselcross",
     "status": "visited",
     "first_session": "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
-    "quote": "The frozen north across the Frigid Depths, where the sun at its highest “is not very high at all.” Quajath slumbers deep beneath its ice,"
+    "quote": "The frozen isles across the Frigid Depths, where the sun at its highest “is not very high at all.” Quajath, the ancient Undermaw, slumbers beneath"
   },
   {
     "section": "The North",
     "name": "Aeor",
     "status": "heard_of",
-    "first_session": "dng1/chapters/2024-12-20 — Dungeons and Gardens.md",
-    "quote": "The fallen flying city of Eiselcross, brought crashing down by the Prime Deities some fifty years before the Divergence. Its ruins still give up wonders"
+    "first_session": "dng1/chapters/2024-12-20 — Prologue.md",
+    "quote": "The flying city of mages who built weapons to kill the gods, hurled into Eiselcross during the Calamity by gods both Prime and Betrayer. Its"
   },
   {
     "section": "The North",
     "name": "Syrinlya",
     "status": "visited",
     "first_session": "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
-    "quote": "An Uthodurnian outpost on Eiselcross, a howling landscape of frozen yurts. The Buyer held court here in an opulent, incense-filled tent and bought the company’s"
+    "quote": "An outpost of Uthodurn on Foren, one of the Isles of Eiselcross, a howling sprawl of frozen yurts with no proper shops, only trade and"
+  },
+  {
+    "section": "The North",
+    "name": "The Thin Sheets",
+    "status": "visited",
+    "first_session": "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+    "quote": "The region of Foren where the glacial ice runs thin, where Salsvault lies, about two hundred miles northwest of Syrinlya. Orvo Mustave warned of it:"
   },
   {
     "section": "The North",
     "name": "Salsvault",
     "status": "visited",
     "first_session": "dng1/chapters/2025-08-30 — Dungeons and Gardens.md",
-    "quote": "An Aeorian ruin two hundred miles northwest of Syrinlya, a sloped and ancient structure that was sinking into the frozen earth even as the company"
+    "quote": "An Aeorian ruin in the Thin Sheets, two hundred miles northwest of Syrinlya, a sloped and ancient structure that was sinking into the frozen earth"
   },
   {
     "section": "The North",
     "name": "The Elemental’s Cavern",
     "status": "visited",
     "first_session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
-    "quote": "A vast cavern near Salsvault, found by Halite and Whisper by following a plume of steam up a mountainside. A hot spring warms it, and"
+    "quote": "A vast cavern a few miles from Salsvault, found by Halite and Whisper by following a plume of steam up a mountainside. A hot spring"
   },
   {
     "section": "The North",
     "name": "Foren",
     "status": "visited",
     "first_session": "dng1/chapters/2025-05-11 — Dungeons and Gardens.md",
-    "quote": "The merciless plains crossed on the eleven-day trek to Salsvault under the baleful light of Ruidus. Elara’s song recalls “the oppressive cold of Foren.” On"
+    "quote": "The largest of the Isles of Eiselcross, home to Syrinlya, whose merciless plains the company crossed on the eleven-day trek to Salsvault under the baleful"
   },
   {
     "section": "The North",
@@ -50,16 +57,23 @@
   },
   {
     "section": "The North",
+    "name": "Balenpost",
+    "status": "heard_of",
+    "first_session": "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+    "quote": "A fort of frozen logs on Foren, where the Cerberus Assembly oversees explorers hunting Aeorian relics. When the undead wanderer rasped, “Where is Lucien?”, Scarlet"
+  },
+  {
+    "section": "The North",
     "name": "The Greying Wildlands",
     "status": "visited",
     "first_session": "dng1/chapters/2025-02-16 — Dungeons and Gardens.md",
-    "quote": "The wild country of the north. Kragor carried the white dragon egg back to the Greying Wildlands and watched over it until it hatched. A"
+    "quote": "The frozen, wind-scoured country south of Eiselcross, where Palebank Village clings to the coast and Gerhard Eisner’s fishing family has its roots. Kragor watched over"
   },
   {
     "section": "The North",
     "name": "Palebank Village",
     "status": "visited",
-    "first_session": "dng1/chapters/2024-12-20 — Dungeons and Gardens.md",
+    "first_session": "dng1/chapters/2024-12-20 — Prologue.md",
     "quote": "A ragged clutch of wooden hovels clinging to the cliffs like frozen barnacles, and the northernmost outpost of Uthodurn, governed by the elf ranger Elro"
   },
   {
@@ -71,10 +85,38 @@
   },
   {
     "section": "The North",
+    "name": "Urgon’s Cabin",
+    "status": "visited",
+    "first_session": "dng1/chapters/2025-02-16 — Dungeons and Gardens.md",
+    "quote": "Urgon Wenth’s home in Palebank, close by Tulgi’s, which Elro admitted remained unexplored, and where a Glassblade stood post. Beneath the mounted head of a"
+  },
+  {
+    "section": "The North",
+    "name": "Tulgi’s Cabin",
+    "status": "visited",
+    "first_session": "dng1/chapters/2025-02-16 — Dungeons and Gardens.md",
+    "quote": "The snow-burdened cabin of the solitary trapper Tulgi Lutan, its untouched exterior and shuttered windows belying the warmth of a fierce fire. Tracks led here"
+  },
+  {
+    "section": "The North",
+    "name": "Pelc’s Curiosities",
+    "status": "visited",
+    "first_session": "dng1/chapters/2025-02-16 — Dungeons and Gardens.md",
+    "quote": "Palebank’s antique shop, marked by a dragon-gilded “P.” Aeorian items were sold here two months before, two blue glass vials among them, and Tulgi Lutan"
+  },
+  {
+    "section": "The North",
     "name": "Croaker Cave",
     "status": "visited",
     "first_session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
-    "quote": "A cave near Palebank, shunned for its giant, man-swallowing ice frogs, and the hideout of Hulil Lutan, priestess of Tiamat. Doctor Pepe joined the company"
+    "quote": "A cave near Palebank, shunned for its giant, man-swallowing ice frogs, and the hideout of Hulil Lutan, priestess of Tiamat. Doctor Pepe, who had shadowed"
+  },
+  {
+    "section": "The North",
+    "name": "Mathias’s Stuffs",
+    "status": "visited",
+    "first_session": "dng1/chapters/2025-03-30 — Dungeons and Gardens.md",
+    "quote": "A Palebank shop with all the disarrayed charm of a barn filled with a collector’s treasures, kept by the harried elf Mathias. Here the company"
   },
   {
     "section": "The North",
@@ -88,28 +130,28 @@
     "name": "Icehaven",
     "status": "heard_of",
     "first_session": "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
-    "quote": "The port where the voyage north began. Kragor arrived there after four weeks on the road from Bladegarden, watching it emerge from the Zemni Fields"
+    "quote": "The Empire’s port on the northeastern shore of the Zemni Fields, where the voyage north began. Kragor arrived there after four weeks on the road"
   },
   {
     "section": "Ships",
     "name": "The Frostwind",
     "status": "visited",
-    "first_session": "dng1/chapters/2024-12-20 — Dungeons and Gardens.md",
-    "quote": "The sturdy, if somewhat cramped, longship that carried the company from Icehaven across the Frigid Depths to Palebank. As Kragor put it, _“we all met"
+    "first_session": "dng1/chapters/2024-12-20 — Prologue.md",
+    "quote": "The sturdy, if somewhat cramped, longship that carried the company from Icehaven across the Frigid Depths to Palebank. As Kragor put it, “we all met"
   },
   {
     "section": "Ships",
     "name": "The Remorhaz",
     "status": "visited",
     "first_session": "dng1/chapters/2025-03-30 — Dungeons and Gardens.md",
-    "quote": "Captain Stonebeard’s ship, which carried the company from Palebank to Syrinlya and, once repaired, back across the Frigid Depths on a blessedly uneventful voyage. Its"
+    "quote": "Captain Stonebeard’s ship, bound to the Glassblades’ rounds, which carried the company from Palebank to Syrinlya and, after weeks of repair, back across the Frigid"
   },
   {
     "section": "Ships",
     "name": "The Frostfang",
     "status": "heard_of",
     "first_session": "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
-    "quote": "Captain Gerhard Eisner’s ship, destroyed by a giant squid in the fog of the Frigid Depths. The _Remorhaz_ pulled three survivors from the wreckage: Gerhard,"
+    "quote": "Captain Gerhard Eisner’s ship, lost in the fog of the Frigid Depths, where a giant squid attacked its survivors. The Remorhaz pulled three survivors from"
   },
   {
     "section": "The Road to Uthodurn",
@@ -130,7 +172,7 @@
     "name": "The Ambush Site",
     "status": "visited",
     "first_session": "dng2/sessions/2026-02-28.md",
-    "quote": "The caravan’s camp in the jagged foothills where the Crystalsands Tundra gives way to the Flotket Alps, at once the tundra’s last ground and the"
+    "quote": "The caravan’s stopping place for the night in the jagged foothills where the Crystalsands Tundra gives way to the Flotket Alps, at once the tundra’s"
   },
   {
     "section": "The Road to Uthodurn",
@@ -144,49 +186,49 @@
     "name": "Uthodurn",
     "status": "visited",
     "first_session": "dng2/sessions/2026-02-28.md",
-    "quote": "The grand mountainside city of dwarves and elves, founded in 35 PD and ruled by the Diarchy, a king and queen whose ministers include Ërethyn"
+    "quote": "The grand mountainside city of dwarves and elves, founded by dwarves nearly eight hundred years ago, and the capital of the Diarchy of Uthodurn, a"
   },
   {
     "section": "Uthodurn",
     "name": "The Gates of Uthodurn",
     "status": "visited",
     "first_session": "dng2/sessions/2026-02-28.md",
-    "quote": "Immense doors of dark polished stone, inlaid with sweeping veins of mithral and hewn into the sheer face of the mountain above a leveled plateau,"
+    "quote": "Immense doors of dark polished stone, inlaid with sweeping veins of mithral and hewn into the sheer face of the mountain at the back of"
   },
   {
     "section": "Uthodurn",
     "name": "The Auger Trail",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "Uthodurn’s primary artery: a broad spiral stair descending into the living rock, a full hundred and fifty feet from the surface to the Volition Disk"
+    "quote": "Uthodurn’s primary artery: a broad spiral stair descending into the living rock, a full hundred and fifty feet from the surface to the Volition Disc"
   },
   {
     "section": "Uthodurn",
     "name": "The Great Elevators",
     "status": "visited",
     "first_session": "dng2/sessions/2026-04-11.md",
-    "quote": "Platforms lifted on enchanted Brumestone that carry Uthodurn between its Disks and down into its mines. Torvin Coalvein says the system has never once failed."
+    "quote": "Platforms lifted on enchanted Brumestone that carry Uthodurn between its Discs and down into its mines. Torvin Coalvein says the system has never once failed."
   },
   {
     "section": "Uthodurn",
-    "name": "The Volition Disk",
+    "name": "The Volition Disc",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "The uppermost Disk, an enormous cavern a hundred and twenty feet high and fifteen hundred feet across. Homes are carved into colossal natural pillars; elven"
+    "quote": "The uppermost Disc, an enormous cavern a hundred and twenty feet high and fifteen hundred feet across. Homes are carved into colossal natural pillars; elven"
   },
   {
     "section": "Uthodurn",
     "name": "The Broken Stool",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "The company’s lodging in Uthodurn, carved into the cavern wall five or six rotations into the Volition Disk, with fifteen sturdy tables and windowless rooms."
+    "quote": "The company’s lodging in Uthodurn, carved into the cavern wall five or six rotations into the Volition Disc, with fifteen sturdy tables and windowless rooms."
   },
   {
     "section": "Uthodurn",
     "name": "The Coalvein Home",
     "status": "visited",
     "first_session": "dng2/sessions/2026-04-11.md",
-    "quote": "A plain stone house on the Volition Disk with a door knocker shaped like a mining hammer, home to Brennik’s parents, Marva and Torvin. A"
+    "quote": "A plain stone house on the Volition Disc with a door knocker shaped like a mining hammer, home to Brennik’s parents, Marva and Torvin. A"
   },
   {
     "section": "Uthodurn",
@@ -200,21 +242,21 @@
     "name": "The Luddenbrock Mines",
     "status": "visited",
     "first_session": "dng2/sessions/2026-04-11.md",
-    "quote": "A working mine below the Volition Disk, reached by elevator, alive with shouts and lanterns and the percussion of distant stone. A crew digging deep"
+    "quote": "A working mine below the Volition Disc, reached by elevator, alive with shouts and lanterns and the percussion of distant stone. A crew digging deep"
   },
   {
     "section": "Uthodurn",
-    "name": "The Liber Disk",
+    "name": "The Liber Disc",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "The Deliberation Disk, “oft called the Liber Disk,” one level below the Volition Disk, where the bulk of the city’s commerce hums and clatters. It"
+    "quote": "The Deliberation Disc, oft called the “Liber Disc” for short, one level below the Volition Disc, where the bulk of the city’s commerce hums and"
   },
   {
     "section": "Uthodurn",
     "name": "Padillia’s Boutiques",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "An imposing double-width storefront on the Liber Disk, split neatly down the middle: the Boutique of Ample Armaments on one side, the Boutique of Bountiful"
+    "quote": "An imposing double-width storefront on the Liber Disc, split neatly down the middle: the Boutique of Ample Armaments on one side, the Boutique of Bountiful"
   },
   {
     "section": "Uthodurn",
@@ -228,7 +270,7 @@
     "name": "The Anvil of Smeltborne",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "A grand open workshop on the Liber Disk, kilns roaring, crowded with an improbable profusion of fresh flowers that Reani, an aasimar who lives nearby,"
+    "quote": "A grand open workshop on the Liber Disc, kilns roaring, crowded with an improbable profusion of fresh flowers that Reani, who lives nearby, tucks into"
   },
   {
     "section": "Uthodurn",
@@ -249,14 +291,14 @@
     "name": "The Watersmith Baths",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "Warm baths on the Liber Disk, heated by the mountain’s deep geothermal veins, recommended by Luda “for the weary of body and spirit.” Therin was"
+    "quote": "Warm baths on the Liber Disc, heated by the mountain’s deep geothermal veins, recommended by Luda “for the weary of body and spirit.” Therin was"
   },
   {
     "section": "Uthodurn",
     "name": "Embassy Row",
     "status": "visited",
     "first_session": "dng2/sessions/2026-05-25.md",
-    "quote": "A street on the Liber Disk where the Dwendalian Empire, the Menagerie Coast, and the Kryn Dynasty each keep massive walled buildings under heavily armed"
+    "quote": "A street on the Liber Disc where the Dwendalian Empire, the Menagerie Coast, and the Kryn Dynasty each keep massive walled buildings under heavily armed"
   },
   {
     "section": "Uthodurn",
@@ -274,31 +316,31 @@
   },
   {
     "section": "Uthodurn",
-    "name": "The Grand Disk",
+    "name": "The Grand Disc",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
     "quote": "Uthodurn’s deepest and most prestigious level, its cavern walls polished to a mirror sheen, its homes grander, and its light softer, from elegant sconces rather"
   },
   {
     "section": "Uthodurn",
-    "name": "The Royal Palace",
+    "name": "The Grandcast Citadel",
     "status": "visited",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "A monumental facade of carved stone and mithral filigree at the far end of the Grand Disk. In its administrative wing, a long chamber of"
+    "quote": "The royal palace, a monumental facade of carved stone and mithral filigree at the far end of the Grand Disc. In its administrative wing, a"
   },
   {
     "section": "Uthodurn",
     "name": "The Teleportation Vault",
     "status": "visited",
     "first_session": "dng2/sessions/2026-11-28.md",
-    "quote": "A vaulted underground chamber of dressed stone deep beneath the royal palace, watched by two guards, an elf and a dwarf. Essek Thelyss brought the"
+    "quote": "A vaulted underground chamber of dressed stone deep beneath the Grandcast Citadel, watched by two guards, an elf and a dwarf. Essek Thelyss brought the"
   },
   {
     "section": "Uthodurn",
     "name": "The Underrest",
     "status": "visited",
     "first_session": "dng2/sessions/2026-05-25.md",
-    "quote": "A luxuriously appointed club on the Grand Disk, where thick rugs absorb the sound of hushed, aristocratic conversation beneath crystal chandeliers. Elara performed “Everybody Wants"
+    "quote": "A luxuriously appointed club on the Grand Disc, where thick rugs absorb the sound of hushed, aristocratic conversation beneath crystal chandeliers. The company lunched here"
   },
   {
     "section": "Uthodurn",
@@ -354,7 +396,7 @@
     "name": "The Frost Giant Ravine",
     "status": "visited",
     "first_session": "dng2/sessions/2026-05-30.md",
-    "quote": "A pass on the slopes east of the Ivory Lake where two frost giants sprang a pincer with a boulder the size of a dwarf"
+    "quote": "A ravine in the mountains where two frost giants sprang a pincer with a boulder the size of a dwarf from the left and a"
   },
   {
     "section": "The Road South",
@@ -375,7 +417,7 @@
     "name": "Ivory Lake",
     "status": "visited",
     "first_session": "dng2/sessions/2026-05-30.md",
-    "quote": "A lake on the road south; the planned route crossed the river east of it. The frost giants attacked on its eastern slopes, the myconid"
+    "quote": "A lake south of Uthodurn; the Taskhand’s fastest route crossed the mountains and the river east of it. The myconid Circle lies nearly underneath it,"
   },
   {
     "section": "The Road South",
@@ -389,21 +431,21 @@
     "name": "The Ruins of Uraliss",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-05-25.md",
-    "quote": "Ruins on the fastest route south, past the mountains and the river east of the Ivory Lake. The Taskhand’s plan passed close to them."
+    "quote": "The ruins of an abandoned Uthodurn village on the fastest route south, past the mountains and the river east of the Ivory Lake. The Taskhand’s"
   },
   {
     "section": "The Road South",
     "name": "The Savalirwood",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-05-25.md",
-    "quote": "A forest west of the road south, corrupted by magic bleeding out of the wood. Donal’s crew reported an udaak there, twenty feet tall, four-armed,"
+    "quote": "The cursed forest, once the Veluthil, west of the road south, corrupted by magic bleeding out of the wood. Some of Donal’s old caravan crew"
   },
   {
     "section": "The Road South",
     "name": "The Dunrock Mountains",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-04-26.md",
-    "quote": "The range the elite Kryn scouts crossed by purple worm, traveling north of it to investigate rumored Dwendalian troop movements, before they went silent."
+    "quote": "The range north of which elite Kryn scouts traveled by purple worm to investigate rumored Dwendalian troop movements, before they went silent; the Kryn found"
   },
   {
     "section": "The Underdark",
@@ -438,7 +480,7 @@
     "name": "The Vein",
     "status": "visited",
     "first_session": "dng2/sessions/2026-07-11.md",
-    "quote": "A streak of coral-pink fungus running through the stone like veins, which links the myconid circles together. Kragor lifted Sprout to touch it, and the"
+    "quote": "A thread of coral-pink fungus running through the stone like veins. Kragor lifted Sprout to touch it, and the company heard the whole colony as"
   },
   {
     "section": "The Underdark",
@@ -487,7 +529,7 @@
     "name": "The Oppressive Passage",
     "status": "visited",
     "first_session": "dng2/sessions/2026-09-06.md",
-    "quote": "A stretch below Ivory Lake where the air grows oppressive by degrees and the hairs stand up on arms and neck, and dread fastened on"
+    "quote": "A stretch past Ivory Lake where the stone dries out, the air grows oppressive by degrees, and the hairs stand up on arms and neck,"
   },
   {
     "section": "The Underdark",
@@ -501,7 +543,7 @@
     "name": "The Derro War Camp",
     "status": "visited",
     "first_session": "dng2/sessions/2026-09-06.md",
-    "quote": "A great cavern beneath Ivory Lake, seen from a ridge where Doctor Pepe’s footing gave and left him hanging over the camp by a wrenched"
+    "quote": "A great cavern beyond Ivory Lake, seen from a ridge where Doctor Pepe’s footing gave and left him hanging over the camp by a wrenched"
   },
   {
     "section": "The Underdark",
@@ -599,7 +641,7 @@
     "name": "Rosohna",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-05-30.md",
-    "quote": "A city of the Kryn Dynasty, where the sky is magically darkened so the drow can keep a schedule compatible with their surface-dwelling neighbors. Scarlet:"
+    "quote": "The seat of the Kryn Dynasty’s ruling Dens, called Ghor Dranas of old, where the sky is magically darkened so the drow can keep a"
   },
   {
     "section": "Beyond the Map",
@@ -613,35 +655,35 @@
     "name": "Rexxentrum",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-05-30.md",
-    "quote": "A city far to the south in the Dwendalian Empire, founded in 514 PD, home of the renowned enchanter Pumat Sol. Kragor passed through it"
+    "quote": "The capital of the Dwendalian Empire, founded in 514 PD. Ava Endlewood pointed Kragor to the renowned enchanter Pumat Sol there. Kragor passed through it"
   },
   {
     "section": "Beyond the Map",
     "name": "Bladegarden",
     "status": "heard_of",
     "first_session": "dng1/chapters/2025-03-30 — Dungeons and Gardens.md",
-    "quote": "The walled city where Kragor grew up an orphan, among soldiers; his parents, veterans of the Righteous Brand, died defending its walls. His mother secretly"
+    "quote": "An imperial city of the Righteous Brand near the border with Xhorhas, where Kragor was orphaned at five and grew up on the cold stone"
   },
   {
     "section": "Beyond the Map",
     "name": "Draconia",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-03-28.md",
-    "quote": "Therin’s homeland, about which he offered little else."
+    "quote": "Therin’s homeland, about which he offered little else; the dragonborn city destroyed by the Chroma Conclave in 815 PD, its ruins in the Dreemoth Ravine."
   },
   {
     "section": "Beyond the Map",
     "name": "Zemniaz",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-04-11.md",
-    "quote": "The city where Margrethe wrote her letters to Kaspien, under the eye of an institution called the Forum, which authorized “interviews” over the Ghor Dranas"
+    "quote": "A city of the Age of Arcanum, where Margrethe wrote her letters to Kaspien, under the eye of an institution called the Forum, which authorized"
   },
   {
     "section": "Beyond the Map",
     "name": "Garten Weitsicht",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-04-11.md",
-    "quote": "The secret courier drop through which Margrethe sent Kaspien the petrified tear and the Caul, and through which their letters ran until she began to"
+    "quote": "The secret courier drop through which Margrethe sent Kaspien the petrified tear and her last letter, after warning him off Brennan’s watched channel. When his"
   },
   {
     "section": "Beyond the Map",
@@ -662,7 +704,7 @@
     "name": "The Far Realms",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-02-28.md",
-    "quote": "The alien depths where the objects Kragor’s tattoos touch reside, the source of the cold shell of the Void he wraps himself in and the"
+    "quote": "The alien depths where the objects Kragor’s tattoos touch reside, and the void from which he draws bolts of freezing darkness."
   },
   {
     "section": "Beyond the Map",
@@ -676,13 +718,13 @@
     "name": "Under Earth and Ice",
     "status": "heard_of",
     "first_session": "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
-    "quote": "Kragor’s Entombed Dreams, which began the night the _Frostwind_ landed: buried alive in crushing ice and earth, waking with dirt under his nails or in"
+    "quote": "Kragor’s Entombed Dreams, which first left mud under his nails in Palebank and first showed him entombed in blue ice aboard the Remorhaz: buried alive"
   },
   {
     "section": "Dreams",
     "name": "The White Chamber",
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-11-07.md",
-    "quote": "A place of dirt and walls “as white as a corpse,” where five bound prisoners knelt, two dwarves, a drow, a bugbear, and an orc,"
+    "quote": "A place of dirt and walls “as white as a corpse,” where a voice said “Transaction.” Blurred and silent, five bound prisoners knelt, two dwarves,"
   }
 ]

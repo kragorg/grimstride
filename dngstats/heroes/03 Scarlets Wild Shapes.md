@@ -1,6 +1,6 @@
 # Scarlet’s Wild Shapes
 
-Every beast Scarlet has become. She has taken a beast’s shape 18 times (3 in *Dungeons & Gardens I*, 15 in *Dungeons & Gardens II*) in 11 different forms. Her favourite is the **moorbounder**, 5 times, nearly always to fight.
+Every beast Scarlet has become. She has taken a beast’s shape 18 times (3 in *Dungeons & Gardens I*, 15 in *Dungeons & Gardens II*) in 11 different forms. Her favorite is the **moorbounder**, 5 times, nearly always to fight.
 
 | Form | Times |  | First seen |
 |:---|---:|:---|:---|
@@ -22,7 +22,7 @@ Every beast Scarlet has become. She has taken a beast’s shape 18 times (3 in *
 |:---|---:|:---|
 | Fighting | 7 | boar, dire wolf, giant wolf spider, moorbounder |
 | Scouting and sneaking | 4 | giant crab, giant spider, rat |
-| Hard labour and travel | 6 | brown bear, flot goat, giant octopus, giant spider, moorbounder |
+| Hard labor and travel | 6 | brown bear, flot goat, giant octopus, giant spider, moorbounder |
 | Escaping a grapple | 1 | draft horse |
 
 ## Shapes broken

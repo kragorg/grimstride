@@ -30,7 +30,7 @@ Common words only: no names, and none of the little words (*the*, *and*, *of*) t
 |:---|:---|---:|
 | *myconid / myconids* | mushroom-folk | 43 |
 | *derro* | deranged Underdark dwarves | 28 |
-| *moorbounder / moorbounders* | long-legged hunting beast, Scarlet’s favourite form | 22 |
+| *moorbounder / moorbounders* | long-legged hunting beast, Scarlet’s favorite form | 22 |
 | *dragonborn* | draconic folk | 21 |
 | *mephit / mephits* | small elemental imps | 20 |
 | *babau* | demons | 14 |
@@ -42,7 +42,7 @@ Common words only: no names, and none of the little words (*the*, *and*, *of*) t
 | *flumph* | floating jellyfish-folk, of Scarlet’s fever dream | 4 |
 | *tiefling* | fiend-touched folk | 4 |
 | *wormkin* | the chosen of Quajath | 3 |
-| *duergar* | grey dwarves of the Underdark | 3 |
+| *duergar* | gray dwarves of the Underdark | 3 |
 | *tenday* | the Exandrian week | 2 |
 
 ## Most-named companions and NPCs

@@ -8,47 +8,64 @@ followed by places known only from talk, letters, and dreams.
 ## The North
 
 Eiselcross
-: The frozen north across the Frigid Depths,
+: The frozen isles across the Frigid Depths,
 where the sun at its highest
 “is not very high at all.”
-Quajath slumbers deep beneath its ice,
+Quajath, the ancient Undermaw, slumbers beneath its ice,
 and the Mawcotters make an obsessive annual pilgrimage into its wastes
-to harvest the flesh of the colossal frozen worm
-and eat it in dark communion.
+to harvest flesh from the corpse of a colossal frozen worm
+and bring it home to devour in dark communion.
 A recent expedition to Eiselcross brought back the powerful Aeorian artifact
 that the caravan was hired to carry to Uthodurn
 and that the Crimson Rider stole in the foothills.
-Halite and Whisper later guided a collector into its wastes,
-until a remorhaz killed him not far from Syrinlya.
-Kragor once dreamed a single command:
+Halite and Whisper later took a contract to guide a collector into its wastes,
+but a remorhaz killed him not far from Syrinlya
+before the expedition had properly begun.
+Kragor’s dreams gave him a command:
 _“Go north. Cross the frozen north. To Eiselcross.”_
 
 Aeor
-: The fallen flying city of Eiselcross,
-brought crashing down by the Prime Deities
-some fifty years before the Divergence.
+: The flying city of mages who built weapons to kill the gods,
+hurled into Eiselcross during the Calamity
+by gods both Prime and Betrayer.
 Its ruins still give up wonders and horrors:
 the Frigid Woe, a plague engineered to kill gods;
 the stasis cage in the elemental’s cavern;
 the relic the caravan carried toward Uthodurn until the Crimson Rider took it;
 and the thunder-gray longsword Kragor wielded until he traded it in at the Anvil of Smeltborne,
-a blade that Umagorn said “has never been struck by a hammer.”
+of which Umagorn said, “This has never been struck by a hammer.”
 
 Syrinlya
-: An Uthodurnian outpost on Eiselcross,
-a howling landscape of frozen yurts.
-The Buyer held court here in an opulent, incense-filled tent
-and bought the company’s grim haul of Frigid Woe for a king’s ransom.
+: An outpost of Uthodurn on Foren, one of the Isles of Eiselcross,
+a howling sprawl of frozen yurts with no proper shops,
+only trade and salvage.
+Elro sent word here of the Frigid Woe,
+and here Orvo Mustave, Urgon’s former companion,
+pointed the company to Salsvault.
+The Buyer held court here in an opulent, incense-filled tent,
+and bought the surplus cure, the broken mithral, and the Frigid Woe
+for a king’s ransom.
 After Salsvault the company spent its remaining days here
 celebrating in the outpost’s primary way, drinking,
 in its sole yurt-cum-tavern,
 while the _Remorhaz_ was repaired.
 It was in Syrinlya that Kragor first told the others about his dreams,
-and here that Halite and Whisper took a guiding contract into Aeor
-and Gerhard Eisner left to go home with his brother.
+here that Halite and Whisper took a guiding contract into Aeor,
+and here that Gerhard Eisner, reunited with his brother,
+stayed behind, bound for home.
+
+The Thin Sheets
+: The region of Foren where the glacial ice runs thin,
+where Salsvault lies, about two hundred miles northwest of Syrinlya.
+Orvo Mustave warned of it:
+“The ice there gets treacherous, shifting.”
+As the company reached Salsvault,
+a fresh tremor shook the ground
+and the ruin began to slip further
+beneath the surface of the frozen earth.
 
 Salsvault
-: An Aeorian ruin two hundred miles northwest of Syrinlya,
+: An Aeorian ruin in the Thin Sheets, two hundred miles northwest of Syrinlya,
 a sloped and ancient structure that was sinking into the frozen earth
 even as the company arrived.
 Its master, Ferol Sal, had embraced undeath
@@ -57,12 +74,12 @@ His halls held zombified scholars who kept rising again,
 a smothering rug, a storm of animated cutlery,
 a drowned library with a giant octopus,
 a flesh golem, flying swords, and a pool of giant crabs
-guarding twenty golden vials of the cure.
+over the chests that held twenty golden vials of the cure.
 The company carried out the cure, thirty vials of the Woe,
-and the thunder-gray longsword.
+the smith’s broken mithral tools, and the thunder-gray longsword.
 
 The Elemental’s Cavern
-: A vast cavern near Salsvault,
+: A vast cavern a few miles from Salsvault,
 found by Halite and Whisper by following a plume of steam up a mountainside.
 A hot spring warms it,
 and within a misty-blue sphere
@@ -74,7 +91,8 @@ The company rested there under the elemental’s silent gaze
 and was snowed in by a blizzard for a full day.
 
 Foren
-: The merciless plains crossed on the eleven-day trek to Salsvault
+: The largest of the Isles of Eiselcross, home to Syrinlya,
+whose merciless plains the company crossed on the eleven-day trek to Salsvault
 under the baleful light of Ruidus.
 Elara’s song recalls “the oppressive cold of Foren.”
 On the way the company lost a day walking in circles,
@@ -82,8 +100,8 @@ fought a juvenile remorhaz,
 healed a griffin,
 met an undead thing searching for someone called “Lucien,”
 and found the white dragon egg.
-On the way back the Wormkin ran them down across its wastes,
-and Dolgrim later identified Kragor’s “deranged local wildlings”
+On the way back the Wormkin hounded them across its wastes,
+and Dolgrim later identified the deranged local wildlings of Kragor’s tales
 as the Mawcotters.
 
 The River Inferno
@@ -95,10 +113,20 @@ trying to cross.
 It earned a line in Elara’s song:
 “the surprising River Inferno.”
 
+Balenpost
+: A fort of frozen logs on Foren,
+where the Cerberus Assembly oversees explorers hunting Aeorian relics.
+When the undead wanderer rasped, “Where is Lucien?”,
+Scarlet lied, pointing eastward:
+“Balenpost.”
+The thing strode away in a straight line towards it,
+and thus towards the River Inferno.
+
 The Greying Wildlands
-: The wild country of the north.
-Kragor carried the white dragon egg back to the Greying Wildlands
-and watched over it until it hatched.
+: The frozen, wind-scoured country south of Eiselcross,
+where Palebank Village clings to the coast
+and Gerhard Eisner’s fishing family has its roots.
+Kragor watched over the white dragon egg in its wilds until it hatched.
 A detailed map of the region dominates one wall
 of Minister Galewing’s council chamber in Uthodurn.
 
@@ -107,7 +135,7 @@ Palebank Village
 clinging to the cliffs like frozen barnacles,
 and the northernmost outpost of Uthodurn,
 governed by the elf ranger Elro Aldataur with a company of Glassblades.
-The company arrived here aboard the _Frostwind_ on Day 1,
+The company arrived here aboard the _Frostwind_
 in time for Urgon Wenth’s funeral procession,
 and came back as heroes for saving the Liel-Tethwick family from the Frigid Woe;
 the twins Honor and Magic welcomed them
@@ -122,18 +150,71 @@ and the Liel-Tethwick family lodged.
 On the company’s return the crowd chanted Elara onto its stage,
 and her song ended with
 _“drink to the heroes of Woe’s End!”_
-Elro offered the caravan contract here, by its frost-rimed doors.
+Elro sought out the company here to offer the caravan contract.
+
+Urgon’s Cabin
+: Urgon Wenth’s home in Palebank, close by Tulgi’s,
+which Elro admitted remained unexplored,
+and where a Glassblade stood post.
+Beneath the mounted head of a snowy beast with gray horns,
+books were strewn about and gear tossed aside
+as if someone had desperately sought something;
+Tulgi later confessed that she and Hulil had ransacked it.
+Scarlet claimed a grappling hook here,
+and Halite found within a book a receipt from Pelc’s Curiosities,
+dated two months prior,
+recording the sale of Aeorian items for one thousand gold pieces,
+two blue glass vials among them.
+
+Tulgi’s Cabin
+: The snow-burdened cabin of the solitary trapper Tulgi Lutan,
+its untouched exterior and shuttered windows belying the warmth of a fierce fire.
+Tracks led here from Urgon’s cabin.
+Scarlet’s knock brought a curt response,
+but Elara’s soft words coaxed the door open.
+Tulgi, her face marked by the same blue streaks that had doomed Urgon,
+admitted her illness and confessed that she and her sister Hulil,
+newcomers from Shadycreek Run, were in league with a crime syndicate
+and had been sent to pilfer Aeorian treasures.
+She surrendered a finely wrought dagger into Kragor’s keeping
+and said that Hulil held the rest of the treasures in Croaker Cave.
+
+Pelc’s Curiosities
+: Palebank’s antique shop, marked by a dragon-gilded “P.”
+Aeorian items were sold here two months before, two blue glass vials among them,
+and Tulgi Lutan and her sister Hulil plundered Urgon’s findings from the shop.
+The company found Hulil’s bandits ransacking it for a clue to her freezing sickness,
+and fought them, at first blind in Scarlet’s fog, until the last two surrendered,
+while Whisper threw a rooftop lookout, Doctor Pepe, to the ground.
+Amid the wreckage lay Verla Pelc, the shop’s proprietor, frozen lifeless in bed.
+Scarlet found a second grappling hook here,
+the one she later threw at the beam across the pool in Croaker Cave.
+Doctor Pepe later admitted he had found a Ring of Comprehension here
+“after the rest of you left.”
 
 Croaker Cave
 : A cave near Palebank, shunned for its giant, man-swallowing ice frogs,
 and the hideout of Hulil Lutan, priestess of Tiamat.
-Doctor Pepe joined the company at its mouth.
+Doctor Pepe, who had shadowed the company from Pelc’s Curiosities, joined them at its mouth.
 Within lie a frigid pool, a bat-filled cavern,
 and a vast underground lake
 where Old Croaker, a frog of truly titanic proportions,
 served as ferry and ferryman in exchange for dead bats.
 Hulil died on the far shore,
-before a tapestry of Tiamat.
+before a tapestry of Tiamat,
+and a chest there held Urgon’s stolen treasures and Hulil’s journal.
+
+Mathias’s Stuffs
+: A Palebank shop with all the disarrayed charm
+of a barn filled with a collector’s treasures,
+kept by the harried elf Mathias.
+Here the company outfitted its expedition to Foren:
+weapons, ammunition, a month’s provisions,
+and a unique two-billed olive drab hat for Doctor Pepe,
+more than offset by selling the bandits’ scimitars and crossbows.
+Kragor’s curiosity drew from Mathias a useful tidbit about Eiselcross:
+its “wild folk” largely keep to themselves,
+save one violent group whose members have black streaks across their faces.
 
 Rimeflake’s Ravine
 : A secluded, pine-choked ravine two days’ march from Palebank,
@@ -144,14 +225,19 @@ and checked it weekly;
 in the third week he found the shell shattered.
 He fed the wyrmling jerky
 and kept a nightly vigil against frost giants, ogres, and other northern tyrants
-until Rimeflake flew off to hunt in the frosted hillsides.
+until Rimeflake’s wings were strong enough to carry it off to the frosted hillsides.
 
 Icehaven
-: The port where the voyage north began.
+: The Empire’s port on the northeastern shore of the Zemni Fields,
+where the voyage north began.
 Kragor arrived there after four weeks on the road from Bladegarden,
 watching it emerge from the Zemni Fields “like a promise,”
-and sailed from it aboard the _Frostwind_.
-Gerhard Eisner went home to Icehaven to rebuild his life.
+and took passage with the first captain who would have him,
+on the _Frostwind_.
+Bret of the Cerberus Assembly demanded passage there
+with tidings of Aeorian constructs found in the wastes,
+and Gerhard Eisner, of an Icehaven fishing family,
+went home there to rebuild his life.
 
 ## Ships
 
@@ -161,17 +247,19 @@ that carried the company from Icehaven across the Frigid Depths to Palebank.
 As Kragor put it, _“we all met on board the Frostwind.”_
 
 The _Remorhaz_
-: Captain Stonebeard’s ship,
+: Captain Stonebeard’s ship, bound to the Glassblades’ rounds,
 which carried the company from Palebank to Syrinlya
-and, once repaired, back across the Frigid Depths
+and, after weeks of repair, back across the Frigid Depths
 on a blessedly uneventful voyage.
+On the way north the company fished up the anchor of the lost _Snowy Plover_.
 Its crew included Chef Ingrid,
-who taught the company to cook
-and turned out to be a lycanthrope.
+who taught them to cook
+and turned out to be a lycanthrope, changing into a winter wolf one night.
+Rorik took a berth aboard after the rescue.
 
 The _Frostfang_
 : Captain Gerhard Eisner’s ship,
-destroyed by a giant squid in the fog of the Frigid Depths.
+lost in the fog of the Frigid Depths, where a giant squid attacked its survivors.
 The _Remorhaz_ pulled three survivors from the wreckage:
 Gerhard, his young crewman Rorik, and Bret of the Cerberus Assembly,
 on whom the squid had seemed unnaturally focused.
@@ -185,9 +273,11 @@ pierced by strange rocky outcroppings and pillars of earth
 “like broken teeth.”
 The caravan’s crossing was a grueling six-day march,
 wagons circled each night,
-through days that turned from spring-like to whiteout without warning.
-Gelidon, the Nightmare in Ivory, was sighted
-soaring far to the south.
+through spring-like days, blinding whiteouts, and freezing fog.
+A great winged beast was sighted soaring far to the south;
+Faelan thought it might be Gelidon, the Nightmare in Ivory.
+On the march Dolgrim named the wildlings of Foren as Mawcotters,
+a cult that harvests the flesh of a frozen worm on Eiselcross.
 The tundra’s far edge breaks into the foothills of the Flotket Alps,
 and it was there, at the end of the crossing,
 that the caravan was ambushed.
@@ -204,25 +294,29 @@ and then by a final winding pass
 to the plateau before Uthodurn’s gates.
 
 The Ambush Site
-: The caravan’s camp in the jagged foothills
+: The caravan’s stopping place for the night in the jagged foothills
 where the Crystalsands Tundra gives way to the Flotket Alps,
 at once the tundra’s last ground and the mountains’ first.
 On the evening of the seventh day, in freezing rain,
 an enormous purple worm surged thirty feet up out of the frozen earth,
 followed by ghasts trailing shadow
 and a silent rider in gold and crimson silks on a moorbounder,
-his face drawn like old parchment.
+the expressionless face drawn like old parchment.
 Tomás, Captain Mireth, Dolgrim, Hildra, and the veteran Glassblades died here;
 Brennik was dragged from under the lead wagon;
 Caelynn fled into the rain;
 and Therin was nearly killed.
-The rider took the artifact chest.
+The rider took the artifact chest
+but left the smaller coffer,
+with an Aeorian dagger and a grapefruit-sized Aeorian orb.
 
 The Shrine of Kord
 : A forgotten shrine to the Stormlord
 on a secluded plateau above a narrow pass in the Flotket Alps,
 reached by a weathered trailhead Scarlet spotted
 winding steeply up into the crags.
+Kragor and Therin climbed to it,
+and Therin knew it for Kord’s.
 Its altar is a monolithic stone tablet
 with a faint pulsing aura of divine magic.
 There was no treasure.
@@ -235,23 +329,24 @@ and came away with a lingering warmth,
 
 Uthodurn
 : The grand mountainside city of dwarves and elves,
-founded in 35 PD and ruled by the Diarchy,
-a king and queen whose ministers include
-Ërethyn Galewing and Tormund Ironfell.
-It is built downward into the mountain in great caverns called Disks,
+founded by dwarves nearly eight hundred years ago,
+and the capital of the Diarchy of Uthodurn,
+a kingdom ruled by a king and queen
+whose ministers include Ërethyn Galewing and Tormund Ironfell
+and whose holdings reach as far as Syrinlya on Eiselcross.
+It is built downward into the mountain in great caverns called Discs,
 linked by the helical Auger Trail and by great elevators.
 The ringing of anvils is “the heartbeat of Uthodurn,”
 and midday is marked by arcane sun-globes
 shifting from one side of the main thoroughfare to the other.
-The city took the Frigid Woe into safe-keeping
-and named the company Glassblade Friends of the Court.
+Here Minister Galewing named the company Friends of the Court.
 Talk of war between the Kryn Dynasty and the Dwendalian Empire
 grows louder in its taverns.
 
 The Gates of Uthodurn
 : Immense doors of dark polished stone,
 inlaid with sweeping veins of mithral
-and hewn into the sheer face of the mountain above a leveled plateau,
+and hewn into the sheer face of the mountain at the back of a leveled plateau,
 flanked by statues of a stoic dwarven paragon with a great hammer
 and a lithe elven sentinel resting on a curved blade.
 They open on hidden gears and ancient counterweights.
@@ -265,21 +360,21 @@ and tell them, _“Don’t talk to anyone.”_
 The Auger Trail
 : Uthodurn’s primary artery:
 a broad spiral stair descending into the living rock,
-a full hundred and fifty feet from the surface to the Volition Disk
-and on down to the Liber and Grand Disks.
+a full hundred and fifty feet from the surface to the Volition Disc
+and on down to the Liber and Grand Discs.
 As the stair descends, the cold gives way
 to a mineral-scented warmth of pine smoke, charcoal, and working forges.
 Halite and Whisper ran into the company here entirely by chance.
 
 The Great Elevators
 : Platforms lifted on enchanted Brumestone
-that carry Uthodurn between its Disks and down into its mines.
+that carry Uthodurn between its Discs and down into its mines.
 Torvin Coalvein says the system has never once failed.
 At night, the rumble of the elevator chains
 joins the distant clang of the deep forge.
 
-The Volition Disk
-: The uppermost Disk,
+The Volition Disc
+: The uppermost Disc,
 an enormous cavern a hundred and twenty feet high
 and fifteen hundred feet across.
 Homes are carved into colossal natural pillars;
@@ -294,28 +389,29 @@ and the elevator down to the Luddenbrock Mines.
 
 The Broken Stool
 : The company’s lodging in Uthodurn,
-carved into the cavern wall five or six rotations into the Volition Disk,
+carved into the cavern wall five or six rotations into the Volition Disc,
 with fifteen sturdy tables and windowless rooms.
 It is kept by Luda,
 an older dwarf with mutton-chop sideburns and old scars,
 who sells stew and gossip
-and has been known to vault the bar with a broom when a brawl breaks out.
-The Taskhand first called on the company here,
+and once vaulted the bar with a broom to end a brawl.
+Commander Ironfell sent the company here on its first night.
+Here the Taskhand came to invite the company to the Kryn Embassy,
 and the old caravan runner Donal warned them off the Savalirwood.
 On the night of the company’s return,
 lying awake in a real bed,
-Kragor finally understood that Quajath had been his patron all along.
+Kragor wondered whether Quajath was supposed to have been his patron.
 
 The Coalvein Home
-: A plain stone house on the Volition Disk
+: A plain stone house on the Volition Disc
 with a door knocker shaped like a mining hammer,
 home to Brennik’s parents, Marva and Torvin.
 A picture on the wall shows Torvin and Dolgrim Ashward
 as young men, pickaxes in hand.
 Here the company first heard of the trouble in the Luddenbrock Mines,
 and here, before the expedition south,
-Kragor bent Torvin’s will with a quiet enchantment
-so that Brennik could go.
+Kragor quietly enchanted Torvin
+into accepting that Brennik should go.
 
 The Stables
 : A shared affair:
@@ -326,27 +422,28 @@ the expedition south left here with ten horses,
 two of them dwarf-sized.
 
 The Luddenbrock Mines
-: A working mine below the Volition Disk,
+: A working mine below the Volition Disc,
 reached by elevator,
 alive with shouts and lanterns and the percussion of distant stone.
 A crew digging deep for precious metals broke through a fissure
 into a strange green glow;
 the miner Cara saw “something made of teeth” and collapsed,
 and the section was sealed.
+Behind it the company found Kaspien’s laboratory.
 Torvin Coalvein works the very shaft in question.
 Since the company’s visit, guards stand around the workings,
 and the miners say they have struck a vein of sapphires.
 
-The Liber Disk
-: The Deliberation Disk, “oft called the Liber Disk,”
-one level below the Volition Disk,
+The Liber Disc
+: The Deliberation Disc, oft called the “Liber Disc” for short,
+one level below the Volition Disc,
 where the bulk of the city’s commerce hums and clatters.
 It is home to Padillia’s Boutiques, the Anvil of Smeltborne,
-the Plexus Post, the Softer Stone Forge, Oltgar’s Chest,
+the Plexus Post, the Softer Stone Forge,
 the Watersmith Baths, and Embassy Row.
 
 Padillia’s Boutiques
-: An imposing double-width storefront on the Liber Disk,
+: An imposing double-width storefront on the Liber Disc,
 split neatly down the middle:
 the Boutique of Ample Armaments on one side,
 the Boutique of Bountiful Provisions on the other,
@@ -357,21 +454,22 @@ her fastidious dwarven assistant, Borric,
 does the fittings with measuring tape and chalk
 and shamelessly fawns over Scarlet.
 Most of the company’s armor, cloaks, and enchanted arrows came from here,
-and Doctor Pepe once asked after bear traps “to catch a purple worm.”
+and Doctor Pepe once asked after bear traps to catch a purple worm.
 
 The Softer Stone Forge
 : A bakery two blocks from Padillia’s,
 thick with the warmth of fresh bread,
 run by Hilda, a stout dwarven baker.
 It is famous for its black moss cupcakes,
-earthy and mineral outside and filled with sweet matcha cream,
+an earthy confection filled with sweet matcha cream,
 which provoked a contemplative silence.
 
 The Anvil of Smeltborne
-: A grand open workshop on the Liber Disk,
+: A grand open workshop on the Liber Disc,
 kilns roaring,
 crowded with an improbable profusion of fresh flowers
-that Reani, an aasimar who lives nearby, tucks into every iron nook.
+that Reani, who lives nearby, tucks into every iron nook;
+Umagorn believes her an aasimar.
 Master Umagorn Smeltborne
 has long blonde braids, a magnificent plaited mustache,
 and not a whisker on his chin;
@@ -390,7 +488,9 @@ Its proprietor, Ava Endlewood,
 moves among the shelves on a magically extending ladder,
 stocks rare magical items,
 and has hinted at hiring the company for less-than-legitimate acquisitions.
-She offered Kragor a Canaith Mandolin
+When Kragor offered her a vial of Frigid Woe for a bag of holding,
+she said she would consider a trade for a yeti pelt.
+Later she offered him a Canaith Mandolin
 and pointed him to Pumat Sol in Rexxentrum for custom enchantments.
 When Doctor Pepe asked where he might sell stolen goods,
 the barkeep at the Tumbled Tankards answered _“importing”_
@@ -407,14 +507,14 @@ Kragor admired a fine glockenspiel,
 and Scarlet bought a wooden owl with flapping wings.
 
 The Watersmith Baths
-: Warm baths on the Liber Disk,
+: Warm baths on the Liber Disc,
 heated by the mountain’s deep geothermal veins,
 recommended by Luda “for the weary of body and spirit.”
 Therin was submerged to the chin in them
 when Kragor fronted the deposit on his mace.
 
 Embassy Row
-: A street on the Liber Disk
+: A street on the Liber Disc
 where the Dwendalian Empire, the Menagerie Coast, and the Kryn Dynasty
 each keep massive walled buildings
 under heavily armed guard.
@@ -438,48 +538,53 @@ Inside, a chandelier of five sun-like globes
 lights a statue of a solemn figure holding an open tome.
 Scribewarden Ressia Uvesic debriefed the company here on Kaspien’s laboratory,
 took the tome on lichdom,
-and awarded them the mirror of flattery;
-the next day, while the desk attendant Borant researched the Mawcotters for Kragor,
+and awarded them the mirror of flattery
+and, when Elara pressed, a discount on research fees.
+The next day, while the desk attendant Borant
+showed Kragor the research he had commissioned,
+tying the Mawcotters to Quajath, the Undermaw,
 an invisible Doctor Pepe slipped into the restricted stacks of chained books
 and walked out with a map of the Cliffkeep Mountains.
 
-The Grand Disk
+The Grand Disc
 : Uthodurn’s deepest and most prestigious level,
 its cavern walls polished to a mirror sheen,
 its homes grander,
 and its light softer, from elegant sconces
 rather than workmanlike sun-lamps.
-The royal palace stands at its far end,
+The Grandcast Citadel stands at its far end,
 and the Underrest is here.
 
-The Royal Palace
-: A monumental facade of carved stone and mithral filigree
-at the far end of the Grand Disk.
+The Grandcast Citadel
+: The royal palace, a monumental facade of carved stone and mithral filigree
+at the far end of the Grand Disc.
 In its administrative wing, a long chamber of polished stone
 with a map of the Greying Wildlands on the wall,
 Minister Galewing paid the company for the caravan
-and told them not to pursue the artifact.
+and asked them not to pursue the artifact.
 In the antechamber beside the throne room,
 a ten-person table looking comically tiny against the cavernous architecture,
-the Diarchy’s ministers and the Taskhand
-gave the company its contract to find the Kryn’s missing purple worm.
+Galewing and Ironfell met the Taskhand,
+learned that Kryn scouts had been slaughtered and their purple worm taken,
+and hired the company to investigate where the scouts had died.
 
 The Teleportation Vault
 : A vaulted underground chamber of dressed stone
-deep beneath the royal palace,
+deep beneath the Grandcast Citadel,
 watched by two guards, an elf and a dwarf.
 Essek Thelyss brought the company here from the bleak plain
 and vanished on arrival.
 
 The Underrest
-: A luxuriously appointed club on the Grand Disk,
+: A luxuriously appointed club on the Grand Disc,
 where thick rugs absorb the sound of hushed, aristocratic conversation
 beneath crystal chandeliers.
-Elara performed “Everybody Wants to Rule the World” here
-under a psychedelic light illusion,
+The company lunched here before its audience with the Taskhand.
+On its last night before the expedition,
+Elara performed here under a psychedelic light illusion,
+singing “Everybody wants to rule the world,”
 and Minister Galewing tipped her a gold piece
 with a word about keeping peace with the Dynasty.
-The company spent its last evening before the expedition here.
 
 The Tumbled Tankards
 : A no-nonsense tavern,
@@ -489,8 +594,9 @@ getting aggressively hammered while a very old dwarf saws at a fiddle.
 The barkeep, Vonbrag, also pours firewater;
 Therin burped a small puff of flame after his.
 Doctor Pepe first saw Reani here,
-haloed and white-haired, before she left as a giant eagle.
-On the night the company came back,
+haloed and white-blond;
+when he followed her out, a giant eagle took flight where she had vanished.
+On the day the company came back,
 Kragor tied Doctor Pepe’s bootlaces together with an invisible hand,
 and Therin announced to the room that Pepe was looking to sell some stolen goods.
 
@@ -503,7 +609,7 @@ an eight-foot barefoot firbolg with moss in his hair and beard,
 who came from the Savalirwood and has never seen a boat.
 Scarlet left a paper owl and a copy of _Tusk Love_ as offerings,
 drank from the spring,
-and came away blessed, with a fine herbalism kit.
+and came away blessed, with a proper herbalism kit.
 
 ## Kaspien’s Laboratory
 
@@ -511,7 +617,9 @@ The Breach
 : A side tunnel of the Luddenbrock Mines,
 past where the work fades,
 ending in a jagged crack and a small circular hole
-leaking a sickly green light.
+leaking a sickly green light,
+where the miner Cara glimpsed something made of teeth and collapsed,
+and the section was sealed off.
 Kragor’s ritual found conjuration, evocation, and a school he could not name beyond it;
 Waffles scouted the hole and came back frightened.
 Halite broke the wall open with Torvin’s pickaxe
@@ -521,21 +629,22 @@ Kaspien’s Laboratory
 : A sealed laboratory some eight hundred years old,
 cut into worked stone far older than the mine around it,
 where the wizard Kaspien Vohlkrist pursued an illicit immortality,
-helped by letters and components from Margrethe of Zemniaz.
+hidden from the Forum,
+with the help of letters and components from Margrethe of Zemniaz.
 She wrote that the caves were
 “older than any of our schools and the stone in them was worked by something.”
-A hallway joins the sealed chamber to the study,
-a remarkably well-preserved bedchamber with a mirror of flattery,
-and a small workshop of smithing tools,
+A hallway joins the sealed chamber to the study
+and a remarkably well-preserved bedchamber with a mirror of flattery;
+off the study, a workshop holds a small smithy,
 vats of hardened liquid,
 residuum,
 and a sealed jar of green-black liquid that induces nausea.
-The homunculus Flea guarded it with considerable outrage.
-The Glassblades under Commander Hilda Brackmar now hold it,
-its artifacts go to the Vellum Steeple,
-and Hilda warns that it revealed
+The homunculus Flea had waited out the centuries there with his master.
+The Glassblades under Commander Hilda Brackmar secured it;
+her orders send its artifacts to the Vellum Steeple,
+and Hilda fears it means
 “a previously unknown, unmonitored path”
-deep into Uthodurn’s bedrock.
+deep into the bedrock of Uthodurn.
 
 The Sealed Chamber
 : A round chamber of worked stone
@@ -543,12 +652,11 @@ around a binding circle inscribed in gold in an unknown script,
 ringed by four frosted crystal pillars,
 three pulsing with cold green light and one fallen and cracked;
 Hilda named them ancient residuum capacitors.
-The company killed a wolf-like demon with psychic teeth here,
-Kragor baiting it with his own body wrapped in armor of eldritch ice,
-and stopped the ruby golem when Scarlet, as a rat,
-took its command amulet from Kaspien’s throat.
-Elara later hid the company here behind an illusory wall
-when the Glassblades arrived.
+Here the company killed a wolf-like demon with psychic teeth,
+Kragor baiting it with his own body wrapped in armor of jagged ice,
+while a ruby golem joined the fight against it.
+When the Glassblades arrived,
+Elara’s illusory wall in the hallway hid the rest of the laboratory from it.
 
 The Study
 : A stagnant tomb of forgotten scholarship:
@@ -562,7 +670,9 @@ a lead-covered tome on lichdom that cannot be scried,
 a horn-shaped glass “essence concentrator” on a silver chain,
 spent residuum lanterns,
 a rod of magic darts,
-and a bone scroll case warded against fiends.
+and a bone scroll case holding a parchment warded against fiends.
+Here too Whisper stripped the golem’s ruby command amulet from Kaspien’s neck,
+and Scarlet, as a rat, snatched it up and made the golem stand down.
 Kragor reached for the vial with his spectral hand;
 it snapped,
 Kaspien crumbled to dust,
@@ -580,12 +690,12 @@ and Gelidon, the Nightmare in Ivory, glided along a ridgeline.
 The drow of the escort kept to whatever shadow they could find.
 
 The Frost Giant Ravine
-: A pass on the slopes east of the Ivory Lake
+: A ravine in the mountains
 where two frost giants sprang a pincer
 with a boulder the size of a dwarf from the left
 and a cascade of snow and rock from the right.
 Elara went down and came back to make the giantess grovel,
-then executed her;
+then finished her as she lay prostrate;
 Hilda Brackmar opened the other giant’s throat.
 Doctor Pepe sheltered behind the boulder that had saved his life
 and concluded, _“I do not like giants.”_
@@ -599,11 +709,11 @@ which was an illusion.
 Inside, a pristine cave holds shelves of supplies and rows of cots,
 arranged with military precision.
 Doctor Pepe noticed that the seam of the back wall was impossibly precise
-and was talked out of investigating.
+and judged it a poor career move to investigate.
 It was false:
 behind it a perfectly round tunnel descends into the Underdark.
 _“We elongated a natural cavern to come to the surface,”_
-the Taskhand said, and asked that its existence be kept secret.
+the Taskhand said, and asked the company to keep the entrance to themselves.
 
 The Avalanche Gorge
 : A narrow, winding gorge cut deep between towering peaks,
@@ -618,12 +728,11 @@ and Sparky found no other way through,
 so the company turned back to the cache and went underground.
 
 Ivory Lake
-: A lake on the road south;
-the planned route crossed the river east of it.
-The frost giants attacked on its eastern slopes,
-the myconid Circle lies nearly underneath it,
-and the derro war camp lies somewhere below it.
-Beneath it the stone turns wet, then slick,
+: A lake south of Uthodurn;
+the Taskhand’s fastest route crossed the mountains and the river east of it.
+The myconid Circle lies nearly underneath it,
+and the derro war camp lies deeper, beyond it.
+The company passed beneath part of it, where the stone turns wet, then slick,
 and smells of wet lime.
 
 The Rime Plains
@@ -633,19 +742,21 @@ and whatever monsters happen to be passing through.
 The expedition took horses to cross them quickly,
 and the Taskhand warned that anyone on such open ground
 could be spotted from miles away.
-The company never reached them on foot;
-the Underdark route was meant to bypass the mountains
-and bring them up halfway across.
+The company never crossed them:
+the avalanche sent it into the Underdark instead,
+on a route meant to bypass the mountains
+and bring it up halfway across.
 
 The Ruins of Uraliss
-: Ruins on the fastest route south,
+: The ruins of an abandoned Uthodurn village
+on the fastest route south,
 past the mountains and the river east of the Ivory Lake.
 The Taskhand’s plan passed close to them.
 
 The Savalirwood
-: A forest west of the road south,
+: The cursed forest, once the Veluthil, west of the road south,
 corrupted by magic bleeding out of the wood.
-Donal’s crew reported an udaak there,
+Some of Donal’s old caravan crew claimed to see an udaak there,
 twenty feet tall, four-armed, four red eyes,
 and he warned the company to avoid its river at all costs.
 Thornweaver Mosscord came from the Savalirwood
@@ -655,9 +766,10 @@ as it really is:
 streams, sky, birds, and tall, proud trees reaching up into sunlight.
 
 The Dunrock Mountains
-: The range the elite Kryn scouts crossed by purple worm,
-traveling north of it to investigate rumored Dwendalian troop movements,
-before they went silent.
+: The range north of which elite Kryn scouts traveled by purple worm
+to investigate rumored Dwendalian troop movements,
+before they went silent;
+the Kryn found them slaughtered and the worm missing.
 
 ## The Underdark
 
@@ -702,21 +814,21 @@ Faerzress at last,
 with good clean illumination and food for the taking.
 Three ropers held it,
 one rising from the floor and two dropping from the ceiling,
-and dragged Kragor and Serath up before dropping them.
-Their innards gave up potions and gems worth nearly nine hundred gold.
+and seized Aedric, Vornesh, and Vornesh’s echo
+until Kragor tore Aedric free with his will.
+Their innards gave up potions and gems worth eight hundred and ninety gold.
 A small, long-dead body wrapped in a fine web of pale filament lay nearby,
 and the company found the lost sporeling Sprout close by.
 
 The Vein
-: A streak of coral-pink fungus
-running through the stone like veins,
-which links the myconid circles together.
+: A thread of coral-pink fungus
+running through the stone like veins.
 Kragor lifted Sprout to touch it,
 and the company heard the whole colony as one long hum,
 and saw a spiked, duergar-like figure strike a myconid down.
 The vein ran beside the company’s path like a guide rope
-for days after that,
-fading to a greying pallor,
+for the next two days,
+fading to a graying pallor,
 its hum full of static,
 and further south they found it scraped, struck,
 and broken in places, and not by rockfall.
@@ -739,8 +851,8 @@ wrapped in pale fibrous mat and given purpose again.
 The approach passes a puffball the size of a building,
 which splits open along an invisible seam to let its residents out,
 and fungus farms of toadstools taller than a man
-and mushroom groves in ordered rows,
-some of them cultivated on meat.
+and mushroom groves in ordered rows;
+some of the food served there, Scarlet judged, is cultivated on meat.
 Beyond the farms lies the village itself:
 a great cavern that could swallow a guildhall whole,
 its ceiling lost somewhere in the dark overhead.
@@ -748,8 +860,9 @@ A constant telepathic hum fills it,
 so heavy at first that Brennik, Elara, and Scarlet stalled at its threshold
 until Kragor called them back mind to mind,
 and later no more than surf heard from far inland;
-long exposure to its spores is said to strengthen a body.
-Serath had never seen a circle so large, or so welcoming to surface-dwellers.
+long exposure to its spores is said to strengthen a body for a time.
+The Dynasty had never encountered a circle so large,
+and rarely one so welcoming to surface-dwellers.
 The derro have cut it off from its southern brethren,
 and Sprout stays behind to guard it.
 The company’s guest suite opens off the great cavern
@@ -773,7 +886,7 @@ The Ooze Tunnel
 its rock fractured and shifting with a grinding whisper,
 narrowing to five or ten feet with a ceiling low enough to make Kragor duck,
 its walls riddled with fist-sized and head-sized holes.
-Five amber-grey jellies poured out of them,
+Five amber-gray jellies poured out of them,
 splitting when cut;
 Doctor Pepe went down twice.
 Afterward the tunnel smelled of ammoniac sweetness.
@@ -802,8 +915,8 @@ Scarlet went down as a giant spider and spun a web to break falls,
 and Brennik fell the last sixty feet, screaming.
 
 The Oppressive Passage
-: A stretch below Ivory Lake
-where the air grows oppressive by degrees
+: A stretch past Ivory Lake
+where the stone dries out, the air grows oppressive by degrees,
 and the hairs stand up on arms and neck,
 and dread fastened on Elara.
 Giggling came around midday,
@@ -818,21 +931,21 @@ something used this road, and used it often.
 In a wide stretch of it, a winged thing passed the invisible Doctor Pepe
 close enough to move the air,
 muttering _“Smell wormkin, no worm.”_
-Down a side passage, past claw marks fifteen inches long,
-lay a myconid taken apart with great thoroughness and no hurry at all,
-and a spike-haired derro combed the floor
+Where it splits, claw marks fifteen inches long run beside small bare footprints;
+down the smaller way lay a myconid taken apart with great thoroughness and no hurry at all,
+and past it a spike-haired derro combed the floor
 for something it could not find.
 
 The Derro War Camp
-: A great cavern beneath Ivory Lake,
+: A great cavern beyond Ivory Lake,
 seen from a ridge where Doctor Pepe’s footing gave
 and left him hanging over the camp by a wrenched shoulder.
 Bundles of weapons and piles of stone line its walls;
-derro move through it in their dozens and dozens;
-small greenish winged things fly back and forth overhead, speaking Abyssal;
-and at its center presides a creature eleven feet tall,
-with bat’s wings lined with bony spikes and a glowing whip,
-who said _“Kill him!”_
+derro move through it in their dozens and dozens (at least fifteen, by Scarlet’s count);
+two small, greenish winged things fly back and forth overhead, talking;
+and at its center presides a demon eleven feet tall,
+with immense wings lined with bony spikes and a glowing whip it cracks across the derro’s backs.
+From below a winged thing ordered _“Kill him!”_
 The company fled with wings gaining behind them,
 sealing a narrow place twice with Kragor’s daggers and Scarlet’s moonlight.
 Essek judged them lucky to have escaped,
@@ -852,7 +965,7 @@ That night Kragor dreamed he was buried alive,
 heard _“You flee. No matter. I may transact,”_
 went for the rubble,
 passed straight through it,
-and struck his forehead on the solid rock beyond.
+and struck his forehead on the solid rock at its edge.
 
 The Ambush Chamber
 : An open chamber at the end of a narrow, high-roofed tunnel,
@@ -861,7 +974,7 @@ past a slope that fell away into nothing.
 Therin heard footsteps behind,
 and the company waited in the dark for a hunting party of eight derro,
 who came up the grade giggling _“Kill, kill, kill…”_
-They climbed the walls like spiders through Scarlet’s thorns and Doctor Pepe’s ball bearings,
+Caught among Scarlet’s thorns and Doctor Pepe’s ball bearings, they climbed the walls like spiders,
 and all eight died there.
 
 The Overhang
@@ -882,7 +995,7 @@ He told the company his dream here.
 Five babau attacked;
 one called Kragor _“vassal”_;
 Kragor, Scarlet, and Therin fell and were brought back;
-Brennik lost his warpick in the rubble;
+Brennik’s warpick went flying into the rubble;
 and each demon melted into black, stinking ichor
 that hissed where it touched the stone.
 
@@ -903,11 +1016,9 @@ and through fungus pastures cropped short and even
 where Scarlet read rothé tracks:
 someone was pasturing livestock down here.
 The passages braid and fork with bewildering frequency,
-many of them cut with the clean lines of chisels.
-Elara mapped them in charcoal at every junction
-and gave the inked copy to Essek,
-who slipped it into his sleeve,
-where it vanished in a faint gray-pink glow.
+many of its side tunnels cut with the clean lines of chisels.
+Elara jotted bearings in charcoal at every junction,
+rough notes she later inked into a map.
 
 The Southern Circles
 : Other myconid colonies to the south,
@@ -937,11 +1048,13 @@ The Kryn Encampment
 : A neat camp at the tunnel mouth,
 where dinner tasted like a state banquet
 and the company had a private tent of their own, with armed guards outside.
-There Essek Thelyss, the Shadowhand,
-took Elara’s map
-and gave the company three Fragments of Possibility;
-Vornesh left with a squad for the Dynasty’s war camp
-and the myconids;
+There Serath Mirimm and Aedric Olios welcomed them;
+Essek Thelyss, the Shadowhand,
+accepted Elara’s map of the tunnels as a gift
+and slipped it into his sleeve, where it vanished in a faint gray-pink glow;
+he gave three Fragments of Possibility,
+one to Doctor Pepe and two to Kragor to hold for the rest;
+Vornesh left in the night to assist the myconids;
 and at breakfast Essek told Kragor,
 _“Someone has been scrying on you.”_
 By the next afternoon the tents were struck,
@@ -957,8 +1070,10 @@ The purple worm is gone.
 Doctor Pepe found a long snapped shadowghast claw,
 the broad pad-print of a moorbounder,
 and a torn scrap of red-and-gold cloth
-matching the rider from the caravan ambush.
-Essek said it took powerful arcane magic to steal the worm.
+matching the rider from the caravan ambush,
+and Therin read in the trampled soil a brief clash
+between the Kryn squad, shadowghasts, moorbounders, and the stolen worm.
+Essek said it took powerful arcane magic to hijack the worm.
 
 ## Beyond the Map
 
@@ -972,7 +1087,8 @@ Donal once ran caravans between Uthodurn and Xhorhas,
 and Kragor’s mentor Dagmuk served on its border.
 
 Rosohna
-: A city of the Kryn Dynasty,
+: The seat of the Kryn Dynasty’s ruling Dens,
+called Ghor Dranas of old,
 where the sky is magically darkened
 so the drow can keep a schedule compatible with their surface-dwelling neighbors.
 Scarlet: _“You darken the sky?”_
@@ -986,21 +1102,23 @@ toward rumors of outright war,
 and it keeps an embassy on Uthodurn’s Embassy Row.
 
 Rexxentrum
-: A city far to the south in the Dwendalian Empire,
-founded in 514 PD,
-home of the renowned enchanter Pumat Sol.
+: The capital of the Dwendalian Empire,
+founded in 514 PD.
+Ava Endlewood pointed Kragor to the renowned enchanter Pumat Sol there.
 Kragor passed through it on his way north.
 
 Bladegarden
-: The walled city where Kragor grew up an orphan,
-among soldiers;
+: An imperial city of the Righteous Brand
+near the border with Xhorhas,
+where Kragor was orphaned at five
+and grew up on the cold stone streets;
 his parents, veterans of the Righteous Brand, died defending its walls.
 His mother secretly worshipped Kord in an underground community there,
 and he still nods silently to a carving of the Platinum Dragon on a barracks wall.
-His patron’s power first woke in him in its cold stone streets,
+His patron’s whispers exploded into power there
 when Brother Theron’s Tuskbreakers ambushed him;
-his mentor Dagmuk’s tattoo shop was later found abandoned,
-the tools scattered,
+when he went to bid his mentor Dagmuk farewell,
+the shop was empty, the tools scattered,
 with one of Kragor’s glyphs on a scorched parchment.
 From Bladegarden he went north
 through Nogvugrot, Rexxentrum, and Yrrosa,
@@ -1008,10 +1126,13 @@ across the Zemni Fields to Icehaven.
 
 Draconia
 : Therin’s homeland,
-about which he offered little else.
+about which he offered little else;
+the dragonborn city destroyed by the Chroma Conclave in 815 PD,
+its ruins in the Dreemoth Ravine.
 
 Zemniaz
-: The city where Margrethe wrote her letters to Kaspien,
+: A city of the Age of Arcanum,
+where Margrethe wrote her letters to Kaspien,
 under the eye of an institution called the Forum,
 which authorized “interviews” over the Ghor Dranas debate
 and came for her colleague Aldric.
@@ -1023,9 +1144,11 @@ _“The city is going to fall, Kaspien… Soon.”_
 
 Garten Weitsicht
 : The secret courier drop through which Margrethe sent Kaspien
-the petrified tear and the Caul,
-and through which their letters ran
-until she began to wonder whether the channel had been compromised.
+the petrified tear and her last letter,
+after warning him off Brennan’s watched channel.
+When his letters stopped,
+she told herself the channel might have been compromised,
+though there was no sign of it.
 
 The Cliffkeep Mountains
 : A range in Tal’Dorei,
@@ -1044,8 +1167,8 @@ and from whose heart she emerged as Awendë, the unicorn.
 
 The Far Realms
 : The alien depths where the objects Kragor’s tattoos touch reside,
-the source of the cold shell of the Void he wraps himself in
-and the bolts of freezing darkness he throws.
+and the void from which he draws
+bolts of freezing darkness.
 
 The Astral and Limbo
 : Margrethe went up to the Astral,
@@ -1062,21 +1185,23 @@ _“Not a creature—a condition.”_
 
 Under Earth and Ice
 : Kragor’s Entombed Dreams,
-which began the night the _Frostwind_ landed:
+which first left mud under his nails in Palebank
+and first showed him entombed in blue ice aboard the _Remorhaz_:
 buried alive in crushing ice and earth,
 waking with dirt under his nails or in his throat.
 They fell silent for months,
-returned beneath Ivory Lake,
+returned deep in the Underdark after the flight from the derro war camp,
 and spoke:
 _“You flee. No matter. I may transact.”_
 
 The White Chamber
 : A place of dirt and walls “as white as a corpse,”
-where five bound prisoners knelt,
+where a voice said _“Transaction.”_
+Blurred and silent, five bound prisoners knelt,
 two dwarves, a drow, a bugbear, and an orc,
-and a derro came dancing up to force-feed each a lump of bone-white meat
-until they went calm and stopped struggling.
-A voice said _“Transaction.”_
+and a derro came dancing up with a lump of meat as white as bone;
+they were made to eat,
+and each went calm and stopped struggling.
 Then a tall black shape with wings and two red eyes
-said to Kragor in Abyssal:
+spoke in Abyssal, which Kragor did not know yet understood:
 _“Your former patron was unhappy with your work, so I bought your contract.”_
