@@ -1,0 +1,781 @@
+[
+  {
+    "day": 1,
+    "date": "3 Thunsheer",
+    "region": "Palebank Village",
+    "location": "Palebank Village (Jolly Dwarf, Urgon's and Tulgi's cabins, Pelc's Curiosities)",
+    "sessions": [
+      "dng1/chapters/2025-02-16 — Dungeons and Gardens.md",
+      "dng1/chapters/2025-03-01 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Frostwind arrives; Urgon Wenth's funeral; fight at Pelc's Curiosities"
+  },
+  {
+    "day": 2,
+    "date": "4 Thunsheer",
+    "region": "Palebank Village",
+    "location": "Croaker Cave; Palebank Village (Liel-Tethwick home)",
+    "sessions": [
+      "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+      "dng1/chapters/2025-03-30 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Doctor Pepe joins; Hulil's gang defeated; Liel-Tethwicks visited at sunset"
+  },
+  {
+    "day": 3,
+    "date": "5 Thunsheer",
+    "region": "The Frigid Depths",
+    "location": "Aboard the Remorhaz",
+    "sessions": [
+      "dng1/chapters/2025-03-30 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Morning preparations in Palebank Village, then sets sail"
+  },
+  {
+    "day": 4,
+    "date": "6 Thunsheer",
+    "region": "The Frigid Depths",
+    "location": "Aboard the Remorhaz",
+    "sessions": [
+      "dng1/chapters/2025-03-30 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Chef Ingrid's cooking lesson; werewolf revealed at night"
+  },
+  {
+    "day": 5,
+    "date": "7 Thunsheer",
+    "region": "The Frigid Depths",
+    "location": "Aboard the Remorhaz (fog; Frostfang wreck)",
+    "sessions": [
+      "dng1/chapters/2025-04-13 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Giant squid; Gerhard joins. Prose in 2025-04-13 has the squid and Syrinlya landfall on one day; timeline splits them, followed here"
+  },
+  {
+    "day": 6,
+    "date": "8 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Syrinlya",
+    "sessions": [
+      "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
+      "dng1/chapters/2025-05-11 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Remorhaz reaches Syrinlya; Orvo's tale; Kragor shares dreams overnight"
+  },
+  {
+    "day": 7,
+    "date": "9 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren (leaving Syrinlya)",
+    "sessions": [
+      "dng1/chapters/2025-05-11 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Depart for Salsvault"
+  },
+  {
+    "day": 8,
+    "date": "10 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren",
+    "sessions": [
+      "dng1/chapters/2025-05-11 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Second day out from Syrinlya"
+  },
+  {
+    "day": 9,
+    "date": "11 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren (rock formations)",
+    "sessions": [
+      "dng1/chapters/2025-05-11 — Dungeons and Gardens.md",
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Third day; young remorhaz attack"
+  },
+  {
+    "day": 10,
+    "date": "12 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren",
+    "sessions": [
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "Fourth to sixth days out from Syrinlya"
+  },
+  {
+    "day": 11,
+    "date": "13 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren",
+    "sessions": [
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "Fourth to sixth days out from Syrinlya"
+  },
+  {
+    "day": 12,
+    "date": "14 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren",
+    "sessions": [
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "Fourth to sixth days out from Syrinlya"
+  },
+  {
+    "day": 13,
+    "date": "15 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren",
+    "sessions": [
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Griffin joins"
+  },
+  {
+    "day": 14,
+    "date": "16 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren",
+    "sessions": [
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "'For the next few days' travel"
+  },
+  {
+    "day": 15,
+    "date": "17 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren",
+    "sessions": [
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Griffin leaves; white dragon egg found"
+  },
+  {
+    "day": 16,
+    "date": "18 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren",
+    "sessions": [
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Revenant seeking Lucien; River Inferno"
+  },
+  {
+    "day": 17,
+    "date": "19 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Salsvault; the Elemental's Cavern",
+    "sessions": [
+      "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+      "dng1/chapters/2025-08-30 — Dungeons and Gardens.md",
+      "dng1/chapters/2025-09-20 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Arrive at Salsvault; party rests in the elemental's cavern"
+  },
+  {
+    "day": 18,
+    "date": "20 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Salsvault",
+    "sessions": [
+      "dng1/chapters/2025-10-05 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Ferol Sal's note discovered"
+  },
+  {
+    "day": 19,
+    "date": "21 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Salsvault (sunken library)",
+    "sessions": [
+      "dng1/chapters/2025-10-19 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Zombies, giant octopus, Tulgi's death by Sending. Prose of 2025-10-19 opens straight after Ferol Sal's note; timeline date followed"
+  },
+  {
+    "day": 20,
+    "date": "22 Thunsheer",
+    "region": "Eiselcross",
+    "location": "The Elemental's Cavern",
+    "sessions": [
+      "dng1/chapters/2025-10-19 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Snowed in by blizzard"
+  },
+  {
+    "day": 21,
+    "date": "23 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Salsvault (south wing)",
+    "sessions": [
+      "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+      "dng1/chapters/2025-11-08 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Trek back; flying swords, flesh golem"
+  },
+  {
+    "day": 22,
+    "date": "24 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Salsvault; the Elemental's Cavern",
+    "sessions": [
+      "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Ferol Sal destroyed; crabs; cure; feast night in the cavern"
+  },
+  {
+    "day": 23,
+    "date": "25 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren wastes (return trek)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "'The first six days' of the trek back to Syrinlya"
+  },
+  {
+    "day": 24,
+    "date": "26 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren wastes (return trek)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "'The first six days' of the trek back to Syrinlya"
+  },
+  {
+    "day": 25,
+    "date": "27 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren wastes (return trek)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "'The first six days' of the trek back to Syrinlya"
+  },
+  {
+    "day": 26,
+    "date": "28 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren wastes (return trek)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "'The first six days' of the trek back to Syrinlya"
+  },
+  {
+    "day": 27,
+    "date": "29 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren wastes (return trek)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "'The first six days' of the trek back to Syrinlya"
+  },
+  {
+    "day": 28,
+    "date": "30 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren wastes (return trek)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "'The first six days' of the trek back to Syrinlya"
+  },
+  {
+    "day": 29,
+    "date": "31 Thunsheer",
+    "region": "Eiselcross",
+    "location": "Foren (sheltered valley with campfire)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Seventh day: wormkin encountered and pursue"
+  },
+  {
+    "day": 30,
+    "date": "1 Unndilar",
+    "region": "Eiselcross",
+    "location": "Foren wastes (detour, flight)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "Eighth to tenth days of flight from the wormkin"
+  },
+  {
+    "day": 31,
+    "date": "2 Unndilar",
+    "region": "Eiselcross",
+    "location": "Foren wastes (detour, flight)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "Eighth to tenth days of flight from the wormkin"
+  },
+  {
+    "day": 32,
+    "date": "3 Unndilar",
+    "region": "Eiselcross",
+    "location": "Foren wastes (detour, flight)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "session",
+    "note": "Eighth to tenth days of flight from the wormkin"
+  },
+  {
+    "day": 33,
+    "date": "4 Unndilar",
+    "region": "Eiselcross",
+    "location": "Syrinlya",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Eleventh day; reach Syrinlya at dusk"
+  },
+  {
+    "day": 34,
+    "date": "5 Unndilar",
+    "region": "Eiselcross",
+    "location": "Syrinlya (the Buyer's tent)",
+    "sessions": [
+      "dng1/chapters/2025-11-29 — Dungeons and Gardens.md"
+    ],
+    "basis": "timeline",
+    "note": "Cure delivered to the Buyer"
+  },
+  {
+    "day": 35,
+    "date": "6 Unndilar",
+    "region": "Eiselcross",
+    "location": "Syrinlya",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Celebrations in Syrinlya. Interlude's 'third day of celebrations' plus 'days later' does not fit a 37th-day arrival in Palebank; dated from the timeline"
+  },
+  {
+    "day": 36,
+    "date": "7 Unndilar",
+    "region": "The Frigid Depths",
+    "location": "Aboard the Remorhaz",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Uneventful voyage back to Palebank; departure date not stated"
+  },
+  {
+    "day": 37,
+    "date": "8 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village (Jolly Dwarf)",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "timeline",
+    "note": "8 Unndilar: return to Palebank; heroes' welcome"
+  },
+  {
+    "day": 38,
+    "date": "9 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village; Rimeflake's Ravine",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Downtime; Kragor checks the egg weekly"
+  },
+  {
+    "day": 39,
+    "date": "10 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village; Rimeflake's Ravine",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Downtime; Kragor checks the egg weekly"
+  },
+  {
+    "day": 40,
+    "date": "11 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village; Rimeflake's Ravine",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Downtime; Kragor checks the egg weekly"
+  },
+  {
+    "day": 41,
+    "date": "12 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village; Rimeflake's Ravine",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Downtime; Kragor checks the egg weekly"
+  },
+  {
+    "day": 42,
+    "date": "13 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village; Rimeflake's Ravine",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Downtime; Kragor checks the egg weekly"
+  },
+  {
+    "day": 43,
+    "date": "14 Unndilar",
+    "region": "Palebank Village",
+    "location": "Rimeflake's Ravine",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "timeline",
+    "note": "14 Unndilar: egg hatches"
+  },
+  {
+    "day": 44,
+    "date": "15 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village; Rimeflake's Ravine",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Kragor guards the wyrmling"
+  },
+  {
+    "day": 45,
+    "date": "16 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village; Rimeflake's Ravine",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md"
+    ],
+    "basis": "inferred",
+    "note": "Kragor guards the wyrmling"
+  },
+  {
+    "day": 46,
+    "date": "17 Unndilar",
+    "region": "Palebank Village",
+    "location": "Rimeflake's Ravine; Palebank Village (Jolly Dwarf)",
+    "sessions": [
+      "dng2/sessions/2026-01-30.md",
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "timeline",
+    "note": "17 Unndilar: Rimeflake departs; Kragor returns; Elro offers caravan contract leaving in two days"
+  },
+  {
+    "day": 47,
+    "date": "18 Unndilar",
+    "region": "Palebank Village",
+    "location": "Palebank Village",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "inferred",
+    "note": "Final preparation day before the caravan"
+  },
+  {
+    "day": 48,
+    "date": "19 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "Crystalsands Tundra",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "timeline",
+    "note": "19 Unndilar: caravan departs Palebank village gates"
+  },
+  {
+    "day": 49,
+    "date": "20 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "Crystalsands Tundra",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "timeline",
+    "note": "Gelidon sighted"
+  },
+  {
+    "day": 50,
+    "date": "21 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "Crystalsands Tundra",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "session",
+    "note": "Six-day tundra march: fair weather then whiteouts"
+  },
+  {
+    "day": 51,
+    "date": "22 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "Crystalsands Tundra",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "session",
+    "note": "Six-day tundra march: fair weather then whiteouts"
+  },
+  {
+    "day": 52,
+    "date": "23 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "Crystalsands Tundra",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "session",
+    "note": "Six-day tundra march: fair weather then whiteouts"
+  },
+  {
+    "day": 53,
+    "date": "24 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "Crystalsands Tundra",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "session",
+    "note": "Six-day tundra march: fair weather then whiteouts"
+  },
+  {
+    "day": 54,
+    "date": "25 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "The Ambush Site (Flotket foothills)",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "timeline",
+    "note": "Seventh evening: purple worm ambush, artifact taken"
+  },
+  {
+    "day": 55,
+    "date": "26 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "Flotket Alps; Shrine of Kord",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md"
+    ],
+    "basis": "timeline",
+    "note": "Kragor blessed at Kord's shrine"
+  },
+  {
+    "day": 56,
+    "date": "27 Unndilar",
+    "region": "The Road to Uthodurn",
+    "location": "Flotket Alps; Gates of Uthodurn",
+    "sessions": [
+      "dng2/sessions/2026-02-28.md",
+      "dng2/sessions/2026-03-28.md"
+    ],
+    "basis": "timeline",
+    "note": "Push through the night; arrive late at night; Broken Stool"
+  },
+  {
+    "day": 57,
+    "date": "28 Unndilar",
+    "region": "Uthodurn",
+    "location": "Uthodurn (Liber Disk, Volition Disk, palace, Luddenbrock Mines, Kaspien's Laboratory)",
+    "sessions": [
+      "dng2/sessions/2026-03-28.md",
+      "dng2/sessions/2026-04-11.md",
+      "dng2/sessions/2026-04-26.md"
+    ],
+    "basis": "timeline",
+    "note": "Shopping, Minister audience, Halite and Whisper reunion, mines"
+  },
+  {
+    "day": 58,
+    "date": "1 Brussendar",
+    "region": "Uthodurn",
+    "location": "Uthodurn (Vellum Steeple, Royal Palace, Broken Stool)",
+    "sessions": [
+      "dng2/sessions/2026-04-26.md",
+      "dng2/sessions/2026-05-25.md"
+    ],
+    "basis": "timeline",
+    "note": "Debrief; Taskhand; worm quest assigned"
+  },
+  {
+    "day": 59,
+    "date": "2 Brussendar",
+    "region": "Uthodurn",
+    "location": "Uthodurn (Temple of the Wildmother, Vellum Steeple, Kryn Embassy, Underrest)",
+    "sessions": [
+      "dng2/sessions/2026-05-25.md"
+    ],
+    "basis": "timeline",
+    "note": "Map heist, embassy summit, last evening"
+  },
+  {
+    "day": 60,
+    "date": "3 Brussendar",
+    "region": "The Road South",
+    "location": "Mountains south of Uthodurn",
+    "sessions": [
+      "dng2/sessions/2026-05-30.md"
+    ],
+    "basis": "timeline",
+    "note": "Depart from the Stables; wyvern, white bison"
+  },
+  {
+    "day": 61,
+    "date": "4 Brussendar",
+    "region": "The Road South",
+    "location": "Frost Giant Ravine; Kryn Cache",
+    "sessions": [
+      "dng2/sessions/2026-05-30.md",
+      "dng2/sessions/2026-06-13.md"
+    ],
+    "basis": "timeline",
+    "note": "Gelidon; frost giants; horses recovered; shelter in cache"
+  },
+  {
+    "day": 62,
+    "date": "5 Brussendar",
+    "region": "The Road South",
+    "location": "Avalanche Gorge; Kryn Cache",
+    "sessions": [
+      "dng2/sessions/2026-06-13.md"
+    ],
+    "basis": "timeline",
+    "note": "Avalanche; backtrack to the cache"
+  },
+  {
+    "day": 63,
+    "date": "6 Brussendar",
+    "region": "The Underdark",
+    "location": "Underdark (bone-field, underground river, roper cavern, the Circle)",
+    "sessions": [
+      "dng2/sessions/2026-06-13.md",
+      "dng2/sessions/2026-06-27.md",
+      "dng2/sessions/2026-07-11.md"
+    ],
+    "basis": "timeline",
+    "note": "Morning at the Kryn Cache (Road South) as Hilda leaves, then descent"
+  },
+  {
+    "day": 64,
+    "date": "7 Brussendar",
+    "region": "The Underdark",
+    "location": "The Circle; the Ooze Tunnel",
+    "sessions": [
+      "dng2/sessions/2026-08-08.md",
+      "dng2/sessions/2026-09-06.md"
+    ],
+    "basis": "timeline",
+    "note": "Sovereign audience; Serath and Aedric leave; oozes"
+  },
+  {
+    "day": 65,
+    "date": "8 Brussendar",
+    "region": "The Underdark",
+    "location": "Beneath Ivory Lake: chimney, derro war camp, dry chamber",
+    "sessions": [
+      "dng2/sessions/2026-09-06.md",
+      "dng2/sessions/2026-09-26.md"
+    ],
+    "basis": "timeline",
+    "note": "Doctor Pepe dangles over war camp; Kragor's dream"
+  },
+  {
+    "day": 66,
+    "date": "9 Brussendar",
+    "region": "The Underdark",
+    "location": "Ambush Chamber; the Overhang",
+    "sessions": [
+      "dng2/sessions/2026-09-26.md",
+      "dng2/sessions/2026-11-07.md"
+    ],
+    "basis": "timeline",
+    "note": "Eight derro killed; White Chamber dream"
+  },
+  {
+    "day": 67,
+    "date": "10 Brussendar",
+    "region": "The Underdark",
+    "location": "Babau Cavern; Red-Lit Dome",
+    "sessions": [
+      "dng2/sessions/2026-11-07.md",
+      "dng2/sessions/2026-11-28.md"
+    ],
+    "basis": "timeline",
+    "note": "Five babau killed; quasit killed overnight"
+  },
+  {
+    "day": 68,
+    "date": "11 Brussendar",
+    "region": "The Underdark",
+    "location": "Chiseled Maze; Underdark Exit; Kryn Encampment",
+    "sessions": [
+      "dng2/sessions/2026-11-28.md"
+    ],
+    "basis": "timeline",
+    "note": "Run to the exit; emerge at twilight on the Bleak Plain; meet Essek"
+  },
+  {
+    "day": 69,
+    "date": "12 Brussendar",
+    "region": "The Bleak Plain",
+    "location": "Kryn Encampment; Worm Site; then Uthodurn (Teleportation Vault, Tumbled Tankards)",
+    "sessions": [
+      "dng2/sessions/2026-11-28.md"
+    ],
+    "basis": "timeline",
+    "note": "Teleported to Uthodurn in the afternoon"
+  }
+]

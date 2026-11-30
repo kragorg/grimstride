@@ -57,7 +57,7 @@ Project naming defaults to `grimstride` in `Makefile` (`CLOUDFLARE_PAGES_PROJECT
 
 ### Content areas
 
-Areas: `home/`, `dng1/`, `dng2/`, `wyrmlings/`, `wildshape/`.
+Areas: `home/`, `dng1/`, `dng2/`, `dngstats/`, `wyrmlings/`, `wildshape/`.
 
 Each area contains:
 - **`default.nix`** — lists pages with metadata (title, CSS, order). This is the file to edit when adding/reordering pages.
@@ -68,6 +68,8 @@ Each area contains:
 `home/` is special: it has no URL prefix. All other areas use their directory name as prefix.
 
 **`wildshape/`** — single-page reference area (`index.md`) listing Wild Shape forms in a Markdown table.
+
+**`dngstats/`** — statistics about dng1 and dng2, one page per statistic, in `combat/`, `heroes/`, `world/` and `time/` (each listed by filename, so the numeric prefix sets the order). The pages are hand-maintained Markdown computed from the session prose and appendices and do not update themselves; `index-template.md` names the session they are current to. After a new session, update them by following `dngstats/UPDATING.md`.
 
 **`cal/`** — not a page area. `cal/calendar.md` (if it exists and is git-tracked) is rendered by `assets/ics.lua` to `/calendar` (subscriptions), `/dungeons-and-gardens.ics` (same content, for download) and one `/dungeons-and-gardens-<YYYYMMDD>.ics` per event, and, as a `home/default.nix` page using `assets/calendar.lua` and `calendar.css`, to `calendar.html`. `cal/_headers` is copied to the site root as the Cloudflare Pages `_headers` file, which serves `/calendar` and every `*.ics` as `text/calendar; charset=utf-8` so calendar apps can subscribe to or import them.
 

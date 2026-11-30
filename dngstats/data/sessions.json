@@ -1,0 +1,234 @@
+[
+  {
+    "session": "dng1/chapters/2024-12-20 — Prologue.md",
+    "title": "Prologue",
+    "first_day": null,
+    "last_day": null,
+    "note": "",
+    "quote": "The salt spray stings your faces as the longship grinds against the icy pier of Palebank Village. The groan of splintering ice"
+  },
+  {
+    "session": "dng1/chapters/2025-02-16 — Dungeons and Gardens.md",
+    "title": "Welcome to Palebank Village",
+    "first_day": 1,
+    "last_day": 1,
+    "note": "",
+    "quote": "In the frosty expanse of the colder reaches of Wildemount, in the Greying Wildlands south of the Islands of Eiselcross, lies the"
+  },
+  {
+    "session": "dng1/chapters/2025-03-01 — Dungeons and Gardens.md",
+    "title": "Pelc’s Curiosities",
+    "first_day": 1,
+    "last_day": 1,
+    "note": "",
+    "quote": "The party stands outside Pelc’s Curiosities, the door slightly ajar. Suspecting intruders, Whisper closes her eyes while softly purring “Maior et Fortior”."
+  },
+  {
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "title": "Secrets of Croaker Cave",
+    "first_day": 2,
+    "last_day": 2,
+    "note": "",
+    "quote": "The party retraces their steps to the Jolly Dwarf, where warmth greets them like an old friend. As the tavern’s door swings"
+  },
+  {
+    "session": "dng1/chapters/2025-03-30 — Dungeons and Gardens.md",
+    "title": "Frigid Woe",
+    "first_day": 2,
+    "last_day": 4,
+    "note": "",
+    "quote": "As the sun sets over Palebank Village, casting a warm glow, the adventurers return to Gramini’s shop. Seeking answers about the mysterious"
+  },
+  {
+    "session": "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
+    "title": "Journey to Eiselcross",
+    "first_day": 5,
+    "last_day": 6,
+    "note": "Opens on Kragor's dream the night of Day 4; squid and Syrinlya landfall dated per timeline (prose puts them on one day)",
+    "quote": "Kragor jolts awake. For the moment, he is entombed in silent, crushing blue ice. His heart beats sluggishly, almost still. His limbs"
+  },
+  {
+    "session": "dng1/chapters/2025-05-11 — Dungeons and Gardens.md",
+    "title": "Intermission",
+    "first_day": 6,
+    "last_day": 9,
+    "note": "",
+    "quote": "The yurt’s interior glows with a warm, flickering light from the central fire pit, a defiant warmth against the relentless Syrinlya wind"
+  },
+  {
+    "session": "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+    "title": "The Frozen Path",
+    "first_day": 9,
+    "last_day": 17,
+    "note": "",
+    "quote": "Rising in the distance are jagged mountains that begin at the rock formations. The biting wind seems to hold its breath for"
+  },
+  {
+    "session": "dng1/chapters/2025-08-30 — Dungeons and Gardens.md",
+    "title": "Enter Salsvault",
+    "first_day": 17,
+    "last_day": 17,
+    "note": "",
+    "quote": "The aftermath of their brief, violent clash with the ice mephits leaves a profound and unsettling silence. The wind, for a moment,"
+  },
+  {
+    "session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
+    "title": "The Sunken Hall",
+    "first_day": 17,
+    "last_day": 17,
+    "note": "",
+    "quote": "The secret door, now open, reveals a narrow, stone-lined corridor stretching into darkness. From that darkness, they shamble—two figures in robes the"
+  },
+  {
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "title": "Echoes of Aeor",
+    "first_day": 18,
+    "last_day": 18,
+    "note": "",
+    "quote": "Morning in the mountain’s heart is a strange and silent affair. Not the gray wash of a Foren dawn, but the steady,"
+  },
+  {
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "title": "The Drowned Rogue",
+    "first_day": 19,
+    "last_day": 21,
+    "note": "Opens directly after Ferol Sal's note (Day 18); timeline dates octopus/Tulgi to Day 19",
+    "quote": "The dead man’s final words hang in the air like frost: The gods must pay for Aeor’s destruction. It is a sentiment"
+  },
+  {
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "title": "Ferol Sal",
+    "first_day": 21,
+    "last_day": 22,
+    "note": "",
+    "quote": "The sound is a dead, fleshy thing. Not the sharp crack of a hammer, but a wet, heavy punctuation to the tomb’s"
+  },
+  {
+    "session": "dng1/chapters/2025-11-29 — Dungeons and Gardens.md",
+    "title": "Claws and Cures",
+    "first_day": 22,
+    "last_day": 34,
+    "note": "",
+    "quote": "The silence in the wake of the wight’s destruction is a physical weight, thick with the stink of ozone, ancient dust, and"
+  },
+  {
+    "session": "dng2/sessions/2026-01-30.md",
+    "title": "Interlude",
+    "first_day": 35,
+    "last_day": 46,
+    "note": "Downtime summary: Syrinlya, voyage, Palebank, Rimeflake; start date approximate",
+    "quote": "Following their hard-won victory against the Frigid Woe, the adventurers return to Syrinlya to celebrate their newfound fortune. However, the road ahead"
+  },
+  {
+    "session": "dng2/sessions/2026-02-28.md",
+    "title": "The Road to Uthodurn",
+    "first_day": 46,
+    "last_day": 56,
+    "note": "Opens with Kragor returning after Rimeflake leaves (Day 46); caravan leaves two days later",
+    "quote": "As the adventurers plan their next move with their newfound wealth, the village leader Elro Aldataur offers them a high-stakes contract: escorting"
+  },
+  {
+    "session": "dng2/sessions/2026-03-28.md",
+    "title": "Uthodurn",
+    "first_day": 56,
+    "last_day": 57,
+    "note": "",
+    "quote": "Having survived the devastating ambush in the foothills where the Crystalsands Tundra gives way to the Flotket Alps, the battered companions finally"
+  },
+  {
+    "session": "dng2/sessions/2026-04-11.md",
+    "title": "The Luddenbrock Mines",
+    "first_day": 57,
+    "last_day": 57,
+    "note": "",
+    "quote": "Returning from their audience with the Minister, the adventurers are overjoyed to reunite with their long-lost companions, Halite and Whisper, who have"
+  },
+  {
+    "session": "dng2/sessions/2026-04-26.md",
+    "title": "Dust and Diplomacy",
+    "first_day": 57,
+    "last_day": 58,
+    "note": "",
+    "quote": "In the quiet of Kaspien’s hidden study, the adventurers interrogate the wizard’s bat-homunculus, Flea, who reveals his master’s soul is trapped within"
+  },
+  {
+    "session": "dng2/sessions/2026-05-25.md",
+    "title": "Preparations and Purple Worms",
+    "first_day": 58,
+    "last_day": 59,
+    "note": "",
+    "quote": "Preparing to venture south, the companions gather at the Broken Stool to recover and coordinate. Their planning is briefly interrupted by a"
+  },
+  {
+    "session": "dng2/sessions/2026-05-30.md",
+    "title": "The Bigger They Are, The Harder They Grovel",
+    "first_day": 60,
+    "last_day": 61,
+    "note": "",
+    "quote": "The morning of their departure from Uthodurn begins with a final luxurious breakfast and a scramble for gear. Led by the no-nonsense"
+  },
+  {
+    "session": "dng2/sessions/2026-06-13.md",
+    "title": "Runaways and Rockslides",
+    "first_day": 61,
+    "last_day": 63,
+    "note": "",
+    "quote": "Following their hard-won victory against the frost giants, the battered companions must immediately deal with the chaotic aftermath. Several terrified horses have"
+  },
+  {
+    "session": "dng2/sessions/2026-06-27.md",
+    "title": "The Underdark",
+    "first_day": 63,
+    "last_day": 63,
+    "note": "",
+    "quote": "Swallowed by the stone, the companions embark on a grueling descent into the patient, ancient depths of the Underdark. Led by Taskhand"
+  },
+  {
+    "session": "dng2/sessions/2026-07-11.md",
+    "title": "Sporeling’s Homecoming",
+    "first_day": 63,
+    "last_day": 63,
+    "note": "",
+    "quote": "In the immediate aftermath of the roper battle, the adventurers harvest a small fortune in gems and magic potions from the monsters'"
+  },
+  {
+    "session": "dng2/sessions/2026-08-08.md",
+    "title": "A Token of Friendship",
+    "first_day": 64,
+    "last_day": 64,
+    "note": "",
+    "quote": "Therin and Scarlet wake early in the myconid colony to find Taskhand Serath Mirimm already deep in silent conference with the Echo"
+  },
+  {
+    "session": "dng2/sessions/2026-09-06.md",
+    "title": "Under the Ivory Lake",
+    "first_day": 64,
+    "last_day": 65,
+    "note": "",
+    "quote": "The companions pick over what the jellies left. Oozes do not spend money, so whatever the jellies have been eating, they have"
+  },
+  {
+    "session": "dng2/sessions/2026-09-26.md",
+    "title": "The Hunting Party",
+    "first_day": 65,
+    "last_day": 66,
+    "note": "",
+    "quote": "Nothing follows the tumbling rocks out of the wall—Vornesh blames the fresh holes on umber hulks—and the companions outrun the derro before"
+  },
+  {
+    "session": "dng2/sessions/2026-11-07.md",
+    "title": "Vassal",
+    "first_day": 66,
+    "last_day": 67,
+    "note": "",
+    "quote": "The derro hunting party carries nothing of value, and Vornesh, troubled that such dim creatures tracked the company at all, resolves to"
+  },
+  {
+    "session": "dng2/sessions/2026-11-28.md",
+    "title": "The Shadowhand",
+    "first_day": 67,
+    "last_day": 69,
+    "note": "",
+    "quote": "With the five babau reduced to evaporating ichor, the company takes an hour to mend before pressing on into warmer, steam-vented caverns."
+  }
+]

@@ -1,0 +1,1850 @@
+[
+  {
+    "session": "dng1/chapters/2024-12-20 — Prologue.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-02-16 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "grappling hook from Urgon's cabin",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "Scarlet’s keen eyes catch sight of a grappling hook, swiftly claiming it."
+      },
+      {
+        "item": "finely wrought Aeorian dagger (later identified as magical)",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "gift",
+        "quote": "Tulgi now surrenders a finely wrought dagger into Kragor’s keeping."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-03-01 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Kragor",
+        "healer": "Elara",
+        "how": "divine healing touch (Cure Wounds)",
+        "in_combat": true,
+        "quote": "She places her hands gently on the grievous puncture wound left by the crossbow bolt, her touch glowing with divine energy."
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "14 gold pieces and eight silver pieces",
+        "kind": "coin",
+        "value_gp": 14.8,
+        "found_by": null,
+        "acquired": "loot",
+        "quote": "the party tallies the loot: 14 gold pieces, eight silver pieces"
+      },
+      {
+        "item": "five crossbows, 30 bolts, five scimitars (later sold)",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": null,
+        "acquired": "loot",
+        "quote": "five crossbows, 30 bolts, five scimitars"
+      },
+      {
+        "item": "Scanlan Shorthalt shirt",
+        "kind": "art",
+        "value_gp": 2,
+        "found_by": null,
+        "acquired": "loot",
+        "quote": "Elara judges this last item to be a rare find and might fetch as much as two gold pieces."
+      },
+      {
+        "item": "two bows and various odds and ends",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": null,
+        "acquired": "loot",
+        "quote": "they discover two bows and various odds and ends."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Whisper",
+        "healer": "Scarlet",
+        "how": "healing spell",
+        "in_combat": true,
+        "quote": "Outside, Scarlet rushes to Whisper’s aid, healing her with soothing energy."
+      },
+      {
+        "who": "Elara",
+        "healer": "Elara",
+        "how": "divine healing magic",
+        "in_combat": true,
+        "quote": "Elara, steadying herself, heals her thigh wound with divine magic."
+      },
+      {
+        "who": "Doctor Pepe",
+        "healer": "Scarlet",
+        "how": "healing spell",
+        "in_combat": true,
+        "quote": "Scarlet mirrors her, healing Doctor Pepe with nature’s energies."
+      }
+    ],
+    "rescues": [
+      {
+        "who": "Doctor Pepe",
+        "rescuer": "Elara",
+        "quote": "The frog releases a guttural croak, convulsing under the assault before it releases Doctor Pepe and collapses lifelessly into the pool.",
+        "from": "grappled in a giant ice frog's jaws"
+      }
+    ],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "seven gold, ten silver from a waterlogged purse",
+        "kind": "coin",
+        "value_gp": 8,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "“Seven gold, ten silver,” she reports"
+      },
+      {
+        "item": "bottle of Bald Dwarf whiskey",
+        "kind": "other",
+        "value_gp": 25,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "“Nice. That might fetch as much as 25 gold pieces,” Doctor Pepe notes"
+      },
+      {
+        "item": "eight gold pieces and five silver pieces from the bodies",
+        "kind": "coin",
+        "value_gp": 8.5,
+        "found_by": null,
+        "acquired": "loot",
+        "quote": "A quick search of the bodies yields eight gold pieces and five silver pieces, but no keys."
+      },
+      {
+        "item": "415 cp, 234 sp, 43 ep, 112 gp from Hulil's chest",
+        "kind": "coin",
+        "value_gp": 161.05,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "415 copper pieces, 234 silver pieces, 43 electrum pieces, and 112 gold pieces."
+      },
+      {
+        "item": "gilded scroll case",
+        "kind": "art",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "revealing its treasures: a gilded scroll case"
+      },
+      {
+        "item": "jade statuette of a storm giant",
+        "kind": "art",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "a jade statuette of a storm giant"
+      },
+      {
+        "item": "quiver with six magical arrows",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "a quiver with six clearly magical arrows"
+      },
+      {
+        "item": "silver ring set with a jasper stone",
+        "kind": "art",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "a silver ring set with a jasper stone"
+      },
+      {
+        "item": "crossbow from the fallen",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "Kragor retrieves a crossbow. “Still serviceable,” he notes."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-03-30 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [
+      {
+        "kind": "entombed",
+        "day": 1,
+        "summary": "Restless night of unremembered nightmares; Kragor wakes with cracked, mud-caked fingernails (timeline: first Entombed Dream, 3 Thunsheer).",
+        "quote": "a restless night as if he had nightmares he could not remember. Upon waking he’d found his fingernails cracked and caked with mud"
+      }
+    ],
+    "treasure": [
+      {
+        "item": "bounty on Hulil's gang",
+        "kind": "coin",
+        "value_gp": 75,
+        "found_by": null,
+        "acquired": "reward",
+        "quote": "There was a bounty on that gang: 75 gold pieces. You’ve earned it."
+      },
+      {
+        "item": "reward for solving the sickness mystery",
+        "kind": "coin",
+        "value_gp": 100,
+        "found_by": null,
+        "acquired": "reward",
+        "quote": "“This is 100 gold pieces. Your reward for solving the mystery of this sickness.”"
+      },
+      {
+        "item": "payment from Elro for the two blue vials",
+        "kind": "coin",
+        "value_gp": 200,
+        "found_by": null,
+        "acquired": "reward",
+        "quote": "I’ll give you 200 gold now for the both of them."
+      },
+      {
+        "item": "barnacle-crusted brass oil lamp",
+        "kind": "other",
+        "value_gp": 0.1,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "a barnacle-crusted brass oil lamp lands in his hand. “There’s something to polish,”"
+      },
+      {
+        "item": "satchel of cooking utensils",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "gift",
+        "quote": "she unfurls a satchel of gleaming cooking utensils before them."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [
+      {
+        "kind": "entombed",
+        "day": 4,
+        "summary": "Kragor wakes aboard the Remorhaz entombed in crushing blue ice, then finds dirt under his fingernails (timeline: 6 Thunsheer, second Entombed Dream).",
+        "quote": "he is entombed in silent, crushing blue ice. His heart beats sluggishly, almost still."
+      }
+    ],
+    "treasure": [
+      {
+        "item": "crate of gear in the elf lordling's yurt: weeks of trail rations, 50 ft silk rope, woolen blanket, grappling hook, miner's pick",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "Inside lies a trove: weeks of trail rations, fifty feet of fine silk rope, a thick woolen blanket, another grappling hook, a sturdy miner’s pick"
+      },
+      {
+        "item": "book: Adventure Sexy by Scanlan Shorthalt",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "The gold-leaf title reads: “Adventure Sexy: Impress Potential Lovers with Great Deeds”, by Scanlan Shorthalt."
+      },
+      {
+        "item": "bottle of Sandkeg's High whiskey",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Elara",
+        "acquired": "gift",
+        "quote": "He hands it to Elara. “On the house. Sandkeg’s High.”"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-05-11 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [
+      {
+        "kind": "entombed",
+        "day": 8,
+        "summary": "On the second night out from Syrinlya Kragor curls up, cannot be woken, oscillates between struggle and paralysis, and wakes with mud under his nails (timeline: 10 Thunsheer, third Entombed Dream).",
+        "quote": "Unable to wake him, she watches him intently as he oscillates between struggle and paralysis."
+      }
+    ],
+    "treasure": [],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [
+      {
+        "who": "Halite",
+        "rescuer": "party",
+        "from": "plunged neck-deep through treacherous snow",
+        "quote": "Halite plunged through treacherous snow, vanishing up to his neck. Half the precious day was spent in a desperate excavation"
+      }
+    ],
+    "wild_shapes": [],
+    "dreams": [
+      {
+        "kind": "entombed",
+        "day": 9,
+        "summary": "After the remorhaz fight Kragor is split apart: one body in his bedroll, one captured deep under ice (timeline: 11 Thunsheer, fourth Entombed Dream).",
+        "quote": "one body fitfully turning in his bedroll, one body captured deep under ice."
+      }
+    ],
+    "treasure": [
+      {
+        "item": "three prime remorhaz scales (thrym, fire resistance)",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "she manages to remove three of the prime scales."
+      },
+      {
+        "item": "white dragon egg",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Halite",
+        "acquired": "loot",
+        "quote": "“A white dragon egg,” she breathes"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-08-30 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [
+      {
+        "who": "Scarlet",
+        "form": "boar",
+        "by": "animated armor",
+        "quote": "the boar’s form seemed to dissolve. In a shimmer of druidic magic, Scarlet the halfling reappeared"
+      }
+    ],
+    "heals": [
+      {
+        "who": "Doctor Pepe",
+        "healer": "Elara",
+        "how": "healing spell via harp (Healing Word)",
+        "in_combat": true,
+        "quote": "Elara sent a pulse of healing energy toward Doctor Pepe, knitting his wounds."
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [
+      {
+        "form": "boar",
+        "purpose": "combat against animated armor in Salsvault foyer",
+        "quote": "Where she had stood, a wild boar now snorted, tusks glinting in the dim light."
+      }
+    ],
+    "dreams": [],
+    "treasure": [],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "corked bottle in golden filigree with swirling blue iridescent contents",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Halite",
+        "acquired": "loot",
+        "quote": "Underneath, his fingers brush against a small, corked bottle. He pulls it out."
+      },
+      {
+        "item": "ancient red plant-fiber robes taken from the zombies",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Whisper",
+        "acquired": "loot",
+        "quote": "“Waste not,” Whisper says, already pulling one of the robes over her own clothes. Kragor and Gerhard follow suit"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "downs": [
+      {
+        "who": "Whisper",
+        "is_hero": true,
+        "by": "animated boning knife",
+        "by_type": "construct",
+        "how": "stabbed near the kidney",
+        "quote": "a boning knife slips past her guard and stabs deep near her kidney, and she crumples to the floor in a heap, unconscious and bleeding."
+      },
+      {
+        "who": "Elara",
+        "is_hero": true,
+        "by": "animated kitchen knife",
+        "by_type": "construct",
+        "how": "slashed across the torso",
+        "quote": "It scythes across Elara’s torso. She gives a soft, surprised sigh and plummets."
+      }
+    ],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Whisper",
+        "healer": "Elara",
+        "how": "celestial healing touch (Healing Hands)",
+        "in_combat": true,
+        "quote": "She presses her palms to the tabaxi’s chest. “Not yet!” A surge of healing energy flows into the monk."
+      },
+      {
+        "who": "Whisper",
+        "healer": "Elara",
+        "how": "Healing Word",
+        "in_combat": true,
+        "quote": "Elara, not finished, sings a sharp, clear note—a healing word—and another pulse of life knits Whisper’s wounds."
+      },
+      {
+        "who": "Elara",
+        "healer": "Whisper",
+        "how": "potion",
+        "in_combat": true,
+        "quote": "“Elara!” Whisper shrieks, already at her side, forcing a vial to the bard’s lips."
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [
+      {
+        "form": "draft horse",
+        "purpose": "escaping the rug of smothering's grapple",
+        "quote": "the halfling is gone, and where she stood, a massive, snorting draft horse suddenly stands"
+      }
+    ],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "pristine red robe from the dormitory footlocker",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "“Here now,” he says, pulling out a folded bundle of dark red cloth."
+      },
+      {
+        "item": "pristine red robe from the collapsed storage room",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Whisper",
+        "acquired": "loot",
+        "quote": "a thorough search of the rubble by Whisper uncovers another pristine red robe."
+      },
+      {
+        "item": "nine loaves of magically baked bread",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "They pack the other nine loaves away, a strange and welcome treasure from a place of death."
+      },
+      {
+        "item": "chest of rare Aeorian coins",
+        "kind": "coin",
+        "value_gp": null,
+        "found_by": "Elara",
+        "acquired": "loot",
+        "quote": "Inside, nestled on a bed of rotted velvet, is a king’s ransom in rare Aeorian coins."
+      },
+      {
+        "item": "Ferol Sal's letter and five blank parchment sheets",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "she finds five sheets of blank parchment and a single, folded letter."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "downs": [
+      {
+        "who": "Doctor Pepe",
+        "is_hero": true,
+        "by": "giant octopus",
+        "by_type": "beast",
+        "how": "tentacle slam and dragged underwater",
+        "quote": "The air leaves him in a single, desperate gasp before the coil tightens, lifts him from his feet, and vanishes with him beneath the black water."
+      }
+    ],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Doctor Pepe",
+        "healer": "Scarlet",
+        "how": "healing touch (Cure Wounds) underwater",
+        "in_combat": true,
+        "quote": "She swims to him, lays her hands upon his chest, and a desperate pulse of healing light flows from her palms."
+      },
+      {
+        "who": "Whisper",
+        "healer": "Scarlet",
+        "how": "healing spell",
+        "in_combat": true,
+        "quote": "While Scarlet’s magic knits Whisper’s wounds, the monk leaps back in"
+      }
+    ],
+    "rescues": [
+      {
+        "who": "Doctor Pepe",
+        "rescuer": "Scarlet",
+        "from": "unconscious and drowning in the octopus's grip underwater",
+        "quote": "Doctor Pepe’s eyes fly open. He is underwater. He is drowning. He is alive."
+      },
+      {
+        "who": "Doctor Pepe",
+        "rescuer": "Halite",
+        "from": "being dragged by the octopus toward the breach (with Scarlet)",
+        "quote": "He leaps, driving it down with all his weight and rage behind it."
+      },
+      {
+        "who": "Scarlet",
+        "rescuer": "Halite",
+        "from": "ensnared by the octopus and dragged underwater",
+        "quote": "It begins to pull away, dragging its two captives toward the breach in the wall."
+      }
+    ],
+    "wild_shapes": [],
+    "dreams": [
+      {
+        "kind": "other",
+        "day": 19,
+        "summary": "Kragor is a human with black-veined hands in a tribe of humans and halflings struggling through a blizzard, urged on by a god; hurled ice blocks kill companions near towering figures.",
+        "quote": "That night, Kragor dreams. He is not an orc. He is human, his hands slender, with snaking black veins"
+      }
+    ],
+    "treasure": [
+      {
+        "item": "scroll case with two scrolls of Detect Magic",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Whisper",
+        "acquired": "loot",
+        "quote": "Whisper spots a scroll case bobbing near the far wall. She retrieves it. Inside are two scrolls."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "downs": [
+      {
+        "who": "Doctor Pepe",
+        "is_hero": true,
+        "by": "flesh golem",
+        "by_type": "construct",
+        "how": "fist slams",
+        "quote": "A second blow hammers the air from his lungs, and he collapses, a broken marionette."
+      },
+      {
+        "who": "Whisper",
+        "is_hero": true,
+        "by": "flying sword",
+        "by_type": "construct",
+        "how": "sword slash",
+        "quote": "One finds Whisper’s flesh again, and she collapses, unconscious."
+      },
+      {
+        "who": "Doctor Pepe",
+        "is_hero": true,
+        "by": "flying sword",
+        "by_type": "construct",
+        "how": "stabbed in the back",
+        "quote": "Another flies down the hall in pursuit of Doctor Pepe and stabs him in the back. He falls, out cold."
+      },
+      {
+        "who": "Whisper",
+        "is_hero": true,
+        "by": "Ferol Sal (wight)",
+        "by_type": "undead",
+        "how": "life drain and longsword",
+        "quote": "its glowing green longsword scythes across her middle. The world dissolves into a final, agonizing slash of pain, and she collapses"
+      }
+    ],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Doctor Pepe",
+        "healer": "Elara",
+        "how": "Healing Word",
+        "in_combat": true,
+        "quote": "The healing light is a violent shock, forcing his heart to thunder, his lungs to gasp."
+      },
+      {
+        "who": "Doctor Pepe",
+        "healer": "Scarlet",
+        "how": "healing spell delivered by owl familiar Sparky",
+        "in_combat": true,
+        "quote": "The owl streaks down the hall and lands on Doctor Pepe’s chest. A wave of healing energy flows from its talons."
+      },
+      {
+        "who": "Whisper",
+        "healer": "Elara",
+        "how": "celestial healing (Healing Hands)",
+        "in_combat": true,
+        "quote": "Elara rushes to Whisper’s side, a surge of celestial power knitting her wounds."
+      },
+      {
+        "who": "Whisper",
+        "healer": "Elara",
+        "how": "Healing Word",
+        "in_combat": true,
+        "quote": "Elara sings a single, sharp word of healing. A golden warmth washes over Whisper, knitting sinew and sealing wounds."
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "thunder-gray magic longsword with lizard-skin hilt (becomes Kragor's pact weapon)",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "Kragor, focusing his arcane senses anew, approaches. “You’ve found a magic sword,” he announces."
+      },
+      {
+        "item": "two blackened brass keys from Ferol Sal's robes",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "two small keys of blackened brass, their shapes ornate and unfamiliar."
+      },
+      {
+        "item": "two sets of alchemist's tools",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "They manage to liberate a fine set of alchemist’s tools from one tray"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng1/chapters/2025-11-29 — Dungeons and Gardens.md",
+    "downs": [
+      {
+        "who": "Kragor",
+        "is_hero": true,
+        "by": "Quajath, from afar",
+        "by_type": "psychic assault",
+        "how": "collapsed under Quajath’s psychic assault while fleeing the wormkin",
+        "quote": "A fresh wave of psychic agony crashes over Kragor. He groans, a sound of pure misery, and collapses into the snow, incapacitated."
+      },
+      {
+        "who": "Kragor",
+        "is_hero": true,
+        "by": "Quajath, from afar",
+        "by_type": "psychic assault",
+        "how": "collapsed again under the voice on the eleventh day of the flight",
+        "quote": "But the pressure in Kragor’s mind builds with every league they cover."
+      }
+    ],
+    "form_breaks": [
+      {
+        "who": "Scarlet",
+        "form": "giant crab",
+        "by": "Doctor Pepe (crossbow bolt, friendly fire)",
+        "quote": "The bolt strikes Scarlet-crab square in the carapace. The shell crunches as the bolt penetrates, followed by a flash of primal light."
+      }
+    ],
+    "heals": [],
+    "rescues": [
+      {
+        "who": "Kragor",
+        "rescuer": "Elara",
+        "from": "grappled in the giant crab's pincer (Sleep spell)",
+        "quote": "Their claws go limp and Kragor is released."
+      },
+      {
+        "who": "Scarlet",
+        "rescuer": "Whisper",
+        "from": "held fast in a crab's pincer",
+        "quote": "she slashes through the crab’s eye stalks. It shudders and falls, its grip finally loosening."
+      },
+      {
+        "who": "Kragor",
+        "rescuer": "Halite",
+        "from": "unconscious from Quajath's psychic assault while fleeing the Wormkin",
+        "quote": "He heaves the unconscious orc over his shoulder in a fireman’s carry"
+      },
+      {
+        "who": "Kragor",
+        "rescuer": "Gerhard",
+        "from": "incapacitated, carried on a stretcher away from the Wormkin",
+        "quote": "Halite and Gerhard carry Kragor’s dead weight between them, their muscles screaming in protest."
+      }
+    ],
+    "wild_shapes": [
+      {
+        "form": "giant crab",
+        "purpose": "infiltrating the crab lair to scout the chests",
+        "quote": "where the halfling stood, there is now a giant crab, its carapace the color of dried blood and sea-worn stone."
+      }
+    ],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "twenty golden vials of the Frigid Woe cure",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Halite",
+        "acquired": "loot",
+        "quote": "Inside, nestled in rotting velvet, are twenty golden vials filled with a milky white liquid. The cure."
+      },
+      {
+        "item": "glass eye with gold and silver iris",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Halite",
+        "acquired": "loot",
+        "quote": "a perfect glass eye, its iris a swirl of gold and silver, that seems to follow him as he moves."
+      },
+      {
+        "item": "broken mithral smith's tools",
+        "kind": "other",
+        "value_gp": 45,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "Kragor grunts, sweeping the twisted tongs and snapped chisels into a heavy canvas sack."
+      },
+      {
+        "item": "thirty vials of Frigid Woe",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "Within each, nestled on rotting straw, lie three vials... Frigid Woe... Thirty vials in all."
+      },
+      {
+        "item": "200 gp purse for delivering the cure",
+        "kind": "coin",
+        "value_gp": 200,
+        "found_by": "Elara",
+        "acquired": "reward",
+        "quote": "placing a heavy purse of tooled leather in Elara’s hand. Two hundred gold pieces."
+      },
+      {
+        "item": "1,000 platinum and 45 gold from the Buyer, for the Frigid Woe, the cure, and the broken mithral tools",
+        "kind": "coin",
+        "value_gp": 10045,
+        "found_by": "Elara",
+        "acquired": "reward",
+        "quote": "A thousand platinum coins, and another forty-five gold for the broken tools."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-01-30.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "woven garlands of native flowers",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": null,
+        "acquired": "gift",
+        "quote": "by draping the adventurers in woven garlands of frost-kissed embers, ghost-pine blossoms, and other native flowers."
+      },
+      {
+        "item": "letter of introduction to the Uthodurnian court",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": null,
+        "acquired": "reward",
+        "quote": "Elro also awarded the party a formal letter of introduction to the Uthodurnian court."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-02-28.md",
+    "downs": [
+      {
+        "who": "Therin",
+        "is_hero": true,
+        "by": "parchment-faced moorbounder rider",
+        "by_type": "humanoid",
+        "how": "two life-draining glaive chops",
+        "quote": "with two devastating, sweeping chops of a wicked glaive, the rider downed the devout warrior"
+      },
+      {
+        "who": "Brennik",
+        "is_hero": false,
+        "by": "purple worm",
+        "by_type": "monstrosity",
+        "how": "crushed beneath the lead wagon it overturned",
+        "quote": "a faint groan revealed one survivor still clinging to life."
+      },
+      {
+        "who": "Captain Mireth",
+        "is_hero": false,
+        "by": "ghasts",
+        "by_type": "undead",
+        "how": "swarmed and pulled down (killed)",
+        "quote": "The remaining shadow-ghasts swarmed Captain Mireth, pulling down the stoic commander"
+      },
+      {
+        "who": "Dolgrim",
+        "is_hero": false,
+        "by": "ghasts",
+        "by_type": "undead",
+        "how": "pulled down with the veteran Glassblades (killed)",
+        "quote": "along with the rest of the veteran Glassblades"
+      },
+      {
+        "who": "Talindra",
+        "is_hero": false,
+        "by": "ghasts",
+        "by_type": "undead",
+        "how": "pulled down with the veteran Glassblades (killed)",
+        "quote": "along with the rest of the veteran Glassblades"
+      },
+      {
+        "who": "Oryn",
+        "is_hero": false,
+        "by": "ghasts",
+        "by_type": "undead",
+        "how": "pulled down with the veteran Glassblades (killed)",
+        "quote": "along with the rest of the veteran Glassblades"
+      },
+      {
+        "who": "Faelan",
+        "is_hero": false,
+        "by": "ghasts",
+        "by_type": "undead",
+        "how": "pulled down with the veteran Glassblades (killed)",
+        "quote": "along with the rest of the veteran Glassblades"
+      }
+    ],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Therin",
+        "healer": "Elara",
+        "how": "Healing Word",
+        "in_combat": true,
+        "quote": "Elara called out a melodic Healing Word, knitting Therin’s wounds just enough to revive him."
+      },
+      {
+        "who": "Brennik",
+        "healer": "Scarlet",
+        "how": "healing magic",
+        "in_combat": false,
+        "quote": "Scarlet rushed to his side, channeling swift healing magic to close his grievous wounds"
+      }
+    ],
+    "rescues": [
+      {
+        "who": "Elara",
+        "rescuer": "Kragor",
+        "from": "the overwhelming ghast ambush",
+        "quote": "Kragor grabbed Elara by the arm and hauled the bard through the freezing rain toward safety."
+      },
+      {
+        "who": "Brennik",
+        "rescuer": "the party (Kragor, Therin, Doctor Pepe, Elara, Scarlet)",
+        "from": "pinned under the wrecked lead wagon",
+        "quote": "together, the entire party strained with all their might to heave the heavy debris aside."
+      }
+    ],
+    "wild_shapes": [
+      {
+        "form": "flot goat",
+        "purpose": "hauling the overloaded rear wagon up an icy switchback",
+        "quote": "a second great Flot goat standing where the druid had been."
+      },
+      {
+        "form": "flot goat",
+        "purpose": "hauling the rear wagon up the steep high path to Uthodurn",
+        "quote": "Scarlet transformed a second time. Her borrowed bulk leaned into the axle"
+      }
+    ],
+    "dreams": [],
+    "treasure": [],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-03-28.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "escort fee, 75 gp to each of five party members",
+        "kind": "coin",
+        "value_gp": 375,
+        "found_by": "party",
+        "acquired": "reward",
+        "quote": "the Minister counted out seventy-five gold to each of them"
+      },
+      {
+        "item": "Friends of the Court token (brass disk inlaid with silver, mithral, copper)",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "reward",
+        "quote": "She then produced a single brass disk inlaid with silver, mithral, and copper"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-04-11.md",
+    "downs": [
+      {
+        "who": "Kragor",
+        "is_hero": true,
+        "by": "daemon",
+        "by_type": "fiend",
+        "how": "bite and claws",
+        "quote": "Two sweeping claws followed. The second knocked Kragor flat."
+      },
+      {
+        "who": "Kragor",
+        "is_hero": true,
+        "by": "daemon",
+        "by_type": "fiend",
+        "how": "bite while baiting it with Armor of Agathys",
+        "quote": "even as Kragor crumpled to the floor, barely clinging to life."
+      }
+    ],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Kragor",
+        "healer": "Therin",
+        "how": "healing touch (Cure Wounds)",
+        "in_combat": true,
+        "quote": "pressed a hand against his wounds. Healing energy flowed at the touch"
+      },
+      {
+        "who": "Halite",
+        "healer": "Halite",
+        "how": "Second Wind",
+        "in_combat": true,
+        "quote": "finding that deep, stubborn reserve of stamina that fighters learn to call upon when tested."
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [
+      {
+        "form": "moorbounder",
+        "purpose": "combat against the daemon",
+        "quote": "the halfling druid was suddenly gone, and in her place a Moorbounder filled the room"
+      },
+      {
+        "form": "rat",
+        "purpose": "scouting ahead into the study",
+        "quote": "dropped into a rat’s form, darting ahead of their heavy boots down the passage"
+      }
+    ],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "guiding fee, 150 gp apiece to Halite and Whisper",
+        "kind": "coin",
+        "value_gp": 300,
+        "found_by": "Halite",
+        "acquired": "reward",
+        "quote": "one hundred and fifty gold apiece"
+      },
+      {
+        "item": "healing potion",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Elara",
+        "acquired": "gift",
+        "quote": "she gifted them a healing potion with their purchase."
+      },
+      {
+        "item": "ruby golem control amulet",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "Scarlet-rat scurried across the floor and snatched up the amulet."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-04-26.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "set of fine tinkering implements",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Therin",
+        "acquired": "loot",
+        "quote": "From a workbench, Therin claimed a set of fine tinkering implements."
+      },
+      {
+        "item": "gems: amber, garnet, moonstone, alexandrite",
+        "kind": "gem",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "a handsome collection of gems—amber, garnet, moonstone, and alexandrite"
+      },
+      {
+        "item": "pouch of fine gold dust",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "alongside a pouch of fine gold dust"
+      },
+      {
+        "item": "silver disk inscribed “Kaspien Vohlkrist”",
+        "kind": "art",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "a silver disk with an enameled icon on one side and “Kaspien Vohlkrist” written in old Zeidel"
+      },
+      {
+        "item": "jet-black pearl",
+        "kind": "gem",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "Doctor Pepe slipped a valuable jet-black pearl into his own pocket."
+      },
+      {
+        "item": "rod of magic missiles (ornate rod)",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "the ornate rod from the study was a rod capable of firing unerring magical darts."
+      },
+      {
+        "item": "bone scroll case with scroll warded against fiends",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "The bone scroll case contained a parchment warded against fiendish creatures."
+      },
+      {
+        "item": "four ounces of residuum dust and six residuum chips",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "He gathered four ounces of a greenish-white crystalline powder, six solid chips of the same material"
+      },
+      {
+        "item": "sealed jar of green-black liquid",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "a sealed glass jar filled with a thick, green-black liquid"
+      },
+      {
+        "item": "lead-covered tome on lichdom (later surrendered to the Vellum Steeple)",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "loot",
+        "quote": "allowing Kragor to claim the book completely unnoticed by Commander Hilda."
+      },
+      {
+        "item": "performance tips: 1 gp, 42 sp, 30 cp",
+        "kind": "coin",
+        "value_gp": 5.5,
+        "found_by": "Elara",
+        "acquired": "reward",
+        "quote": "collected a handsome haul of one gold, forty-two silver, and thirty copper pieces"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-05-25.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Scarlet",
+        "healer": "Thornweaver Mosscord",
+        "how": "drank from the Wildmother shrine's healing spring",
+        "in_combat": false,
+        "quote": "invited her to drink from the shrine’s healing spring. As the restorative waters washed over her"
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "herbalism kit",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Scarlet",
+        "acquired": "gift",
+        "quote": "“Moss” chuckled warmly at the offering, gifted her a proper herbalism kit"
+      },
+      {
+        "item": "leather map case with masterfully crafted map of the Cliffkeep Mountains",
+        "kind": "art",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "loot",
+        "quote": "the map was undeniably a treasure worth hundreds of gold."
+      },
+      {
+        "item": "Kryn medallion of safe passage",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "gift",
+        "quote": "the Taskhand presented the party with a metal medallion bearing the crest of the Dynasty to ensure safe passage"
+      },
+      {
+        "item": "18 gp in performance tips",
+        "kind": "coin",
+        "value_gp": 18,
+        "found_by": "Elara",
+        "acquired": "reward",
+        "quote": "the bard had collected eighteen gold pieces in tips as well as numerous calling cards."
+      },
+      {
+        "item": "1 gp from Minister Galewing",
+        "kind": "coin",
+        "value_gp": 1,
+        "found_by": "Elara",
+        "acquired": "gift",
+        "quote": "The Mistress of External Affairs pressed a final gold piece into Elara’s hand"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-05-30.md",
+    "downs": [
+      {
+        "who": "Elara",
+        "is_hero": true,
+        "by": "frost giant",
+        "by_type": "giant",
+        "how": "greataxe blow hurled her from the air",
+        "quote": "The blade caught her across the body, a devastating impact that hurled her from the air. She hit the frozen earth and did not move."
+      }
+    ],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Kragor",
+        "healer": "Elara",
+        "how": "Healing Word",
+        "in_combat": true,
+        "quote": "a sing-song word of healing—bright, melodic, defiant—lilted from her lips. Warm light washed over Kragor"
+      },
+      {
+        "who": "Kragor",
+        "healer": "Therin",
+        "how": "draconic healing prayer",
+        "in_combat": true,
+        "quote": "a prayer to the Platinum Dragon that pulled Kragor back from the brink. The wound knitted fully"
+      },
+      {
+        "who": "Elara",
+        "healer": "Serath",
+        "how": "healing word (revived from 0 HP)",
+        "in_combat": true,
+        "quote": "Elara stirred. Her eyes opened, unfocused, and the gash across her body began to close."
+      },
+      {
+        "who": "Hilda",
+        "healer": "Serath",
+        "how": "healing word",
+        "in_combat": true,
+        "quote": "the same light reaching out to Hilda, knitting the torn muscle in her shoulder."
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [
+      {
+        "form": "giant wolf spider",
+        "purpose": "combat/scouting against frost giants",
+        "quote": "Where she had stood, a giant wolf spider now crouched, bristling with chitin and eyes"
+      }
+    ],
+    "dreams": [],
+    "treasure": [],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-06-13.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Elara",
+        "healer": "Therin",
+        "how": "draconic healing hymn",
+        "in_combat": false,
+        "quote": "A wash of golden, mineral-scented warmth spread from his scaled hands, knitting the torn flesh together"
+      },
+      {
+        "who": "Doctor Pepe",
+        "healer": "Serath",
+        "how": "restorative magic",
+        "in_combat": false,
+        "quote": "received a wash of restorative magic from Serath to mend his wounds"
+      }
+    ],
+    "rescues": [
+      {
+        "who": "Therin",
+        "rescuer": "Scarlet, Kragor, Hilda, Elara",
+        "from": "buried by an avalanche",
+        "quote": "It was grueling, terrifying work, but they soon uncovered the dragonborn and the two trapped horses."
+      }
+    ],
+    "wild_shapes": [
+      {
+        "form": "moorbounder",
+        "purpose": "chasing a runaway horse",
+        "quote": "prompting Scarlet to adopt the sinewy, muscular form of a moorbounder and sprint off in pursuit."
+      },
+      {
+        "form": "brown bear",
+        "purpose": "digging out avalanche victims",
+        "quote": "a massive brown bear stood in her place, immediately tearing into the compacted snow"
+      }
+    ],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "~100 gp purse of mixed currency from frost giants",
+        "kind": "coin",
+        "value_gp": 100,
+        "found_by": "Therin",
+        "acquired": "loot",
+        "quote": "a heavy purse containing roughly a hundred gold pieces in mixed currency."
+      },
+      {
+        "item": "crude dwarven hammers and axes",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Therin",
+        "acquired": "loot",
+        "quote": "They unearthed a handful of crude dwarven hammers and axes"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-06-27.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "unspecified allies",
+        "healer": "Serath",
+        "how": "healing words",
+        "in_combat": true,
+        "quote": "Serath’s spectral mace hammered down between his healing words"
+      }
+    ],
+    "rescues": [
+      {
+        "who": "Doctor Pepe",
+        "rescuer": "Scarlet",
+        "from": "swept downstream in an underground river",
+        "quote": "a long gray tentacle shot out of the current to close around the floundering rogue and haul him bodily back to the line."
+      },
+      {
+        "who": "Aedric",
+        "rescuer": "Kragor",
+        "from": "grappled by a roper",
+        "quote": "Kragor reached out with his will and tore Aedric free of the grasping limbs"
+      },
+      {
+        "who": "Vornesh",
+        "rescuer": "Kragor",
+        "from": "grappled by a roper",
+        "quote": "he wrenched his companions free of the tentacles again and again—Vornesh, Serath, Aedric"
+      },
+      {
+        "who": "Serath",
+        "rescuer": "Kragor",
+        "from": "dragged toward a roper's jaws at the ceiling",
+        "quote": "hauled the Taskhand down after him—the drow crashing to the stone alongside the orc, jarred but unbitten."
+      }
+    ],
+    "wild_shapes": [
+      {
+        "form": "giant octopus",
+        "purpose": "bridging the underground river with a rope",
+        "quote": "her small halfling frame flowing outward into the boneless bulk of a giant octopus."
+      },
+      {
+        "form": "moorbounder",
+        "purpose": "fighting ropers",
+        "quote": "she took a shape of her own, pouring herself into the sinewy bulk of a moorbounder"
+      }
+    ],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "purse of 12 gp, 3 sp, 1 cp",
+        "kind": "coin",
+        "value_gp": 12.31,
+        "found_by": null,
+        "acquired": "loot",
+        "quote": "a modest purse tallying twelve gold, three silver, and a single copper"
+      },
+      {
+        "item": "pair of shortswords and a warhammer",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": null,
+        "acquired": "loot",
+        "quote": "came away with a pair of serviceable shortswords, a warhammer"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-07-11.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "party",
+        "healer": "the Sovereign",
+        "how": "restorative spore pulse",
+        "in_combat": false,
+        "quote": "a parting gift that eased the last of the day’s aches"
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "hilt of a broken dagger",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Therin",
+        "acquired": "loot",
+        "quote": "came away with the hilt of a broken dagger, a small handful of uncut gems"
+      },
+      {
+        "item": "potion of healing",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Therin",
+        "acquired": "loot",
+        "quote": "a vial slick with gore that proved, once wiped clean, to be a healing potion"
+      },
+      {
+        "item": "potion of climbing",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Kragor and Elara",
+        "acquired": "loot",
+        "quote": "This turned up more stones and a second vial: a potion of climbing."
+      },
+      {
+        "item": "potion of climbing",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Scarlet and Kragor",
+        "acquired": "loot",
+        "quote": "another gore-slicked vial of climbing potion"
+      },
+      {
+        "item": "17 gems at 20 gp each",
+        "kind": "gem",
+        "value_gp": 340,
+        "found_by": "party",
+        "acquired": "loot",
+        "quote": "seventeen modest stones worth twenty gold apiece, a diamond worth three hundred, an emerald and a fine tourmaline worth a hundred each"
+      },
+      {
+        "item": "diamond",
+        "kind": "gem",
+        "value_gp": 300,
+        "found_by": "party",
+        "acquired": "loot",
+        "quote": "a diamond worth three hundred"
+      },
+      {
+        "item": "emerald",
+        "kind": "gem",
+        "value_gp": 100,
+        "found_by": "party",
+        "acquired": "loot",
+        "quote": "an emerald and a fine tourmaline worth a hundred each"
+      },
+      {
+        "item": "tourmaline",
+        "kind": "gem",
+        "value_gp": 100,
+        "found_by": "party",
+        "acquired": "loot",
+        "quote": "an emerald and a fine tourmaline worth a hundred each"
+      },
+      {
+        "item": "tiger's eye",
+        "kind": "gem",
+        "value_gp": 50,
+        "found_by": "party",
+        "acquired": "loot",
+        "quote": "a tiger’s eye worth fifty—eight hundred and ninety gold all told"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-08-08.md",
+    "downs": [
+      {
+        "who": "Doctor Pepe",
+        "is_hero": true,
+        "by": "ochre jelly",
+        "by_type": "ooze",
+        "how": "acid engulf",
+        "quote": "Doctor Pepe went down, the acid eating through the last of his strength"
+      },
+      {
+        "who": "Doctor Pepe",
+        "is_hero": true,
+        "by": "ochre jelly",
+        "by_type": "ooze",
+        "how": "acid engulf",
+        "quote": "A jelly engulfed Doctor Pepe a final time, and he went down again"
+      }
+    ],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Brennik",
+        "healer": "Brennik",
+        "how": "Second Wind",
+        "in_combat": true,
+        "quote": "he paused to draw breath—a soldier’s trick, a few heartbeats of discipline that pulled him back from the edge"
+      },
+      {
+        "who": "Brennik",
+        "healer": "Therin",
+        "how": "Healing Word",
+        "in_combat": true,
+        "quote": "a whispered word of healing reached Brennik in the same moment, knitting the worst of the acid burns"
+      },
+      {
+        "who": "Doctor Pepe",
+        "healer": "Scarlet",
+        "how": "healing spell",
+        "in_combat": true,
+        "quote": "The healing magic poured out of her and into the crumpled rogue, and Doctor Pepe’s eyes snapped open."
+      },
+      {
+        "who": "Doctor Pepe",
+        "healer": "Scarlet",
+        "how": "healing spell",
+        "in_combat": true,
+        "quote": "Scarlet reached him again. The healing this time was less dramatic but more certain"
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "four gourds of enchanted spore-dust",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Serath",
+        "acquired": "gift",
+        "quote": "There were four gourds in total."
+      },
+      {
+        "item": "ten days' rations",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "party",
+        "acquired": "gift",
+        "quote": "a group of adolescent myconids arrived bearing food: ten days’ rations"
+      },
+      {
+        "item": "sealed letter of passage with Kryn Dynasty seal",
+        "kind": "other",
+        "value_gp": null,
+        "found_by": "Kragor",
+        "acquired": "gift",
+        "quote": "He pressed a sealed letter into Kragor’s hand"
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-09-06.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Brennik",
+        "healer": "Therin",
+        "how": "healing spell",
+        "in_combat": false,
+        "quote": "Therin had to press a wash of golden, mineral-scented warmth into the worst of it before the dwarf could stand"
+      }
+    ],
+    "rescues": [
+      {
+        "who": "Doctor Pepe",
+        "rescuer": "Scarlet",
+        "from": "dangling over the derro war camp (web cradle)",
+        "quote": "Scarlet-spider spun a sort of cradle out of her web, and slung it around the rogue."
+      },
+      {
+        "who": "Doctor Pepe",
+        "rescuer": "Vornesh",
+        "from": "dangling over the derro war camp",
+        "quote": "hauled the whole web cradle up over the lip with the rogue still in it"
+      }
+    ],
+    "wild_shapes": [
+      {
+        "form": "rat",
+        "purpose": "scouting the jelly hoard",
+        "quote": "Scarlet folded herself down into a rat and went to find it."
+      },
+      {
+        "form": "giant spider",
+        "purpose": "descending the chimney and spinning a web to break falls",
+        "quote": "Scarlet walked down the inside of the shaft as a giant spider"
+      },
+      {
+        "form": "giant spider",
+        "purpose": "stealthy approach on the ceiling toward the derro camp",
+        "quote": "Scarlet took the giant spider’s shape again and went up onto the ceiling"
+      }
+    ],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "3 gp and 2 sp",
+        "kind": "coin",
+        "value_gp": 3.2,
+        "found_by": "Elara, Kragor, Therin",
+        "acquired": "loot",
+        "quote": "came up with three gold pieces, two silver"
+      },
+      {
+        "item": "two semi-precious stones",
+        "kind": "gem",
+        "value_gp": 50,
+        "found_by": "Elara, Kragor, Therin",
+        "acquired": "loot",
+        "quote": "a pair of semi-precious stones likely worth about twenty-five gold apiece"
+      },
+      {
+        "item": "150 gp in loose coin",
+        "kind": "coin",
+        "value_gp": 150,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "a heap of loose coin amounting to a hundred and fifty gold or near enough"
+      },
+      {
+        "item": "four semi-precious stones",
+        "kind": "gem",
+        "value_gp": null,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "four more semi-precious stones, plus a ruby and a diamond"
+      },
+      {
+        "item": "ruby",
+        "kind": "gem",
+        "value_gp": null,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "four more semi-precious stones, plus a ruby and a diamond"
+      },
+      {
+        "item": "diamond",
+        "kind": "gem",
+        "value_gp": 1000,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "four more semi-precious stones, plus a ruby and a diamond",
+        "note": "valued at a thousand gold in Session 14 (2026-11-28)"
+      },
+      {
+        "item": "bright short knife (wounds keep bleeding)",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Scarlet",
+        "acquired": "loot",
+        "quote": "Any wound it opened went on bleeding."
+      }
+    ],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-09-26.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [
+      {
+        "form": "dire wolf",
+        "purpose": "melee in the derro ambush",
+        "quote": "Scarlet dropped onto all fours and became a dire wolf."
+      }
+    ],
+    "dreams": [
+      {
+        "kind": "entombed",
+        "day": 65,
+        "summary": "Buried alive under earth and ice; a voice says 'You flee. No matter. I may transact.' He wakes with dirt in his throat and attacks Elara's illusory rubble.",
+        "quote": "For the first time in months, Kragor dreamed that he was buried alive."
+      }
+    ],
+    "treasure": [],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-11-07.md",
+    "downs": [
+      {
+        "who": "Scarlet",
+        "is_hero": true,
+        "by": "babau (the Brute)",
+        "by_type": "fiend",
+        "how": "claws tore through moorbounder form, leaving her unconscious",
+        "quote": "It tore into Scarlet until the moorbounder came apart around her, and she lay on the stone as a halfling, unconscious."
+      },
+      {
+        "who": "Kragor",
+        "is_hero": true,
+        "by": "babau (Ashen)",
+        "by_type": "fiend",
+        "how": "claws",
+        "quote": "Ashen struck Kragor twice more, and Kragor fell to the floor unconscious."
+      },
+      {
+        "who": "Therin",
+        "is_hero": true,
+        "by": "babau (the Brute)",
+        "by_type": "fiend",
+        "how": "claws (first time)",
+        "quote": "Twice it tore him off his feet, and twice Elara sang him back up."
+      },
+      {
+        "who": "Therin",
+        "is_hero": true,
+        "by": "babau (the Brute)",
+        "by_type": "fiend",
+        "how": "claws (second time)",
+        "quote": "Twice it tore him off his feet, and twice Elara sang him back up."
+      }
+    ],
+    "form_breaks": [
+      {
+        "who": "Scarlet",
+        "form": "moorbounder",
+        "by": "babau (the Brute)",
+        "quote": "It tore into Scarlet until the moorbounder came apart around her"
+      }
+    ],
+    "heals": [
+      {
+        "who": "Kragor",
+        "healer": "Elara",
+        "how": "laying on hands (healing spell)",
+        "in_combat": true,
+        "quote": "She gave it up and laid her hands on Kragor instead, and warmth went into him."
+      },
+      {
+        "who": "Kragor",
+        "healer": "Therin",
+        "how": "prayer to Bahamut",
+        "in_combat": true,
+        "quote": "Therin called a prayer to Bahamut across the cavern, and some of Kragor’s wounds closed."
+      },
+      {
+        "who": "Scarlet",
+        "healer": "Elara",
+        "how": "Healing Word",
+        "in_combat": true,
+        "quote": "From across the cavern, Elara sang a single word of healing to her, and Scarlet stirred."
+      },
+      {
+        "who": "Kragor",
+        "healer": "Therin",
+        "how": "Healing Word",
+        "in_combat": true,
+        "quote": "spoke a word of healing over Kragor in the name of the Platinum Dragon, and Kragor opened his eyes."
+      },
+      {
+        "who": "Therin",
+        "healer": "Elara",
+        "how": "Healing Word (first)",
+        "in_combat": true,
+        "quote": "Twice it tore him off his feet, and twice Elara sang him back up."
+      },
+      {
+        "who": "Therin",
+        "healer": "Elara",
+        "how": "Healing Word (second)",
+        "in_combat": true,
+        "quote": "Twice it tore him off his feet, and twice Elara sang him back up."
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [
+      {
+        "form": "moorbounder",
+        "purpose": "fighting the babau",
+        "quote": "Then she dropped to all fours and rose as a moorbounder."
+      },
+      {
+        "form": "moorbounder",
+        "purpose": "rejoining the babau fight after being revived",
+        "quote": "Scarlet rose as a moorbounder again."
+      }
+    ],
+    "dreams": [
+      {
+        "kind": "other",
+        "day": 66,
+        "summary": "Corpse-white chamber; derro force-feeds five bound prisoners bone-white meat; winged black shape with red eyes says in Abyssal it bought his contract. Wakes tasting ash.",
+        "quote": "“Your former patron was unhappy with your work, so I bought your contract.”"
+      }
+    ],
+    "treasure": [],
+    "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-11-28.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [
+      {
+        "who": "Vornesh",
+        "healer": "Therin",
+        "how": "divine healing from Bahamut",
+        "in_combat": false,
+        "quote": "until Therin knelt beside her and called down enough of Bahamut’s grace to close the deepest cuts."
+      }
+    ],
+    "rescues": [],
+    "wild_shapes": [],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "Fragments of Possibility (pouch of three faceted gems; one to Doctor Pepe, two held by Kragor)",
+        "kind": "magic item",
+        "value_gp": null,
+        "found_by": "Doctor Pepe",
+        "acquired": "gift",
+        "quote": "a small pouch holding three faceted gems, cut as dodecahedrons with a faint shimmer inside, each holding a fragment of possibility."
+      },
+      {
+        "item": "3 gp in tips for harp playing",
+        "kind": "coin",
+        "value_gp": 3,
+        "found_by": "Elara",
+        "acquired": "reward",
+        "quote": "she eventually passed her cup for a tidy three gold."
+      }
+    ],
+    "holidays": []
+  }
+]

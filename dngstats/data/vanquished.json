@@ -1,0 +1,2725 @@
+[
+  {
+    "campaign": "dng1",
+    "n": 1,
+    "title": "First Bandit",
+    "creature": "bandit",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Pelc’s Curiosities",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "war hammer",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-03-01 — Dungeons and Gardens.md",
+    "day": 1,
+    "quote": "Kragor crushed the elf’s head with a single blow of his war hammer in the fog-clouded Pelc’s Curiosities."
+  },
+  {
+    "campaign": "dng1",
+    "n": 2,
+    "title": "Second Bandit",
+    "creature": "bandit",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Pelc’s Curiosities",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "claws"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-03-01 — Dungeons and Gardens.md",
+    "day": 1,
+    "quote": "Halite skewered the elf’s jaw with an uppercut from his trident, after Scarlet had initially injured him with her acid-laden, elongated claws."
+  },
+  {
+    "campaign": "dng1",
+    "n": 3,
+    "title": "Third Bandit",
+    "creature": "bandit",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Pelc’s Curiosities",
+    "outcome": "surrendered",
+    "killer": null,
+    "killer_is_hero": false,
+    "killing_method": null,
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "Hex",
+          "Eldritch Blast"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-03-01 — Dungeons and Gardens.md",
+    "day": 1,
+    "quote": "Kragor’s hex and Eldritch Blast left the elf on the brink of death. The bandit surrendered."
+  },
+  {
+    "campaign": "dng1",
+    "n": 4,
+    "title": "Fourth Bandit",
+    "creature": "bandit",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Pelc’s Curiosities",
+    "outcome": "surrendered",
+    "killer": null,
+    "killer_is_hero": false,
+    "killing_method": null,
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-03-01 — Dungeons and Gardens.md",
+    "day": 1,
+    "quote": "In the shadow of Halite’s imposing stature, the final elf surrendered."
+  },
+  {
+    "campaign": "dng1",
+    "n": 5,
+    "title": "First Giant Ice Frog",
+    "creature": "giant ice frog",
+    "creature_type": "beast",
+    "count": 1,
+    "location": "Croaker Cave",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "unarmed strike"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Hex"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "day": 2,
+    "quote": "Kragor’s hex and blast combo disintegrated this ice frog, which had previously retreated into the pool with severe wounds from Doctor Pepe and Whisper."
+  },
+  {
+    "campaign": "dng1",
+    "n": 6,
+    "title": "Second Giant Ice Frog",
+    "creature": "giant ice frog",
+    "creature_type": "beast",
+    "count": 1,
+    "location": "Croaker Cave",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "Starry Wisp",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "day": 2,
+    "quote": "Elara destroyed the frog with a radiant mote of energy, after it was initially injured by Halite’s trident."
+  },
+  {
+    "campaign": "dng1",
+    "n": 7,
+    "title": "Fifth Bandit",
+    "creature": "bandit",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Croaker Cave",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "javelin",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Whisper",
+        "methods": [
+          "sling"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "day": 2,
+    "quote": "The elf was felled by Halite’s javelin after it was wounded by Whisper’s sling."
+  },
+  {
+    "campaign": "dng1",
+    "n": 8,
+    "title": "Sixth Bandit",
+    "creature": "bandit",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Croaker Cave",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "Starry Wisp"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "day": 2,
+    "quote": "Pulverized by Kragor’s Eldritch Blast after Elara’s starry wisp scorched the elf."
+  },
+  {
+    "campaign": "dng1",
+    "n": 9,
+    "title": "Seventh Bandit",
+    "creature": "bandit",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Croaker Cave",
+    "outcome": "surrendered",
+    "killer": null,
+    "killer_is_hero": false,
+    "killing_method": null,
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "day": 2,
+    "quote": "Halite pierced the dwarf bandit with deadly precision, after which the dwarf surrendered and was bound."
+  },
+  {
+    "campaign": "dng1",
+    "n": 10,
+    "title": "Acolyte",
+    "creature": "acolyte",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Croaker Cave",
+    "outcome": "killed",
+    "killer": "Doctor Pepe",
+    "killer_is_hero": true,
+    "killing_method": "crossbow",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "day": 2,
+    "quote": "Slaughtered by a bolt to the neck from Doctor Pepe’s crossbow."
+  },
+  {
+    "campaign": "dng1",
+    "n": 11,
+    "title": "Hulil Lutan",
+    "creature": "priest",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "Croaker Cave",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "javelin",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "javelin"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow",
+          "Dissonant Whispers"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Hex",
+          "Eldritch Blast"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Shillelagh"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-03-16 — Dungeons and Gardens.md",
+    "day": 2,
+    "quote": "Halite’s javelin punctured the dwarf’s heart, ending her after having been worn down by a first javelin, two bolts from Doctor Pepe, an arrow and"
+  },
+  {
+    "campaign": "dng1",
+    "n": 12,
+    "title": "Giant Squid",
+    "creature": "giant squid",
+    "creature_type": "beast",
+    "count": 1,
+    "location": "Frigid Depths",
+    "outcome": "killed",
+    "killer": "Gerhard",
+    "killer_is_hero": false,
+    "killing_method": "longbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Halite",
+        "methods": [
+          "ballista",
+          "javelin"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "ballista",
+          "Produce Flame"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "javelin"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Hex",
+          "Eldritch Blast"
+        ]
+      },
+      {
+        "who": "Remorhaz crew",
+        "methods": [
+          "various"
+        ]
+      },
+      {
+        "who": "Bret",
+        "methods": [
+          "spells"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-04-13 — Dungeons and Gardens.md",
+    "day": 5,
+    "quote": "Overwhelmed by a combined assault from the party and the crew of the Remorhaz. Key strikes included multiple crossbow bolts from Doctor Pepe, ballista shots"
+  },
+  {
+    "campaign": "dng1",
+    "n": 13,
+    "title": "Young Remorhaz",
+    "creature": "young remorhaz",
+    "creature_type": "monstrosity",
+    "count": 1,
+    "location": "Foren",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "Eldritch Blast"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "sling"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+    "day": 9,
+    "quote": "Halite’s trident pierced the creature’s brain with a critical hit after it was wounded by Kragor’s Eldritch Blasts, Doctor Pepe’s bolts, Gerhard’s and Elara’s arrows,"
+  },
+  {
+    "campaign": "dng1",
+    "n": 14,
+    "title": "First Ice Mephit",
+    "creature": "ice mephit",
+    "creature_type": "elemental",
+    "count": 1,
+    "location": "Salsvault, Threshold",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "shortbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "javelin"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Pierced and popped by Elara’s arrow after it was wounded by Halite’s javelin and Doctor Pepe’s bolt."
+  },
+  {
+    "campaign": "dng1",
+    "n": 15,
+    "title": "Second Ice Mephit",
+    "creature": "ice mephit",
+    "creature_type": "elemental",
+    "count": 1,
+    "location": "Salsvault, Threshold",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "javelin",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Entangle"
+        ]
+      },
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Halite’s javelin destroyed this mephit after it was restrained by Scarlet’s magic vines and seriously wounded by Gerhard’s arrow."
+  },
+  {
+    "campaign": "dng1",
+    "n": 16,
+    "title": "Third Ice Mephit",
+    "creature": "ice mephit",
+    "creature_type": "elemental",
+    "count": 1,
+    "location": "Salsvault, Threshold",
+    "outcome": "killed",
+    "killer": "Whisper",
+    "killer_is_hero": true,
+    "killing_method": "claws",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Entangle"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "rope"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-06-22 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Decapitated by Whisper’s claws while it was restrained by Scarlet’s magic vines, bound by Whisper’s rope bindings, pierced with Doctor Pepe’s bolt and Elara’s arrow."
+  },
+  {
+    "campaign": "dng1",
+    "n": 17,
+    "title": "First Animated Armor",
+    "creature": "animated armor",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Entryway",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "war hammer",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-08-30 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Destroyed by a final, crushing blow from Kragor’s war hammer, after being damaged by two arrows from Gerhard."
+  },
+  {
+    "campaign": "dng1",
+    "n": 18,
+    "title": "Second Animated Armor",
+    "creature": "animated armor",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Entryway",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "boar tusks",
+          "quarterstaff"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Eldritch Blast"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-08-30 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Disintegrated by a final Eldritch Blast from Kragor after a prolonged assault involving Scarlet (in boar form and then with her staff), an arrow from"
+  },
+  {
+    "campaign": "dng1",
+    "n": 19,
+    "title": "First Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, North Hallway",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "war hammer",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Destroyed by Kragor’s radiant war hammer."
+  },
+  {
+    "campaign": "dng1",
+    "n": 20,
+    "title": "Second Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, North Hallway",
+    "outcome": "killed",
+    "killer": "Scarlet",
+    "killer_is_hero": true,
+    "killing_method": "Produce Flame",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Incinerated by Scarlet’s fire mote after it reanimated from being felled by arrows from Gerhard and Elara."
+  },
+  {
+    "campaign": "dng1",
+    "n": 21,
+    "title": "Third Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, North Hallway",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "war hammer",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "Armor of Agathys"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Starry Wisp"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Annihilated by a radiant blow from Kragor’s war hammer, after it was blasted with cold from Kragor’s Armor of Agathys and was struck by Elara’s"
+  },
+  {
+    "campaign": "dng1",
+    "n": 22,
+    "title": "Fourth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, North Hallway",
+    "outcome": "killed",
+    "killer": "Whisper",
+    "killer_is_hero": true,
+    "killing_method": "claws",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Whisper",
+        "methods": [
+          "claws"
+        ]
+      },
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Torn apart by Whisper’s claws, after it reanimated from being downed by an earlier claw strike and Gerhard’s arrow."
+  },
+  {
+    "campaign": "dng1",
+    "n": 23,
+    "title": "Fifth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, North Hallway",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Produce Flame"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "shortsword"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Pinned to the floor and destroyed by Halite’s trident after being hit by Scarlet’s flame and Doctor Pepe’s shortsword."
+  },
+  {
+    "campaign": "dng1",
+    "n": 24,
+    "title": "Sixth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, North Hallway",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "Starry Wisp",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Whisper",
+        "methods": [
+          "claws"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-09-20 — Dungeons and Gardens.md",
+    "day": 17,
+    "quote": "Disintegrated by a radiant mote from Elara after being slashed twice by Whisper’s claws."
+  },
+  {
+    "campaign": "dng1",
+    "n": 25,
+    "title": "Animated Rug",
+    "creature": "rug of smothering",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Destroyed Dormitory",
+    "outcome": "killed",
+    "killer": "Gerhard",
+    "killer_is_hero": false,
+    "killing_method": "longbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Primal Savagery",
+          "horse hooves"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "Undone by Gerhard’s arrows after being punctured with Halite’s trident, raked by Scarlet’s Primal Savagery, and hoofed (!) by horse-Scarlet."
+  },
+  {
+    "campaign": "dng1",
+    "n": 26,
+    "title": "Animated Hog Splitter",
+    "creature": "animated knife",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Kitchen",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "De-animated by Kragor’s Eldritch Blast."
+  },
+  {
+    "campaign": "dng1",
+    "n": 27,
+    "title": "Animated Cleaver",
+    "creature": "animated knife",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Kitchen",
+    "outcome": "killed",
+    "killer": "Whisper",
+    "killer_is_hero": true,
+    "killing_method": "unarmed strike",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "war hammer"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "Undone by a flurry of blows from Whisper, after it was weakend by Halite’s trident and Kragor’s war hammer."
+  },
+  {
+    "campaign": "dng1",
+    "n": 28,
+    "title": "Animated Fillet Knife",
+    "creature": "animated knife",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Kitchen",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "war hammer",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "horse hooves"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "Obliterated by Kragor’s war hammer after it was weakend by a hoof-kick from horse-Scarlet."
+  },
+  {
+    "campaign": "dng1",
+    "n": 29,
+    "title": "Animated Bird’s-beak Knife",
+    "creature": "animated knife",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Kitchen",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "javelin",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "Armor of Agathys"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "Undone by Halite’s javelin after freezing from Kragor’s Armor of Agathys."
+  },
+  {
+    "campaign": "dng1",
+    "n": 30,
+    "title": "Animated Flensing Knife",
+    "creature": "animated knife",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Kitchen",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "war hammer",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "shortsword"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "Crushed by Kragor’s war hammer after it was damaged by Doctor Pepe’s shortsword."
+  },
+  {
+    "campaign": "dng1",
+    "n": 31,
+    "title": "Animated Skinning Knife",
+    "creature": "animated knife",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Kitchen",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "dagger",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "Armor of Agathys"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "Disabled by Elara’s dagger after freezing from Kragor’s Armor of Agathys."
+  },
+  {
+    "campaign": "dng1",
+    "n": 32,
+    "title": "Animated Boning Knife",
+    "creature": "animated knife",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Kitchen",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "Destroyed by Halite’s trident."
+  },
+  {
+    "campaign": "dng1",
+    "n": 33,
+    "title": "Mass of Undead Snakes",
+    "creature": "swarm of undead snakes",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Ferol Sal’s Bedroom",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "war hammer",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-10-05 — Dungeons and Gardens.md",
+    "day": 18,
+    "quote": "Annihilated by a single blow of Kragor’s war hammer."
+  },
+  {
+    "campaign": "dng1",
+    "n": 34,
+    "title": "Seventh Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Dining Hall",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "Faerie Fire"
+        ]
+      },
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Blown apart by the force of Kragor’s Eldritch Blast after being illumnated by Elara’s faerie fire and severely wounded by Gerhard’s arrow."
+  },
+  {
+    "campaign": "dng1",
+    "n": 35,
+    "title": "Eighth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Dining Hall",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "dagger",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "shortsword",
+          "dagger"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "A dagger thrust to the heart from Elara finished this creature, which had been grievously wounded by Doctor Pepe’s blades."
+  },
+  {
+    "campaign": "dng1",
+    "n": 36,
+    "title": "Ninth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Dining Hall",
+    "outcome": "killed",
+    "killer": "Gerhard",
+    "killer_is_hero": false,
+    "killing_method": "longbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Produce Flame"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "dagger"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Felled by Gerhard’s arrow after being scorched by Scarlet’s flame and stabbed by Elara."
+  },
+  {
+    "campaign": "dng1",
+    "n": 37,
+    "title": "Tenth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Dining Hall",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Blasted into greasy chunks by Kragor’s Eldritch Blast while it was menacing Halite, who had already pierced it with his trident."
+  },
+  {
+    "campaign": "dng1",
+    "n": 38,
+    "title": "Eleventh Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Dining Hall",
+    "outcome": "killed",
+    "killer": "Doctor Pepe",
+    "killer_is_hero": true,
+    "killing_method": "crossbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Whisper",
+        "methods": [
+          "claws"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Downed by a crossbow bolt through the eye from Doctor Pepe after it had been slashed by Whisper."
+  },
+  {
+    "campaign": "dng1",
+    "n": 39,
+    "title": "Twelth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Dining Hall",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "shortbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "unarmed strike"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Put to rest by an arrow from Elara, after it had reanimated twice from being felled by Halite’s trident and Whisper’s blows."
+  },
+  {
+    "campaign": "dng1",
+    "n": 40,
+    "title": "Giant Octopus",
+    "creature": "giant octopus",
+    "creature_type": "beast",
+    "count": 1,
+    "location": "Salsvault, Library",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Eldritch Blast"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "unarmed strike"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Fatally pierced by a furious, downward trident thrust from Halite after taking heavy damage from earlier strikes by Halite, Kragor’s Eldritch Blasts, Whisper’s punches, and"
+  },
+  {
+    "campaign": "dng1",
+    "n": 42,
+    "title": "Thirteenth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Occupied Dormitory",
+    "outcome": "killed",
+    "killer": "Gerhard",
+    "killer_is_hero": false,
+    "killing_method": "longbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Destroyed by a perfectly placed shot from Gerhard’s bow after it was struck by an arrow from Elara."
+  },
+  {
+    "campaign": "dng1",
+    "n": 43,
+    "title": "Fourteenth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Occupied Dormitory",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "war hammer",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Smashed with a blast of radiant light from Kragor’s war hammer after being skewered by Halite’s trident."
+  },
+  {
+    "campaign": "dng1",
+    "n": 44,
+    "title": "Fifteenth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Occupied Dormitory",
+    "outcome": "killed",
+    "killer": "Gerhard",
+    "killer_is_hero": false,
+    "killing_method": "longbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Whisper",
+        "methods": [
+          "claws"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Felled a second time by an arrow from Gerhard, after taking blows from Whisper’s claws and being downed a first time with a shot from"
+  },
+  {
+    "campaign": "dng1",
+    "n": 45,
+    "title": "Sixteenth Zombie",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Occupied Dormitory",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Whisper",
+        "methods": [
+          "unarmed strike"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-10-19 — Dungeons and Gardens.md",
+    "day": 19,
+    "quote": "Run through and destroyed by Halite’s trident after being pummled by Whisper."
+  },
+  {
+    "campaign": "dng1",
+    "n": 46,
+    "title": "Flesh Golem",
+    "creature": "flesh golem",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, The Butcher’s Workshop",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      },
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Produce Flame"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "claws"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "shortsword"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 21,
+    "quote": "Finished by a final blast of eldritch force from Kragor after the party had already downed the stitched behemoth. It had been toppled by Halite’s"
+  },
+  {
+    "campaign": "dng1",
+    "n": 47,
+    "title": "First Flying Longsword",
+    "creature": "flying sword",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Hallway",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Armor of Agathys",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 21,
+    "quote": "Shattered into a thousand glittering splinters when it struck Kragor’s supernatural ice armor."
+  },
+  {
+    "campaign": "dng1",
+    "n": 48,
+    "title": "Second Flying Longsword",
+    "creature": "flying sword",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Hallway",
+    "outcome": "killed",
+    "killer": "Gerhard",
+    "killer_is_hero": false,
+    "killing_method": "scimitar",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Whisper",
+        "methods": [
+          "claws"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 21,
+    "quote": "Disabled by a precise flash of Gerhard’s scimitar, which sheared through the animating glyph on its hilt after it had been damaged by Whisper’s claws."
+  },
+  {
+    "campaign": "dng1",
+    "n": 49,
+    "title": "Third Flying Longsword",
+    "creature": "flying sword",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Hallway",
+    "outcome": "killed",
+    "killer": "Gerhard",
+    "killer_is_hero": false,
+    "killing_method": "scimitar",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Gerhard",
+        "methods": [
+          "scimitar"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 21,
+    "quote": "Destroyed with multiple blows from Gerhard’s scimitar."
+  },
+  {
+    "campaign": "dng1",
+    "n": 50,
+    "title": "Fourth Flying Longsword",
+    "creature": "flying sword",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Hallway",
+    "outcome": "killed",
+    "killer": "Doctor Pepe",
+    "killer_is_hero": true,
+    "killing_method": "unarmed strike",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 21,
+    "quote": "Broken by a furious and vengeful two-handed wrench from Doctor Pepe."
+  },
+  {
+    "campaign": "dng1",
+    "n": 51,
+    "title": "Fifth Flying Longsword",
+    "creature": "flying sword",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Hallway",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 21,
+    "quote": "Pinned to the floor and de-animated by Halite’s trident."
+  },
+  {
+    "campaign": "dng1",
+    "n": 52,
+    "title": "Sixth Flying Longsword",
+    "creature": "flying sword",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Hallway",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "shortbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Gerhard",
+        "methods": [
+          "scimitar"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 21,
+    "quote": "Felled by Elara’s silver-tipped arrow after being slashed by Gerhard’s scimitar."
+  },
+  {
+    "campaign": "dng1",
+    "n": 53,
+    "title": "Ferol Sal",
+    "creature": "wight",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Laboratory",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "longsword",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "shortsword"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "grapple",
+          "unarmed strike"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 22,
+    "quote": "Decapitated by Kragor’s new thunder-gray longsword, which sang a dirge as it unmade the creature’s evil. The killing blow came after the party had grievously"
+  },
+  {
+    "campaign": "dng1",
+    "n": 54,
+    "title": "Third Animated Armor",
+    "creature": "animated armor",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Laboratory",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "longsword"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Produce Flame"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 22,
+    "quote": "Destroyed when Halite drove his trident deep into its chest, collapsing the construct into a heap of scrap. The armor had previously been damaged by"
+  },
+  {
+    "campaign": "dng1",
+    "n": 55,
+    "title": "Fourth Animated Armor",
+    "creature": "animated armor",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Salsvault, Laboratory",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "longsword",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      },
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-08 — Dungeons and Gardens.md",
+    "day": 22,
+    "quote": "Cloven from shoulder to hip by a final, sorrowful swing of Kragor’s dirge-blade, after it was damaged by arrows from Elara and a solid blow"
+  },
+  {
+    "campaign": "dng1",
+    "n": 56,
+    "title": "Giant Crab Behemoth",
+    "creature": "giant crab",
+    "creature_type": "beast",
+    "count": 1,
+    "location": "Salsvault, Crab Pool",
+    "outcome": "killed",
+    "killer": "Doctor Pepe",
+    "killer_is_hero": true,
+    "killing_method": "crossbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "longsword"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Sleep"
+        ]
+      },
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      },
+      {
+        "who": "Gerhard",
+        "methods": [
+          "longbow"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "javelin"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-29 — Dungeons and Gardens.md",
+    "day": 22,
+    "quote": "Felled by a crossbow bolt between the eyes from Doctor Pepe, after grappling Kragor and taking blows from his longsword, encouraged to slumber by Elara’s"
+  },
+  {
+    "campaign": "dng1",
+    "n": 57,
+    "title": "First Giant Crab",
+    "creature": "giant crab",
+    "creature_type": "beast",
+    "count": 1,
+    "location": "Salsvault, Crab Pool",
+    "outcome": "killed",
+    "killer": "Whisper",
+    "killer_is_hero": true,
+    "killing_method": "javelin",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "Sleep"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Eldritch Blast"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-29 — Dungeons and Gardens.md",
+    "day": 22,
+    "quote": "Dispatched by a javelin from Whisper after being incapacitated by Elara’s Sleep spell, and blasted with eldritch energy by Kragor."
+  },
+  {
+    "campaign": "dng1",
+    "n": 58,
+    "title": "Second Giant Crab",
+    "creature": "giant crab",
+    "creature_type": "beast",
+    "count": 1,
+    "location": "Salsvault, Crab Pool",
+    "outcome": "killed",
+    "killer": "Halite",
+    "killer_is_hero": true,
+    "killing_method": "trident",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-29 — Dungeons and Gardens.md",
+    "day": 22,
+    "quote": "Pierced by an arrow from Elara before being run through and killed by Halite's trident."
+  },
+  {
+    "campaign": "dng1",
+    "n": 59,
+    "title": "Third Giant Crab",
+    "creature": "giant crab",
+    "creature_type": "beast",
+    "count": 1,
+    "location": "Salsvault, Crab Pool",
+    "outcome": "killed",
+    "killer": "Whisper",
+    "killer_is_hero": true,
+    "killing_method": "claws",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "giant crab claws"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-29 — Dungeons and Gardens.md",
+    "day": 22,
+    "quote": "Killed by a final slash of Whisper's claws after being wounded by Scarlet (in crab form)."
+  },
+  {
+    "campaign": "dng1",
+    "n": 60,
+    "title": "Zombie Smith",
+    "creature": "zombie",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Salsvault, Forge",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "longsword",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "Armor of Agathys"
+        ]
+      },
+      {
+        "who": "Gerhard",
+        "methods": [
+          "scimitar"
+        ]
+      }
+    ],
+    "session": "dng1/chapters/2025-11-29 — Dungeons and Gardens.md",
+    "day": 22,
+    "quote": "Destroyed by a radiant blow from Kragor’s longsword after taking damage from his icy Armor of Agathys and Gerhard’s scimitar."
+  },
+  {
+    "campaign": "dng2",
+    "n": 1,
+    "title": "The Daemon",
+    "creature": "daemon",
+    "creature_type": "fiend",
+    "count": 1,
+    "location": "Luddenbrock Mines, Kaspien’s Laboratory",
+    "outcome": "killed",
+    "killer": "Doctor Pepe",
+    "killer_is_hero": true,
+    "killing_method": "shortsword",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Entangle",
+          "moorbounder claws"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "longsword",
+          "Armor of Agathys"
+        ]
+      },
+      {
+        "who": "Halite",
+        "methods": [
+          "trident"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      },
+      {
+        "who": "Therin",
+        "methods": [
+          "Burning Hands",
+          "Radiance of the Dawn"
+        ]
+      },
+      {
+        "who": "Whisper",
+        "methods": [
+          "claws"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-04-11.md",
+    "day": 57,
+    "quote": "Doctor Pepe delivered the killing blow, driving his blade into the creature with surgical finality. The daemon had been restrained by Scarlet’s Entangle; struck three"
+  },
+  {
+    "campaign": "dng2",
+    "n": 2,
+    "title": "The Ruby Golem",
+    "creature": "ruby golem",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Luddenbrock Mines, Kaspien’s Laboratory",
+    "outcome": "tamed",
+    "killer": "Scarlet",
+    "killer_is_hero": true,
+    "killing_method": "command amulet",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng2/sessions/2026-04-11.md",
+    "day": 57,
+    "quote": "Scarlet stopped the golem by seizing its command amulet while in rat form. The golem now answers to Scarlet."
+  },
+  {
+    "campaign": "dng2",
+    "n": 3,
+    "title": "Kaspien Vohlkrist, Lich",
+    "creature": "lich",
+    "creature_type": "undead",
+    "count": 1,
+    "location": "Luddenbrock Mines, Kaspien’s Laboratory",
+    "outcome": "accident",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Mage Hand",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng2/sessions/2026-04-26.md",
+    "day": 57,
+    "quote": "Kragor destroyed the lich, accidentally, by reaching for the fractured crystal vial with his spectral hand; the glass snapped in two, the soul-spark dissipated, and"
+  },
+  {
+    "campaign": "dng2",
+    "n": 4,
+    "title": "Flea, Homunculus",
+    "creature": "homunculus",
+    "creature_type": "construct",
+    "count": 1,
+    "location": "Luddenbrock Mines, Kaspien’s Laboratory",
+    "outcome": "vanished",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Mage Hand",
+    "killer_prior_hits": false,
+    "contributors": [],
+    "session": "dng2/sessions/2026-04-26.md",
+    "day": 57,
+    "quote": "Ceased to exist the instant Kragor shattered Kaspien’s soul-vessel; with its master’s essence gone, its tether to the mortal plane snapped and the creature simply"
+  },
+  {
+    "campaign": "dng2",
+    "n": 5,
+    "title": "Frost Giant, Greataxe",
+    "creature": "frost giant",
+    "creature_type": "giant",
+    "count": 1,
+    "location": "The Mountain Pass",
+    "outcome": "killed",
+    "killer": "Hilda",
+    "killer_is_hero": false,
+    "killing_method": "battleaxe",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Kragor",
+        "methods": [
+          "Eldritch Blast",
+          "Cloud of Daggers"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Aedric",
+        "methods": [
+          "echo"
+        ]
+      },
+      {
+        "who": "Vornesh",
+        "methods": [
+          "echo"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Magic Missile"
+        ]
+      },
+      {
+        "who": "Hilda",
+        "methods": [
+          "battleaxe"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-05-30.md",
+    "day": 61,
+    "quote": "Hilda Brackmar delivered the killing blow, opening the giant's throat with her battleaxe and driving a second stroke into its chest. The giant had been"
+  },
+  {
+    "campaign": "dng2",
+    "n": 6,
+    "title": "Frost Giantess, Greatsword",
+    "creature": "frost giant",
+    "creature_type": "giant",
+    "count": 1,
+    "location": "The Mountain Pass",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "Magic Missile",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "Command"
+        ]
+      },
+      {
+        "who": "Vornesh",
+        "methods": [
+          "echo"
+        ]
+      },
+      {
+        "who": "Aedric",
+        "methods": [
+          "echo"
+        ]
+      },
+      {
+        "who": "Hilda",
+        "methods": [
+          "battleaxe"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Eldritch Blast"
+        ]
+      },
+      {
+        "who": "Therin",
+        "methods": [
+          "Toll of the Dead"
+        ]
+      },
+      {
+        "who": "Serath",
+        "methods": [
+          "holy radiance",
+          "Spiritual Weapon"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-05-30.md",
+    "day": 61,
+    "quote": "Executed by Elara with three streaks of force to the back of the head. The giantess had been forced to grovel by Elara's command; carved"
+  },
+  {
+    "campaign": "dng2",
+    "n": 7,
+    "title": "Roper, the First",
+    "creature": "roper",
+    "creature_type": "monstrosity",
+    "count": 1,
+    "location": "The Underdark, Faerzress caverns",
+    "outcome": "killed",
+    "killer": "Therin",
+    "killer_is_hero": true,
+    "killing_method": "Scorching Ray",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "Magic Missile"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "moorbounder claws"
+        ]
+      },
+      {
+        "who": "Tiny",
+        "methods": [
+          "puma claws"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Cloud of Daggers"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-06-27.md",
+    "day": 63,
+    "quote": "Therin finished it with a searing ray, the stony hide sagging and cracking apart in the violet light. It had been battered down by Elara's"
+  },
+  {
+    "campaign": "dng2",
+    "n": 8,
+    "title": "Roper, the Second",
+    "creature": "roper",
+    "creature_type": "monstrosity",
+    "count": 1,
+    "location": "The Underdark, Faerzress caverns",
+    "outcome": "killed",
+    "killer": "Vornesh",
+    "killer_is_hero": false,
+    "killing_method": "spear",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "moorbounder claws"
+        ]
+      },
+      {
+        "who": "Serath",
+        "methods": [
+          "Spiritual Weapon"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Cloud of Daggers"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-06-27.md",
+    "day": 63,
+    "quote": "Vornesh killed it with a thrown spear that punched clean through the joint of its body. It had been struck by crossbow bolts from Doctor"
+  },
+  {
+    "campaign": "dng2",
+    "n": 9,
+    "title": "Roper, the Eldest",
+    "creature": "roper",
+    "creature_type": "monstrosity",
+    "count": 1,
+    "location": "The Underdark, Faerzress caverns",
+    "outcome": "killed",
+    "killer": "Therin",
+    "killer_is_hero": true,
+    "killing_method": "Sacred Flame",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Vornesh",
+        "methods": [
+          "scimitar"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "shortbow"
+        ]
+      },
+      {
+        "who": "Serath",
+        "methods": [
+          "Bane"
+        ]
+      },
+      {
+        "who": "Therin",
+        "methods": [
+          "Faerie Fire"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Cloud of Daggers"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-06-27.md",
+    "day": 63,
+    "quote": "Therin ended it with a mote of Sacred Flame, the last roper coming apart in radiant fire. The largest of the three, it had been"
+  },
+  {
+    "campaign": "dng2",
+    "n": 10,
+    "title": "The Oozes",
+    "creature": "ochre jelly",
+    "creature_type": "ooze",
+    "count": 5,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Therin",
+    "killer_is_hero": true,
+    "killing_method": "searing fire",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Therin",
+        "methods": [
+          "mace",
+          "holy radiance",
+          "searing fire"
+        ]
+      },
+      {
+        "who": "Vornesh",
+        "methods": [
+          "scimitar",
+          "spear",
+          "echo"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Eldritch Blast"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "warpick"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Ice Knife",
+          "shortbow"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Moonbeam"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "dagger"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-08-08.md",
+    "day": 64,
+    "quote": "Therin delivered the final strike, incinerating the last of the split jellies with a burst of searing fire. Five amber-grey adhesive jellies ambushed the party"
+  },
+  {
+    "campaign": "dng2",
+    "n": 11,
+    "title": "Derro at the Barrier",
+    "creature": "derro",
+    "creature_type": "humanoid",
+    "count": 3,
+    "location": "The Underdark",
+    "outcome": "unwitnessed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Cloud of Daggers",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Moonbeam"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-09-06.md",
+    "day": 65,
+    "quote": "No one saw these die. Running from the war camp with wings gaining behind them, the company sealed a narrow place twice over: Kragor’s Cloud"
+  },
+  {
+    "campaign": "dng2",
+    "n": 12,
+    "title": "Derro Explorer, the Groveler",
+    "creature": "derro",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Therin",
+        "methods": [
+          "Scorching Ray",
+          "Command"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Screaming Maelstrom"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "crossbow"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Ice Knife"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Spike Growth"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-09-26.md",
+    "day": 66,
+    "quote": "Kragor killed it with a blast of eldritch force, after his mind had failed to shove it aside. It had been seared by Therin’s Scorching"
+  },
+  {
+    "campaign": "dng2",
+    "n": 13,
+    "title": "Derro Explorer, the Climber",
+    "creature": "derro",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Doctor Pepe",
+    "killer_is_hero": true,
+    "killing_method": "dagger",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Elara",
+        "methods": [
+          "Ice Knife"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Spike Growth"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "warpick"
+        ]
+      },
+      {
+        "who": "Vornesh",
+        "methods": [
+          "scimitar"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-09-26.md",
+    "day": 66,
+    "quote": "Doctor Pepe stabbed it dead beside the lantern he had just lit and set down. It had been struck by the shard and burst of"
+  },
+  {
+    "campaign": "dng2",
+    "n": 14,
+    "title": "Derro Guards, the Crossbowmen",
+    "creature": "derro",
+    "creature_type": "humanoid",
+    "count": 2,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "Ice Knife",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Spike Growth"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Silvery Barbs"
+        ]
+      },
+      {
+        "who": "Therin",
+        "methods": [
+          "Scorching Ray"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-09-26.md",
+    "day": 66,
+    "quote": "Elara killed both with a single Ice Knife, the shard striking one and the cold burst taking the pair. They had climbed out of Scarlet’s"
+  },
+  {
+    "campaign": "dng2",
+    "n": 15,
+    "title": "Derro Guard, at the Echo",
+    "creature": "derro",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Screaming Maelstrom",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Therin",
+        "methods": [
+          "Scorching Ray"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Ice Knife"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Spike Growth"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-09-26.md",
+    "day": 66,
+    "quote": "Kragor killed it by moving his Screaming Maelstrom onto it. It had been seared by Therin’s Scorching Ray, chilled by Elara’s Ice Knife, and torn"
+  },
+  {
+    "campaign": "dng2",
+    "n": 16,
+    "title": "Derro Guard, the Last Guard",
+    "creature": "derro",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "shortbow",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Spike Growth"
+        ]
+      },
+      {
+        "who": "Therin",
+        "methods": [
+          "Toll of the Dead"
+        ]
+      },
+      {
+        "who": "Vornesh",
+        "methods": [
+          "spear"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-09-26.md",
+    "day": 66,
+    "quote": "Elara killed it with an arrow from her shortbow, through the eye. It had been torn by Scarlet’s Spike Growth; tolled by Therin’s Toll of"
+  },
+  {
+    "campaign": "dng2",
+    "n": 17,
+    "title": "Derro Explorer, the Beheaded",
+    "creature": "derro",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Vornesh",
+    "killer_is_hero": false,
+    "killing_method": "scimitar",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Spike Growth"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "ball bearings"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "telekinesis",
+          "Screaming Maelstrom"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-09-26.md",
+    "day": 66,
+    "quote": "Vornesh took its head off with a single stroke of her scimitar. It had been torn by Scarlet’s Spike Growth; jumped to clear Doctor Pepe’s"
+  },
+  {
+    "campaign": "dng2",
+    "n": 18,
+    "title": "Derro Explorer, the Last",
+    "creature": "derro",
+    "creature_type": "humanoid",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "Magic Missile",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Spike Growth",
+          "dire wolf bite"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "warpick"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "crossbow",
+          "dagger"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-09-26.md",
+    "day": 66,
+    "quote": "Elara finished it mid-word with darts of force from her rod, and with it the hunting party. It had been torn by Scarlet’s Spike Growth;"
+  },
+  {
+    "campaign": "dng2",
+    "n": 19,
+    "title": "Babau, Broken-horn",
+    "creature": "babau",
+    "creature_type": "fiend",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Doctor Pepe",
+    "killer_is_hero": true,
+    "killing_method": "dagger",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Vornesh",
+        "methods": [
+          "scimitar"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "dagger"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "warpick"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-11-07.md",
+    "day": 67,
+    "quote": "Doctor Pepe killed it, missing twice and striking home with the third swing; it slumped into a spreading pool of hissing ichor. It had been"
+  },
+  {
+    "campaign": "dng2",
+    "n": 20,
+    "title": "Babau, Crookback",
+    "creature": "babau",
+    "creature_type": "fiend",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "shortbow",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Therin",
+        "methods": [
+          "Toll of the Dead",
+          "Radiance of the Dawn"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "longsword",
+          "Void Shell",
+          "Screaming Maelstrom"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Magic Missile",
+          "Silvery Barbs"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-11-07.md",
+    "day": 67,
+    "quote": "Elara killed it with a single arrow from her shortbow, loosed with supernatural accuracy; it melted where it fell. It had been tolled by Therin’s"
+  },
+  {
+    "campaign": "dng2",
+    "n": 21,
+    "title": "Babau, Ashen",
+    "creature": "babau",
+    "creature_type": "fiend",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Kragor",
+    "killer_is_hero": true,
+    "killing_method": "Eldritch Blast",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "Faerie Fire"
+        ]
+      },
+      {
+        "who": "Therin",
+        "methods": [
+          "Radiance of the Dawn"
+        ]
+      },
+      {
+        "who": "Kragor",
+        "methods": [
+          "Screaming Maelstrom",
+          "longsword",
+          "Booming Blade",
+          "telekinesis"
+        ]
+      },
+      {
+        "who": "Vornesh",
+        "methods": [
+          "scimitar"
+        ]
+      },
+      {
+        "who": "Brennik",
+        "methods": [
+          "warpick"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "dagger"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-11-07.md",
+    "day": 67,
+    "quote": "Kragor killed it with a single blast of eldritch force, loosed from the distance he had won by shoving it away with his mind; it"
+  },
+  {
+    "campaign": "dng2",
+    "n": 22,
+    "title": "Babau, the Brute",
+    "creature": "babau",
+    "creature_type": "fiend",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "Magic Missile",
+    "killer_prior_hits": false,
+    "contributors": [
+      {
+        "who": "Scarlet",
+        "methods": [
+          "moorbounder claws",
+          "Moonbeam"
+        ]
+      },
+      {
+        "who": "Therin",
+        "methods": [
+          "Radiance of the Dawn",
+          "breath weapon",
+          "Toll of the Dead",
+          "Warding Flare"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-11-07.md",
+    "day": 67,
+    "quote": "Elara killed it with three darts of force from her rod, just after singing Therin back to his feet for the second time; all of"
+  },
+  {
+    "campaign": "dng2",
+    "n": 23,
+    "title": "Babau, One-eye",
+    "creature": "babau",
+    "creature_type": "fiend",
+    "count": 1,
+    "location": "The Underdark",
+    "outcome": "killed",
+    "killer": "Elara",
+    "killer_is_hero": true,
+    "killing_method": "Magic Missile",
+    "killer_prior_hits": true,
+    "contributors": [
+      {
+        "who": "Therin",
+        "methods": [
+          "Radiance of the Dawn",
+          "breath weapon",
+          "Warding Flare"
+        ]
+      },
+      {
+        "who": "Vornesh",
+        "methods": [
+          "scimitar",
+          "echo"
+        ]
+      },
+      {
+        "who": "Doctor Pepe",
+        "methods": [
+          "dagger"
+        ]
+      },
+      {
+        "who": "Scarlet",
+        "methods": [
+          "moorbounder claws"
+        ]
+      },
+      {
+        "who": "Elara",
+        "methods": [
+          "Silvery Barbs"
+        ]
+      }
+    ],
+    "session": "dng2/sessions/2026-11-07.md",
+    "day": 67,
+    "quote": "Elara killed the last of the babau with three darts of force from her rod; it sank into a pool of its own ichor. It"
+  }
+]
