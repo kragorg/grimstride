@@ -543,7 +543,7 @@ around a binding circle inscribed in gold in an unknown script,
 ringed by four frosted crystal pillars,
 three pulsing with cold green light and one fallen and cracked;
 Hilda named them ancient residuum capacitors.
-The company killed a wolf-like daemon with psychic teeth here,
+The company killed a wolf-like demon with psychic teeth here,
 Kragor baiting it with his own body wrapped in armor of eldritch ice,
 and stopped the ruby golem when Scarlet, as a rat,
 took its command amulet from Kaspien’s throat.
@@ -919,7 +919,7 @@ Serath’s colleagues confirmed that one colony farther south was safe.
 The City with a Gate
 : A city far to the east of the war camp,
 at least a week’s journey,
-with a gate that daemons have come through.
+with a gate that demons have come through.
 Nothing like the war camp’s master
 had ever been found so far from it.
 

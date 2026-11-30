@@ -292,11 +292,11 @@ long past its master’s apparent death,
 it guarded the sealed laboratory beneath the Luddenbrock mines
 and endured the intrusion of the party
 with considerable outrage.
-Once the daemon was dispatched,
+Once the demon was dispatched,
 it proved willing enough to answer questions—
 waiting, it seemed,
 for someone to ask the right one.
-The daemon had called it Flea; it hated him for it.
+The demon had called it Flea; it hated him for it.
 When Kragor accidentally shattered the crystal vial
 containing Kaspien’s trapped essence,
 the homunculus’s tether to the mortal plane snapped

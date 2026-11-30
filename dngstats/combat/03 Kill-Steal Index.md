@@ -24,7 +24,7 @@ The kills where the most other combatants had done the work first.
 |:---|:---|---:|:---|
 | Gerhard | Giant Squid (D&G I) | 7 | Doctor Pepe, Halite, Scarlet, Whisper, Kragor, Remorhaz crew, Bret |
 | Kragor | Flesh Golem (D&G I) | 6 | Halite, Elara, Gerhard, Scarlet, Whisper, Doctor Pepe |
-| Doctor Pepe | The Daemon (D&G II) | 6 | Scarlet, Kragor, Halite, Elara, Therin, Whisper |
+| Doctor Pepe | The Demon (D&G II) | 6 | Scarlet, Kragor, Halite, Elara, Therin, Whisper |
 | Halite | Young Remorhaz (D&G I) | 5 | Kragor, Doctor Pepe, Gerhard, Elara, Whisper |
 | Doctor Pepe | Giant Crab Behemoth (D&G I) | 5 | Kragor, Elara, Halite, Gerhard, Whisper |
 | Vornesh | Roper, the Second (D&G II) | 5 | Doctor Pepe, Brennik, Scarlet, Serath, Kragor |

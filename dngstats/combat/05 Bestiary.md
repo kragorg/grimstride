@@ -30,6 +30,6 @@ What the company has vanquished, by kind. 89 foes in all. *Dungeons & Gardens I*
 | ice mephit | 3 |
 | roper | 3 |
 
-One of a kind: acolyte, daemon, flesh golem, giant octopus, giant squid, homunculus, lich, priest, ruby golem, rug of smothering, swarm of undead snakes, wight, young remorhaz.
+One of a kind: acolyte, demon, flesh golem, giant octopus, giant squid, homunculus, lich, priest, ruby golem, rug of smothering, swarm of undead snakes, wight, young remorhaz.
 
 How this was counted: every foe in *The Vanquished* appendices, including the bandits who surrendered, the Ruby Golem (tamed), and the derro who died unseen. Creature types follow the D&D 5th edition rules.

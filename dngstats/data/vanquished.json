@@ -1729,8 +1729,8 @@
   {
     "campaign": "dng2",
     "n": 1,
-    "title": "The Daemon",
-    "creature": "daemon",
+    "title": "The Demon",
+    "creature": "demon",
     "creature_type": "fiend",
     "count": 1,
     "location": "Luddenbrock Mines, Kaspien’s Laboratory",
@@ -1782,7 +1782,7 @@
     ],
     "session": "dng2/sessions/2026-04-11.md",
     "day": 57,
-    "quote": "Doctor Pepe delivered the killing blow, driving his blade into the creature with surgical finality. The daemon had been restrained by Scarlet’s Entangle; struck three"
+    "quote": "Doctor Pepe delivered the killing blow, driving his blade into the creature with surgical finality. The demon had been restrained by Scarlet’s Entangle; struck three"
   },
   {
     "campaign": "dng2",

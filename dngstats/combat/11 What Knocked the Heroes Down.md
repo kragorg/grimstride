@@ -1,6 +1,6 @@
 # What Knocked the Heroes Down
 
-The foes that put heroes on the ground. Fiends are the worst of them: the daemon in Kaspien’s laboratory and the babau in the Underdark account for 6 of the 19 knock-outs. The animated weapons of Salsvault come next.
+The foes that put heroes on the ground. Fiends are the worst of them: the demon in Kaspien’s laboratory and the babau in the Underdark account for 6 of the 19 knock-outs. The animated weapons of Salsvault come next.
 
 | Foe type | Knock-outs |  |
 |:---|---:|:---|
@@ -20,7 +20,7 @@ The foes that put heroes on the ground. Fiends are the worst of them: the daemon
 | Babau | 4 | Scarlet, Kragor, Therin ×2 | S13 |
 | Animated knife | 2 | Whisper, Elara | Ch10 |
 | Flying sword | 2 | Whisper, Doctor Pepe | Ch12 |
-| Daemon | 2 | Kragor ×2 | S3 |
+| Demon | 2 | Kragor ×2 | S3 |
 | Ochre jelly | 2 | Doctor Pepe ×2 | S10 |
 | Quajath, from afar | 2 | Kragor ×2 | Ch13 |
 | Giant octopus | 1 | Doctor Pepe | Ch11 |

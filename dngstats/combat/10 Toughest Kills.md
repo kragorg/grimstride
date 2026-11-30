@@ -7,7 +7,7 @@ The foes that took the most of the company to bring down, measured by how many d
 | **Frost Giantess, Greatsword** | D&G II | 9 | Elara | Doctor Pepe, Kragor, Therin, Aedric, Brennik, Hilda, Serath, Vornesh |
 | **Giant Squid** | D&G I | 8 | Gerhard | Doctor Pepe, Halite, Kragor, Scarlet, Whisper, Bret, Remorhaz crew |
 | **Flesh Golem** | D&G I | 7 | Kragor | Doctor Pepe, Elara, Halite, Scarlet, Whisper, Gerhard |
-| **The Daemon** | D&G II | 7 | Doctor Pepe | Elara, Halite, Kragor, Scarlet, Therin, Whisper |
+| **The Demon** | D&G II | 7 | Doctor Pepe | Elara, Halite, Kragor, Scarlet, Therin, Whisper |
 | **Frost Giant, Greataxe** | D&G II | 7 | Hilda | Doctor Pepe, Elara, Kragor, Aedric, Brennik, Vornesh |
 | **Roper, the Eldest** | D&G II | 7 | Therin | Doctor Pepe, Elara, Kragor, Brennik, Serath, Vornesh |
 | **The Oozes** | D&G II | 7 | Therin | Doctor Pepe, Elara, Kragor, Scarlet, Brennik, Vornesh |
@@ -17,7 +17,7 @@ The foes that took the most of the company to bring down, measured by how many d
 | **Babau, Ashen** | D&G II | 6 | Kragor | Doctor Pepe, Scarlet, Therin, Brennik, Vornesh |
 | **Hulil Lutan** | D&G I | 5 | Halite | Doctor Pepe, Elara, Kragor, Scarlet |
 
-Only one foe has faced all seven heroes: **the Daemon** in Kaspien’s laboratory, when Halite and Whisper briefly rejoined the company. Doctor Pepe finished it.
+Only one foe has faced all seven heroes: **the Demon** in Kaspien’s laboratory, when Halite and Whisper briefly rejoined the company. Doctor Pepe finished it.
 
 Fights have grown more crowded: a foe killed in *Dungeons & Gardens I* faced 2.6 combatants on average; in *Dungeons & Gardens II*, 5.1.
 

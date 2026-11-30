@@ -974,7 +974,7 @@
       {
         "who": "Kragor",
         "is_hero": true,
-        "by": "daemon",
+        "by": "demon",
         "by_type": "fiend",
         "how": "bite and claws",
         "quote": "Two sweeping claws followed. The second knocked Kragor flat."
@@ -982,7 +982,7 @@
       {
         "who": "Kragor",
         "is_hero": true,
-        "by": "daemon",
+        "by": "demon",
         "by_type": "fiend",
         "how": "bite while baiting it with Armor of Agathys",
         "quote": "even as Kragor crumpled to the floor, barely clinging to life."
@@ -1009,7 +1009,7 @@
     "wild_shapes": [
       {
         "form": "moorbounder",
-        "purpose": "combat against the daemon",
+        "purpose": "combat against the demon",
         "quote": "the halfling druid was suddenly gone, and in her place a Moorbounder filled the room"
       },
       {
