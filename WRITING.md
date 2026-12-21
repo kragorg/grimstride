@@ -20,7 +20,7 @@ Everything in this guide serves a single, non-negotiable goal: produce a compell
 ## 2. Translating Mechanics into Narrative
 Never include raw D&D mechanics (dice rolls, AC, HP, specific damage numbers, or any mention of turns, rounds, or initiative). Mechanics must be completely translated into the fiction of the world.
 *   **Combat Flow:** Narrate the fight in the order it happened, and give every hero and ally who acted their beats. Translate each blow into fiction rather than arithmetic: not "Character A did 15 damage to Monster B," but "Doctor Pepe slid his blade into the precise junction where the monster’s twisted anatomy knitted together... a strike of flawless, surgical finality." Misses can be compressed or dropped unless they are funny or turn the fight (Brennik's warpick flying into the rubble).
-*   **Downs, Heals, and Kills:** State plainly who fell, who brought them back, which beast shapes broke, and who struck each killing blow. The `dngstats/` pages are extracted from the session prose, so every one of these events must be unambiguous and credited to a named character. Show nearness to death through the fiction ("left him swaying on his feet, one more blow from falling"), never through numbers.
+*   **Downs, Heals, and Kills:** State plainly who fell, who brought them back, and who struck each killing blow. The `dngstats/` pages are extracted from the session prose, so every one of these events must be unambiguous and credited to a named character. Show nearness to death through the fiction ("left him swaying on his feet, one more blow from falling"), never through numbers.
 *   **Naming Foes:** When several enemies of one kind share a fight, give each a short descriptive name drawn from how it looks or fights (Broken-horn, Crookback, Ashen, One-eye, the Brute; the lead explorer, the guards) and keep it, so the reader can follow who is hitting whom.
 *   **Spells and Magic:** Never name a spell in the prose. Describe its sensory effect as an in-world action ("Elara wove her bardic magic, singing a desperate lullaby to force them into slumber"). Image captions are the one exception and may name spells and abilities.
 *   **Recurring Abilities:** Once an ability has a description, reuse it whenever the ability comes back, so the reader recognizes it: three darts of force from Elara's rod; Therin's tolling bell; Kragor's maelstrom, a cube of air that light bends around, full of static, grinding stone, and voices screaming in dead tongues; Scarlet's column of cold moonlight; Elara's discordant note that throws an attack wide. Read the earlier sessions before inventing a new description for an old spell.
@@ -72,6 +72,7 @@ The story may select, compress, and dramatise what happened. It may not add to i
 *   **Telepathy.** Mind-to-mind speech is italic, without quotation marks: *We’re running,* Kragor answered.
 *   **Strange voices.** A line in a foreign tongue (even one understood), overheard from an unseen speaker, or heard in a dream is italic inside quotation marks: *“Smell wormkin, no worm.”*
 *   **Wild shapes.** While a druid holds a beast shape, hyphenate her name with it (Scarlet-rat, Scarlet-spider, Scarlet-moorbounder). Use the plain name again once the shape drops.
+*   **Doctor Pepe.** Always “Doctor Pepe,” never “Pepe” alone: in prose, summary blocks, captions, headings, dialogue tags, appendices, and in any plan or note written about a session.
 
 ## 9. Hackery to Avoid
 
@@ -107,3 +108,17 @@ These mark prose as machine-written. Any one of them is harmless once; the habit
 *   **Modern diction.** *hijacked*, *paperwork*, *hardware*, *logistics* in the narrator's voice. A character may talk that way; the narrator does not.
 *   **Pasted callbacks.** A reference to an earlier session that lifts its wording verbatim reads like a wiki summary. Recall the event in a few fresh words.
 *   **Misused idioms.** Read every idiom literally: *told on them* means wore them down, never improved them; one takes the edge *off*.
+
+## 11. Editing Procedure
+
+Every change to a draft, however small, follows these steps. An edit that reads well alone but contradicts the sentence before it is a defect.
+
+1.  **Name the kind of edit.** The user may label a request; if not, decide which it is and say so in the reply.
+    *   **Fact:** the content is wrong. Change only the wrong content.
+    *   **Wording:** the content stays; only the phrasing changes.
+    *   **Bridge:** a connection between beats is missing. Build it only from facts already on the page or in the notes.
+2.  **Read around it first.** Before writing, reread the paragraph before, the paragraph being changed, and the paragraph after, and the notes for that beat.
+3.  **Trace every new clause.** Each fact an edit adds must come from the notes or from something the user said in the conversation. If a bridge needs a fact that is not there, ask instead of writing it.
+4.  **Reread in place.** Check the new text against its neighbors: it must not contradict them, repeat their distinctive words or constructions, or break Sections 9 and 10. Check it against earlier sessions too, so it does not copy their descriptions (Section 10, Pasted Callbacks).
+5.  **Show it in context.** In the reply, quote the edited sentence with the sentences on either side, so the user can judge it without opening the file.
+6.  **Fix what is plainly wrong without asking.** An error found in passing (a contradiction, a fact that disagrees with the notes or an earlier session, anything Sections 2, 6, 8, 9, or 10 forbid) gets fixed in the same reply and shown in context like any other edit. Ask only when the fix needs a fact nobody has supplied, or when the choice is a matter of taste.
