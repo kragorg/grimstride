@@ -334,6 +334,7 @@ and the capital of the Diarchy of Uthodurn,
 a kingdom ruled by a king and queen
 whose ministers include Ërethyn Galewing and Tormund Ironfell
 and whose holdings reach as far as Syrinlya on Eiselcross.
+Its spymaster is Thalric Vanarin.
 It is built downward into the mountain in great caverns called Discs,
 linked by the helical Auger Trail and by great elevators.
 The ringing of anvils is “the heartbeat of Uthodurn,”
@@ -433,6 +434,7 @@ Behind it the company found Kaspien’s laboratory.
 Torvin Coalvein works the very shaft in question.
 Since the company’s visit, guards stand around the workings,
 and the miners say they have struck a vein of sapphires.
+The miners now refuse to approach Kaspien’s laboratory.
 
 The Liber Disc
 : The Deliberation Disc, oft called the “Liber Disc” for short,
@@ -495,6 +497,12 @@ and pointed him to Pumat Sol in Rexxentrum for custom enchantments.
 When Doctor Pepe asked where he might sell stolen goods,
 the barkeep at the Tumbled Tankards answered _“importing”_
 and named the Plexus Post.
+When the company came to bargain for the Amulet of Proof against Detection and Location,
+Ava set it against Hulil’s journal, an empty gilded scroll case,
+a jade statuette, and the sealed jar from Kaspien’s workshop.
+Two scarred half-orcs once carried a heavy crate through the counter-flap behind her
+while she deliberately ignored them.
+She also asked the company to recover a painting she insists is hers.
 
 Oltgar’s Chest
 : A shop of whimsical woodwork,
@@ -567,6 +575,9 @@ a ten-person table looking comically tiny against the cavernous architecture,
 Galewing and Ironfell met the Taskhand,
 learned that Kryn scouts had been slaughtered and their purple worm taken,
 and hired the company to investigate where the scouts had died.
+The company later reported on the worm site in the same chamber
+to Serath, Aedric, Hilda Brackmar, Tormund Ironfell,
+and Thalric Vanarin.
 
 The Teleportation Vault
 : A vaulted underground chamber of dressed stone
@@ -645,6 +656,8 @@ her orders send its artifacts to the Vellum Steeple,
 and Hilda fears it means
 “a previously unknown, unmonitored path”
 deep into the bedrock of Uthodurn.
+On the company’s return the rubble had been cleared from the stairs below,
+opening the way down.
 
 The Sealed Chamber
 : A round chamber of worked stone
@@ -657,6 +670,10 @@ Kragor baiting it with his own body wrapped in armor of jagged ice,
 while a ruby golem joined the fight against it.
 When the Glassblades arrived,
 Elara’s illusory wall in the hallway hid the rest of the laboratory from it.
+On the company’s later return the Ruby Golem still stood here,
+until Elara shrank it and veiled it in invisibility;
+it was smuggled out while Kragor staged its destruction
+before Brennik and the Glassblades with an illusion.
 
 The Study
 : A stagnant tomb of forgotten scholarship:
@@ -677,6 +694,18 @@ Kragor reached for the vial with his spectral hand;
 it snapped,
 Kaspien crumbled to dust,
 and Flea popped out of existence.
+
+The Stoneworked Cavern
+: A vast cavern of worked stone beneath Kaspien’s Laboratory,
+reached by two hundred recently repaired steps
+and a smashed stone door pushed to one side.
+Its ceiling stands about sixty feet high and its far wall roughly three hundred feet away.
+Tracks in the dust run in several directions and sizes:
+humanoid prints, clawed impressions, and the deep stamps of giant boots.
+A fire giant in dark plate, wielding a flaming greatsword and throwing six-foot iron hammers,
+guarded the dark until Elara held it spellbound with a ribbon of shifting light;
+by the time the Glassblades arrived, it was gone.
+Brennik judged the giants had broken the way open within the last few days.
 
 ## The Road South
 
@@ -765,11 +794,24 @@ Doctor Pepe once showed the myconid Sovereign the forest
 as it really is:
 streams, sky, birds, and tall, proud trees reaching up into sunlight.
 
+Molaesmyr
+: A ruined city in the Savalirwood,
+from which Zorka Trebain obtained the painting Ava Endlewood claims as hers.
+
+Shadycreek Run
+: A town to the southwest,
+home to families including the Trebains;
+Doctor Pepe came from Shadycreek Run himself,
+and knew the Trebains as one of its families,
+though not the family that concerned him most.
+
 The Dunrock Mountains
 : The range north of which elite Kryn scouts traveled by purple worm
 to investigate rumored Dwendalian troop movements,
 before they went silent;
 the Kryn found them slaughtered and the worm missing.
+A Uthodurnian patrol sent toward the range after the caravan ambush
+never arrived, and has not been heard from since.
 
 ## The Underdark
 
@@ -1097,8 +1139,8 @@ The Dwendalian Empire
 : The empire to the south,
 founded in 539 PD,
 where the worship of Kord is forbidden.
-Its tensions with the Kryn Dynasty have been escalating
-toward rumors of outright war,
+Its tensions with the Kryn Dynasty have escalated
+toward outright war,
 and it keeps an embassy on Uthodurn’s Embassy Row.
 
 Rexxentrum

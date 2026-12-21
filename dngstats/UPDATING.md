@@ -51,7 +51,7 @@ from the session files and have no data file.
    all sessions: never patch a total by hand.
 6. Update the tables **and every number in the prose**. Intros and
    asides quote totals, maxima, and leaders (“Kragor has the most, with
-   24”, “46 foes over 5 days”, “73% of it”). Check each sentence
+   24”, “46 foes over 5 days”, “68% of it”). Check each sentence
    against the new tables; rewrite any sentence whose claim stopped
    being true, such as “All five belong to Kragor”.
 7. Update the date in `index-template.md` (“up to the session of …”).

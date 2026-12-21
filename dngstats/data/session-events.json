@@ -1846,5 +1846,44 @@
       }
     ],
     "holidays": []
+  },
+  {
+    "session": "dng2/sessions/2026-12-19.md",
+    "downs": [],
+    "form_breaks": [],
+    "heals": [],
+    "rescues": [],
+    "wild_shapes": [
+      {
+        "form": "giant spider",
+        "purpose": "scouting below Kaspien’s Laboratory",
+        "quote": "Doctor Pepe went down first to scout, and Scarlet took the shape of a giant spider and followed fifty feet behind him."
+      },
+      {
+        "form": "moorbounder",
+        "purpose": "fleeing the fire giant",
+        "quote": "Out of the giant’s path, Scarlet shed the battered spider form and took the shape of a moorbounder."
+      }
+    ],
+    "dreams": [],
+    "treasure": [
+      {
+        "item": "1,000 gp gift from Thalric Vanarin",
+        "kind": "coin",
+        "value_gp": 1000,
+        "found_by": "party",
+        "acquired": "gift",
+        "quote": "Thalric presented the company with a gift of one thousand gold"
+      },
+      {
+        "item": "performance collection of 52 gp, 11 sp, 21 cp",
+        "kind": "coin",
+        "value_gp": 53.31,
+        "found_by": "Elara",
+        "acquired": "reward",
+        "quote": "presenting her at the end with fifty-two gold, eleven silver, and twenty-one copper."
+      }
+    ],
+    "holidays": []
   }
 ]

@@ -1,6 +1,6 @@
 # In-World Days per Session
 
-How much in-world time each session covered. 28 sessions have carried the company through 69 in-world days, 2.5 days a session on average, but the pace swings widely: 10 sessions played out a single day, while [Ch13](dng1--chapters-13-claws-and-cures.html) and the [Interlude](dng2--interlude.html) each moved the story on by twelve.
+How much in-world time each session covered. 29 sessions have carried the company through 70 in-world days, 2.4 days a session on average, but the pace swings widely: 11 sessions played out a single day, while [Ch13](dng1--chapters-13-claws-and-cures.html) and the [Interlude](dng2--interlude.html) each moved the story on by twelve.
 
 Three in-world days took three whole sessions each: **Day 17**, the arrival at Salsvault; **Day 57**, the first day in Uthodurn and the descent into Kaspien’s laboratory; and **Day 63**, the descent into the Underdark.
 
@@ -35,6 +35,7 @@ Three in-world days took three whole sessions each: **Day 17**, the arrival at S
 | [S12](dng2--session-12-the-hunting-party.html) | Days 65–66 | 2 | 1 | ██ |
 | [S13](dng2--session-13-vassal.html) | Days 66–67 | 2 | 1 | ██ |
 | [S14](dng2--session-14-the-shadowhand.html) | Days 67–69 | 3 | 2 | ███ |
+| [S15](dng2--session-15-importing-and-exporting.html) | Day 70 | 1 | 1 | ██ |
 
 *Days played* counts every in-world day a session touched, including a day already begun in the session before; *New days* counts only the days the session added.
 

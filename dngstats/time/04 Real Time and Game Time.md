@@ -1,13 +1,13 @@
 # Real Time and Game Time
 
-How the real calendar compares with the in-world one. Since the first chapter, every in-world day has taken about **9.4 real days** to play. At that pace, a full Exandrian year of 328 days would take 8.5 real years.
+How the real calendar compares with the in-world one. Since the first chapter, every in-world day has taken about **9.6 real days** to play. At that pace, a full Exandrian year of 328 days would take 8.6 real years.
 
 | Stretch | Real dates | Real days | In-world days | Count | Real days per in-world day |
 |:---|:---|---:|:---|---:|---:|
 | *Dungeons & Gardens I* | 16 Feb 2025 – 29 Nov 2025 | 286 | 1–34 | 34 | 8.4 |
 | Between the campaigns | 29 Nov 2025 – 30 Jan 2026 | 62 | — | 0 | — |
-| *Dungeons & Gardens II* | 30 Jan 2026 – 28 Nov 2026 | 302 | 35–69 | 35 | 8.6 |
-| **All** | 16 Feb 2025 – 28 Nov 2026 | 650 | 1–69 | 69 | **9.4** |
+| *Dungeons & Gardens II* | 30 Jan 2026 – 19 Dec 2026 | 323 | 35–70 | 36 | 9.0 |
+| **All** | 16 Feb 2025 – 19 Dec 2026 | 671 | 1–70 | 70 | **9.6** |
 
 ## The longest in-world days
 

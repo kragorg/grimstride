@@ -1,16 +1,16 @@
 # Hero Mentions
 
-How often each hero is named in the session write-ups. Kragor is named 575 times, more than any other hero, and is the most-named hero (alone or tied) in 19 of the 28 sessions that name any hero.
+How often each hero is named in the session write-ups. Kragor is named 605 times, more than any other hero, and is the most-named hero (alone or tied) in 19 of the 29 sessions that name any hero.
 
 | Hero | D&G I | D&G II | Total |  |
 |:---|---:|---:|---:|:---|
-| Kragor | 270 | 305 | 575 | ████████████████████ |
-| Elara | 216 | 144 | 360 | █████████████ |
-| Doctor Pepe | 182 | 158 | 340 | ████████████ |
-| Scarlet | 163 | 159 | 322 | ███████████ |
-| Halite | 213 | 10 | 223 | ████████ |
+| Kragor | 270 | 335 | 605 | ████████████████████ |
+| Elara | 216 | 160 | 376 | ████████████ |
+| Doctor Pepe | 182 | 173 | 355 | ████████████ |
+| Scarlet | 163 | 175 | 338 | ███████████ |
+| Halite | 213 | 10 | 223 | ███████ |
 | Whisper | 174 | 9 | 183 | ██████ |
-| Therin | 0 | 166 | 166 | ██████ |
+| Therin | 0 | 174 | 174 | ██████ |
 
 | Hero | Sessions as most named (incl. ties) |
 |:---|---:|
@@ -50,11 +50,12 @@ How often each hero is named in the session write-ups. Kragor is named 575 times
 | [S7](dng2--session-7-runaways-and-rockslides.html) | 17 | 9 | 13 | 9 | · | · | 11 | Kragor |
 | [S8](dng2--session-8-the-underdark.html) | 10 | 4 | 4 | 3 | · | · | 7 | Kragor |
 | [S9](dng2--session-9-sporeling-s-homecoming.html) | 19 | 3 | 5 | 8 | · | · | 10 | Kragor |
-| [S10](dng2--session-10-a-token-of-friendship.html) | 21 | 17 | 4 | 13 | · | · | 21 | Kragor, Therin |
+| [S10](dng2--session-10-a-token-of-friendship.html) | 18 | 16 | 3 | 11 | · | · | 19 | Therin |
 | [S11](dng2--session-11-under-the-ivory-lake.html) | 16 | 17 | 8 | 15 | · | · | 9 | Doctor Pepe |
-| [S12](dng2--session-12-the-hunting-party.html) | 19 | 14 | 13 | 18 | · | · | 7 | Kragor |
-| [S13](dng2--session-13-vassal.html) | 38 | 8 | 11 | 12 | · | · | 20 | Kragor |
-| [S14](dng2--session-14-the-shadowhand.html) | 34 | 19 | 14 | 18 | · | · | 23 | Kragor |
+| [S12](dng2--session-12-the-hunting-party.html) | 17 | 12 | 10 | 16 | · | · | 6 | Kragor |
+| [S13](dng2--session-13-vassal.html) | 32 | 7 | 9 | 11 | · | · | 18 | Kragor |
+| [S14](dng2--session-14-the-shadowhand.html) | 30 | 16 | 11 | 17 | · | · | 21 | Kragor |
+| [S15](dng2--session-15-importing-and-exporting.html) | 45 | 22 | 25 | 22 | · | · | 15 | Kragor |
 
 Ch = a chapter of *Dungeons & Gardens I*; S = a session of *Dungeons & Gardens II*. The Prologue names none of the heroes.
 

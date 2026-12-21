@@ -1,12 +1,12 @@
 # Treasure
 
-What the company has gained, by loot, reward, and gift. Coin and gems with a stated value come to **13,720 gp**, and a single payment makes up 73% of it: the thousand platinum coins the Buyer paid at the end of *Dungeons & Gardens I*.
+What the company has gained, by loot, reward, and gift. Coin and gems with a stated value come to **14,774 gp**, and a single payment makes up 68% of it: the thousand platinum coins the Buyer paid at the end of *Dungeons & Gardens I*.
 
 | Campaign | Looted coin and gems | Paid to the party | Total |
 |:---|---:|---:|---:|
 | D&G I | 192 gp | 10,620 gp | **10,812 gp** |
-| D&G II | 2,206 gp | 702 gp | **2,908 gp** |
-| **Both** | 2,398 gp | 11,322 gp | **13,720 gp** |
+| D&G II | 2,206 gp | 1,756 gp | **3,961 gp** |
+| **Both** | 2,398 gp | 12,376 gp | **14,774 gp** |
 
 ## Biggest hauls
 
@@ -14,12 +14,12 @@ What the company has gained, by loot, reward, and gift. Coin and gems with a sta
 |---:|:---|:---|
 | 10,045 gp | 1,000 platinum and 45 gold from the Buyer, for the Frigid Woe, the cure, and the broken mithral tools | [Ch13](dng1--chapters-13-claws-and-cures.html) |
 | 1,000 gp | Diamond (valued later) | [S11](dng2--session-11-under-the-ivory-lake.html) |
+| 1,000 gp | Gift from Thalric Vanarin, Uthodurn’s spymaster | [S15](dng2--session-15-importing-and-exporting.html) |
 | 375 gp | Escort fee, 75 gp to each of five party members | [S2](dng2--session-2-uthodurn.html) |
 | 340 gp | 17 gems at 20 gp each | [S9](dng2--session-9-sporeling-s-homecoming.html) |
 | 300 gp | Guiding fee, 150 gp apiece to Halite and Whisper | [S3](dng2--session-3-the-luddenbrock-mines.html) |
 | 300 gp | Diamond | [S9](dng2--session-9-sporeling-s-homecoming.html) |
 | 200 gp | Payment from Elro for the two blue vials | [Ch4](dng1--chapters-4-frigid-woe.html) |
-| 200 gp | 200 gp purse for delivering the cure | [Ch13](dng1--chapters-13-claws-and-cures.html) |
 
 ## Magic items
 

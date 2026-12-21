@@ -1,6 +1,6 @@
 # Time Between Sessions
 
-29 sessions in 708 days, from 20 December 2024 to 28 November 2026. On average the table met every 25 days (median 20.5). Between sessions of *Dungeons & Gardens I* the wait averaged 26 days; in *Dungeons & Gardens II* it shrank to 22.
+30 sessions in 729 days, from 20 December 2024 to 19 December 2026. On average the table met every 25 days (median 21). Between sessions of *Dungeons & Gardens I* the wait averaged 26 days; in *Dungeons & Gardens II* it shrank to 22.
 
 ## Longest waits
 
@@ -40,13 +40,14 @@ The shortest wait was 5 days, from [Session 5 — Preparations and Purple Worms]
 | Sep 2026 | 2 | ●● |
 | Oct 2026 | 0 |  |
 | Nov 2026 | 2 | ●● |
+| Dec 2026 | 1 | ● |
 
 ## Day of the week
 
 | Weekday | Sessions |
 |:---|---:|
 | Friday | 2 |
-| Saturday | 16 |
+| Saturday | 17 |
 | Sunday | 10 |
 | Monday | 1 |
 
@@ -82,6 +83,7 @@ The shortest wait was 5 days, from [Session 5 — Preparations and Purple Worms]
 | [S12](dng2--session-12-the-hunting-party.html) | 26 Sep 2026 | 20 | ██████ |
 | [S13](dng2--session-13-vassal.html) | 7 Nov 2026 | 42 | ████████████ |
 | [S14](dng2--session-14-the-shadowhand.html) | 28 Nov 2026 | 21 | ██████ |
+| [S15](dng2--session-15-importing-and-exporting.html) | 19 Dec 2026 | 21 | ██████ |
 
 Ch = a chapter of *Dungeons & Gardens I*; S = a session of *Dungeons & Gardens II*.
 

@@ -42,12 +42,16 @@ and returned with them to Uthodurn.
 Ava Endlewood
 : Proprietress of the Plexus Post, an antique and curiosity shop
 on the Liber Disc of Uthodurn.
-A woman of wide shoulders and fine, long gray-green hair,
-she stocks rare magical items
-and has hinted at a willingness
-to hire the party for less-than-legitimate acquisitions.
+A mustached elf of wide shoulders and fine, long gray-green hair,
+she stocks rare magical items,
+keeps her spine straight as a plumb line,
+and calls her less-than-legitimate acquisitions _“importing.”_
 When asked about custom enchantments, she offered a rare Canaith Mandolin
 but ultimately advised the party to seek out the renowned Pumat Sol in Rexxentrum.
+She traded Kragor an Amulet of Proof against Detection and Location
+for relics the company had recovered,
+and engaged the company to recover a painting from Zorka Trebain of Shadycreek Run
+for one thousand gold in coin or twelve hundred in store credit.
 
 Babau
 : Gaunt demons, seven feet tall,
@@ -101,6 +105,10 @@ He has been officially assigned by the Glassblades, alongside Commander Hilda,
 to accompany the party on their expedition south to track the stolen purple worm.
 Satisfied with the findings at the Kryn worm site,
 he returned to Uthodurn with the party.
+He has since been promoted to Corporal
+and posted to the area around Kaspien’s laboratory.
+Two new recruits, a young dwarf and a young elf,
+were too frightened even to look inside the ruins.
 
 Caelynn Whisperwind
 : A hardy teamster and the sole surviving crew member
@@ -276,6 +284,10 @@ on behalf of the Vellum Steeple
 and noted that the subterranean discovery had revealed
 a previously unknown, unmonitored passage
 deep into Uthodurn's bedrock.
+At the Citadel debriefing she said nothing
+while Thalric Vanarin questioned the Kryn road through the Underdark,
+having stood in the snow when Serath first revealed it
+and asked that Uthodurn keep it secret.
 
 Hildra Bronzebuckle
 : A teamster with the Palebank caravan.
@@ -348,6 +360,8 @@ An older female dwarf with gray-brown hair,
 mutton-chop sideburns, and old scars on her chin and clavicle.
 She provided the party lodging and meals on their arrival
 and proved a useful source of local gossip and shopping recommendations.
+After Elara’s show-stopping performance,
+she gave the company their rooms for free.
 
 The Luxon
 : Revered by the Kryn Dynasty
@@ -392,6 +406,11 @@ Kragor’s eldritch blast has begun to come out as searing light,
 and the babau who ambushed the company the next day called him _“vassal.”_
 The Shadowhand has detected powerful scrying on Kragor;
 Kragor suspects his new patron.
+An Amulet of Proof against Detection and Location,
+worn beneath Kragor’s elven chain,
+seems to hold that influence at bay:
+the sulfur smell has left his spellcasting,
+and his eldritch blast has returned to violet force.
 
 Oltgar Dradegon
 : Proprietor of Oltgar's Chest on the Liber Disc.
@@ -493,6 +512,7 @@ Built to guard the laboratory,
 it is bound to an amulet taken from Kaspien’s throat.
 After Scarlet commandeered the amulet,
 the golem now answers to her commands.
+It stands hidden in the company’s rooms at the Broken Stool, officially destroyed.
 
 Shadowghasts
 : Necromantic ghasts that fought beside the Crimson Rider
@@ -553,6 +573,22 @@ with a sealed letter of passage bearing the dodecahedron seal.
 He met the party at the Underdark exit,
 introduced them to the Shadowhand,
 and returned with them to Uthodurn for a debriefing at the palace.
+At the Citadel debriefing he cast a spell in plain view that only Kragor recognized,
+and gave Kragor a knowing nod when his gaze found the abjuration beneath the elven chain.
+
+Thalric Vanarin
+: Uthodurn’s spymaster,
+an elf dressed in fine local tailoring.
+He introduced himself only as one whose role was “to collect information,”
+saying Uthodurn had decided to “cut out the middle-man.”
+He heard Therin’s account of the Kryn worm site,
+learned from Kragor’s praise of the myconids that a Kryn road runs through the Underdark,
+and sparred with Serath over it.
+He revealed that a third Glassblade patrol sent through the Savalirwood
+toward the Dunrock Mountains had never returned,
+warned that war was coming between the Dwendalian Empire and the Kryn Dynasty,
+and gave the company one thousand gold,
+promising to pay for further intelligence.
 
 Thilda
 : A perpetually exhausted dwarven pelt-sharer
@@ -644,6 +680,10 @@ she resolved to tell the Dynasty about whatever is organizing them.
 She killed a quasit tracking the party,
 led them to the exit,
 and then left to aid the myconids.
+At the company’s next visit to the Citadel,
+Serath said she had led a squad to aid the myconids
+and was now under military command,
+no longer his primary point of contact.
 
 Waffles
 : Kragor’s bat familiar.
@@ -673,3 +713,8 @@ Scarlet, watching from the ridge, counted at least two,
 each about two feet tall, with greenish skin.
 One likely passed the party’s camp
 the night after the babau.
+
+Zorka Trebain
+: A member of the Trebain family of Shadycreek Run,
+who obtained a painting from Molaesmyr in the Savalirwood.
+Ava Endlewood says the painting really belongs to her.

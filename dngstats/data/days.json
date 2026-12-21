@@ -777,5 +777,16 @@
     ],
     "basis": "timeline",
     "note": "Teleported to Uthodurn in the afternoon"
+  },
+  {
+    "day": 70,
+    "date": "13 Brussendar",
+    "region": "Uthodurn",
+    "location": "Plexus Post; Padillia’s Boutiques; Grandcast Citadel; Luddenbrock Mines; Kaspien’s Laboratory and the Stoneworked Cavern; Broken Stool",
+    "sessions": [
+      "dng2/sessions/2026-12-19.md"
+    ],
+    "basis": "timeline",
+    "note": "Amulet acquired; Thalric debriefs the company; fire giant in the lower cavern; Ruby Golem smuggled to the Broken Stool"
   }
 ]

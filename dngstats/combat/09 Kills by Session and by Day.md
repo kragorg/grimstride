@@ -1,6 +1,6 @@
 # Kills by Session and by Day
 
-How the 89 vanquished foes are spread across real-world sessions and in-world days. The bloodiest session was [Chapter 11 — The Drowned Rogue](dng1--chapters-11-the-drowned-rogue.html), with 11 foes. 11 of 29 sessions passed without a single foe falling.
+How the 89 vanquished foes are spread across real-world sessions and in-world days. The bloodiest session was [Chapter 11 — The Drowned Rogue](dng1--chapters-11-the-drowned-rogue.html), with 11 foes. 12 of 30 sessions passed without a single foe falling.
 
 ## By session
 
@@ -35,12 +35,13 @@ How the 89 vanquished foes are spread across real-world sessions and in-world da
 | [S12](dng2--session-12-the-hunting-party.html) | 8 | ███████████████ |
 | [S13](dng2--session-13-vassal.html) | 5 | █████████ |
 | [S14](dng2--session-14-the-shadowhand.html) | · |  |
+| [S15](dng2--session-15-importing-and-exporting.html) | · |  |
 
 Ch = a chapter of *Dungeons & Gardens I*; S = a session of *Dungeons & Gardens II*.
 
 ## The bloodiest days
 
-Foes fell on only 16 of the 69 in-world days so far.
+Foes fell on only 16 of the 70 in-world days so far.
 
 | Day | Date | Where | Foes | Session |
 |:---|:---|:---|---:|:---|

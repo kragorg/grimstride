@@ -385,6 +385,13 @@
     "quote": "A stagnant tomb of forgotten scholarship: sagging bookcases of handwritten Draconic texts and a heavy writing desk where Kaspien’s desiccated body sat staring at a"
   },
   {
+    "section": "Kaspien’s Laboratory",
+    "name": "The Stoneworked Cavern",
+    "status": "visited",
+    "first_session": "dng2/sessions/2026-12-19.md",
+    "quote": "A vast cavern of worked stone beneath Kaspien’s Laboratory, reached by two hundred recently repaired steps and a smashed stone door pushed to one side."
+  },
+  {
     "section": "The Road South",
     "name": "The Mountains South of Uthodurn",
     "status": "visited",
@@ -439,6 +446,20 @@
     "status": "heard_of",
     "first_session": "dng2/sessions/2026-05-25.md",
     "quote": "The cursed forest, once the Veluthil, west of the road south, corrupted by magic bleeding out of the wood. Some of Donal’s old caravan crew"
+  },
+  {
+    "section": "The Road South",
+    "name": "Molaesmyr",
+    "status": "heard_of",
+    "first_session": "dng2/sessions/2026-12-19.md",
+    "quote": "A ruined city in the Savalirwood, from which Zorka Trebain obtained the painting Ava Endlewood claims as hers."
+  },
+  {
+    "section": "The Road South",
+    "name": "Shadycreek Run",
+    "status": "heard_of",
+    "first_session": "dng1/chapters/2025-02-16 — Dungeons and Gardens.md",
+    "quote": "A town to the southwest, home to families including the Trebains; Doctor Pepe came from Shadycreek Run himself, and knew the Trebains as one of its families, though not the family that concerned him most."
   },
   {
     "section": "The Road South",

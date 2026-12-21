@@ -13,13 +13,13 @@ Ch = a chapter of *Dungeons & Gardens I*; S = a session of *Dungeons & Gardens I
 
 ## Coming up
 
-The adventure stands at 12 Brussendar, Day 69. The next holidays:
+The adventure stands at 13 Brussendar, Day 70. The next holidays:
 
 | Holiday | Date | Day | In-world days away |
 |:---|:---|:---|---:|
-| **Artisan’s Faire** | 15 Brussendar | Day 72 | 3 |
-| **Elvendawn**, or Midsummer | 20 Brussendar | Day 77 | 8 |
-| **Morn of Largesse** | 14 Sydenstar | Day 102 | 33 |
-| **Highsummer** | 15 Sydenstar | Day 103 | 34 |
+| **Artisan’s Faire** | 15 Brussendar | Day 72 | 2 |
+| **Elvendawn**, or Midsummer | 20 Brussendar | Day 77 | 7 |
+| **Morn of Largesse** | 14 Sydenstar | Day 102 | 32 |
+| **Highsummer** | 15 Sydenstar | Day 103 | 33 |
 
 How this was counted: the holiday dates are from the Exandrian calendar in *Appendix D — Campaign Timeline*, matched to the in-world day the company reached each date (3 Thunsheer 835 PD is Day 1). The days ahead assume Brussendar has 31 days, as that calendar gives. Every chapter and session was searched for the holidays’ names.

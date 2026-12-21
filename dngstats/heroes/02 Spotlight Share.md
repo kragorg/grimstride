@@ -18,9 +18,9 @@ The five sessions where one hero took the largest share of the mentions. All fiv
 
 | Share | Hero | Session |
 |---:|:---|:---|
-| 43% | Kragor | [Session 13 — Vassal](dng2--session-13-vassal.html) |
 | 42% | Kragor | [Session 9 — Sporeling’s Homecoming](dng2--session-9-sporeling-s-homecoming.html) |
 | 42% | Kragor | [Session 1 — The Road to Uthodurn](dng2--session-1-the-road-to-uthodurn.html) |
+| 42% | Kragor | [Session 13 — Vassal](dng2--session-13-vassal.html) |
 | 37% | Kragor | [Chapter 13 — Claws and Cures](dng1--chapters-13-claws-and-cures.html) |
 | 36% | Kragor | [Session 8 — The Underdark](dng2--session-8-the-underdark.html) |
 
@@ -30,10 +30,10 @@ The session in which each hero took their largest share (sessions of at least 1,
 
 | Hero | Share | Session |
 |:---|---:|:---|
-| Kragor | 43% | [Session 13 — Vassal](dng2--session-13-vassal.html) |
+| Kragor | 42% | [Session 9 — Sporeling’s Homecoming](dng2--session-9-sporeling-s-homecoming.html) |
 | Doctor Pepe | 30% | [Chapter 12 — Ferol Sal](dng1--chapters-12-ferol-sal.html) |
 | Elara | 27% | [Chapter 5 — Journey to Eiselcross](dng1--chapters-5-journey-to-eiselcross.html) |
-| Scarlet | 25% | [Session 12 — The Hunting Party](dng2--session-12-the-hunting-party.html) |
+| Scarlet | 26% | [Session 12 — The Hunting Party](dng2--session-12-the-hunting-party.html) |
 | Halite | 33% | [Chapter 9 — The Sunken Hall](dng1--chapters-9-the-sunken-hall.html) |
 | Whisper | 26% | [Chapter 9 — The Sunken Hall](dng1--chapters-9-the-sunken-hall.html) |
 | Therin | 28% | [Session 10 — A Token of Friendship](dng2--session-10-a-token-of-friendship.html) |
@@ -67,11 +67,12 @@ The most evenly shared session was [Chapter 7 — The Frozen Path](dng1--chapter
 | [S7](dng2--session-7-runaways-and-rockslides.html) | 29% | 15% | 22% | 15% | · | · | 19% | Kragor |
 | [S8](dng2--session-8-the-underdark.html) | 36% | 14% | 14% | 11% | · | · | 25% | Kragor |
 | [S9](dng2--session-9-sporeling-s-homecoming.html) | 42% | 7% | 11% | 18% | · | · | 22% | Kragor |
-| [S10](dng2--session-10-a-token-of-friendship.html) | 28% | 22% | 5% | 17% | · | · | 28% | Kragor, Therin |
+| [S10](dng2--session-10-a-token-of-friendship.html) | 27% | 24% | 4% | 16% | · | · | 28% | Therin |
 | [S11](dng2--session-11-under-the-ivory-lake.html) | 25% | 26% | 12% | 23% | · | · | 14% | Doctor Pepe |
-| [S12](dng2--session-12-the-hunting-party.html) | 27% | 20% | 18% | 25% | · | · | 10% | Kragor |
-| [S13](dng2--session-13-vassal.html) | 43% | 9% | 12% | 13% | · | · | 22% | Kragor |
-| [S14](dng2--session-14-the-shadowhand.html) | 31% | 18% | 13% | 17% | · | · | 21% | Kragor |
+| [S12](dng2--session-12-the-hunting-party.html) | 28% | 20% | 16% | 26% | · | · | 10% | Kragor |
+| [S13](dng2--session-13-vassal.html) | 42% | 9% | 12% | 14% | · | · | 23% | Kragor |
+| [S14](dng2--session-14-the-shadowhand.html) | 32% | 17% | 12% | 18% | · | · | 22% | Kragor |
+| [S15](dng2--session-15-importing-and-exporting.html) | 35% | 17% | 19% | 17% | · | · | 12% | Kragor |
 
 Ch = a chapter of *Dungeons & Gardens I*; S = a session of *Dungeons & Gardens II*.
 

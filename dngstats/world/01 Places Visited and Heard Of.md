@@ -1,6 +1,6 @@
 # Places Visited and Heard Of
 
-*Appendix I — The Gazetteer* of *Dungeons & Gardens II* lists 104 places. The company has set foot in 80 of them; the other 24 it knows only from talk, letters, and dreams. Uthodurn alone holds 25 of the places visited.
+*Appendix I — The Gazetteer* of *Dungeons & Gardens II* lists 107 places. The company has set foot in 81 of them; the other 26 it knows only from talk, letters, and dreams. Uthodurn alone holds 25 of the places visited.
 
 | Gazetteer section | Visited | Only heard of |
 |:---|---:|---:|
@@ -8,13 +8,13 @@
 | Ships | 2 | 1 |
 | The Road to Uthodurn | 4 | · |
 | Uthodurn | 25 | · |
-| Kaspien’s Laboratory | 4 | · |
-| The Road South | 5 | 4 |
+| Kaspien’s Laboratory | 5 | · |
+| The Road South | 5 | 6 |
 | The Underdark | 21 | 2 |
 | The Bleak Plain | 3 | · |
 | Beyond the Map | · | 12 |
 | Dreams | · | 2 |
-| **All** | **80** | **24** |
+| **All** | **81** | **26** |
 
 ## Only heard of
 
@@ -25,6 +25,8 @@
 - The Rime Plains
 - The Ruins of Uraliss
 - The Savalirwood
+- Molaesmyr: ruined city in the Savalirwood, where Zorka Trebain obtained the painting Ava Endlewood claims
+- Shadycreek Run: Doctor Pepe’s hometown, home to the Trebains
 - The Dunrock Mountains
 - The Southern Circles
 - The City with a Gate
@@ -78,6 +80,7 @@ The session in which the company first set foot in each place visited. The most 
 | [S12](dng2--session-12-the-hunting-party.html) | 3 | █████ |
 | [S13](dng2--session-13-vassal.html) | 2 | ████ |
 | [S14](dng2--session-14-the-shadowhand.html) | 6 | ███████████ |
+| [S15](dng2--session-15-importing-and-exporting.html) | 1 | ██ |
 
 Ch = a chapter of *Dungeons & Gardens I*; S = a session of *Dungeons & Gardens II*.
 
