@@ -86,7 +86,7 @@
 
 44. **Fifteenth Zombie (Salsvault, Occupied Dormitory)** — Felled a second time by an arrow from *Gerhard*, after taking blows from *Whisper’s* claws and being downed a first time with a shot from *Elara’s* bow.
 
-45. **Sixteenth Zombie (Slasvault, Occupied Dormitory)** — Run through and destroyed by *Halite’s* trident after being pummled by *Whisper*.
+45. **Sixteenth Zombie (Salsvault, Occupied Dormitory)** — Run through and destroyed by *Halite’s* trident after being pummled by *Whisper*.
 
 46. **Flesh Golem (Salsvault, The Butcher’s Workshop)** — Finished by a final blast of eldritch force from *Kragor* after the party had already downed the stitched behemoth. It had been toppled by *Halite’s* trident and wounded by arrows from *Elara* and *Gerhard*, fire from *Scarlet*, claws from *Whisper*, and blades from *Doctor Pepe*.
 
