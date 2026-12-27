@@ -15,7 +15,6 @@ let
     ./home
     ./dng1
     ./dng2
-    ./dngstats
     ./wyrmlings
     ./wildshape
   ];
