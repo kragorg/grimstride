@@ -367,7 +367,6 @@ let
       // {
         name = "index";
         inherit source title;
-        epubSource = template;
       };
 
     # -- Area loading --
@@ -410,7 +409,6 @@ let
       "homelink"
       "srcAbsPath"
       "srcRelPath"
-      "epubSource"
       "isGenerated"
     ];
 
