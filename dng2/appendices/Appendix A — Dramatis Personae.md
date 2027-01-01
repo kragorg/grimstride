@@ -285,7 +285,7 @@ and noted that the subterranean discovery had revealed
 a previously unknown, unmonitored passage
 deep into Uthodurn's bedrock.
 At the Citadel debriefing she said nothing
-while Thalric Vanarin questioned the Kryn road through the Underdark,
+while Thalric Venaryn questioned the Kryn road through the Underdark,
 having stood in the snow when Serath first revealed it
 and asked that Uthodurn keep it secret.
 
@@ -576,7 +576,7 @@ and returned with them to Uthodurn for a debriefing at the palace.
 At the Citadel debriefing he cast a spell in plain view that only Kragor recognized,
 and gave Kragor a knowing nod when his gaze found the abjuration beneath the elven chain.
 
-Thalric Vanarin
+Thalric Venaryn
 : Uthodurn’s spymaster,
 an elf dressed in fine local tailoring.
 He introduced himself only as one whose role was “to collect information,”

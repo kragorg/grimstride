@@ -14,7 +14,7 @@ What the company has gained, by loot, reward, and gift. Coin and gems with a sta
 |---:|:---|:---|
 | 10,045 gp | 1,000 platinum and 45 gold from the Buyer, for the Frigid Woe, the cure, and the broken mithral tools | [Ch13](dng1--chapters-13-claws-and-cures.html) |
 | 1,000 gp | Diamond (valued later) | [S11](dng2--session-11-under-the-ivory-lake.html) |
-| 1,000 gp | Gift from Thalric Vanarin, Uthodurn’s spymaster | [S15](dng2--session-15-importing-and-exporting.html) |
+| 1,000 gp | Gift from Thalric Venaryn, Uthodurn’s spymaster | [S15](dng2--session-15-importing-and-exporting.html) |
 | 375 gp | Escort fee, 75 gp to each of five party members | [S2](dng2--session-2-uthodurn.html) |
 | 340 gp | 17 gems at 20 gp each | [S9](dng2--session-9-sporeling-s-homecoming.html) |
 | 300 gp | Guiding fee, 150 gp apiece to Halite and Whisper | [S3](dng2--session-3-the-luddenbrock-mines.html) |
