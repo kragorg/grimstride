@@ -334,7 +334,7 @@ and the capital of the Diarchy of Uthodurn,
 a kingdom ruled by a king and queen
 whose ministers include Ërethyn Galewing and Tormund Ironfell
 and whose holdings reach as far as Syrinlya on Eiselcross.
-Its spymaster is Thalric Vanarin.
+Its spymaster is Thalric Venaryn.
 It is built downward into the mountain in great caverns called Discs,
 linked by the helical Auger Trail and by great elevators.
 The ringing of anvils is “the heartbeat of Uthodurn,”
@@ -577,7 +577,7 @@ learned that Kryn scouts had been slaughtered and their purple worm taken,
 and hired the company to investigate where the scouts had died.
 The company later reported on the worm site in the same chamber
 to Serath, Aedric, Hilda Brackmar, Tormund Ironfell,
-and Thalric Vanarin.
+and Thalric Venaryn.
 
 The Teleportation Vault
 : A vaulted underground chamber of dressed stone
